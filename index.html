@@ -13,8 +13,9 @@
      partita il gioco ne sceglie UNA a caso per lettera.
      L'ordine delle righe non conta. Ogni voce:
        letter     -> lettera A-Z
-       type       -> "inizia" (la risposta INIZIA con la lettera)
-                     "contiene" (la risposta CONTIENE la lettera)
+       type       -> sempre "inizia": la risposta esatta INIZIA sempre con la lettera
+                     (per le persone si può usare il nome: es. "Xabi Alonso" con
+                     variante "Alonso")
        level      -> difficoltà: "facile" | "media" | "difficile" (informativo)
        definition -> testo mostrato al giocatore
        answer     -> risposta esatta (per le persone: solo il COGNOME)
@@ -29,9 +30,9 @@ const QUESTIONS = [
   { letter: "E", type: "inizia", level: "facile", definition: "Nazionale africana della stella Mohamed Salah.",                                      answer: "Egitto",     variants: [] },
   { letter: "F", type: "inizia", level: "facile", definition: "Squadra toscana dalla maglia viola.",                                                 answer: "Fiorentina", variants: ["ACF Fiorentina"] },
   { letter: "G", type: "inizia", level: "facile", definition: "Si realizza quando il pallone supera interamente la linea di porta.",                 answer: "Gol",        variants: ["Goal"] },
-  { letter: "H", type: "contiene", level: "facile", definition: "Attaccante svedese dalla stazza imponente, ex di Juventus, Inter e Milan.",           answer: "Ibrahimovic", variants: ["Zlatan Ibrahimovic"] },
+  { letter: "H", type: "inizia", level: "facile", definition: "Attaccante francese, miglior marcatore di sempre dell'Arsenal.", answer: "Henry", variants: ["Thierry Henry"] },
   { letter: "I", type: "inizia", level: "facile", definition: "Squadra nerazzurra di Milano, vincitrice del Triplete nel 2010.",                     answer: "Inter",      variants: ["Internazionale", "FC Internazionale"] },
-  { letter: "J", type: "contiene", level: "facile", definition: "Squadra bianconera di Torino, la più titolata d'Italia.",                             answer: "Juventus",   variants: ["Juve"] },
+  { letter: "J", type: "inizia", level: "facile", definition: "Squadra bianconera di Torino, la più titolata d'Italia.", answer: "Juventus", variants: ["Juve"] },
   { letter: "K", type: "inizia", level: "media", definition: "Fantasista brasiliano del Milan, Pallone d'Oro 2007.",                                answer: "Kaka",       variants: ["Ricardo Kaka"] },
   { letter: "L", type: "inizia", level: "facile", definition: "Squadra biancoceleste di Roma, fondata nel 1900.",                                    answer: "Lazio",      variants: ["SS Lazio"] },
   { letter: "M", type: "inizia", level: "facile", definition: "Bandiera del Milan e difensore della Nazionale, figlio di Cesare.",                   answer: "Maldini",    variants: ["Paolo Maldini"] },
@@ -46,7 +47,7 @@ const QUESTIONS = [
   { letter: "V", type: "inizia", level: "facile", definition: "Bomber di Inter e Nazionale, detto «Bobo».",                                          answer: "Vieri",      variants: ["Christian Vieri"] },
   { letter: "W", type: "inizia", level: "facile", definition: "Celebre stadio di Londra che ospita le finali inglesi.",                              answer: "Wembley",    variants: ["Stadio di Wembley"] },
   { letter: "X", type: "inizia", level: "facile", definition: "Regista catalano, anima del Barcellona di Guardiola e della Spagna campione del mondo 2010.", answer: "Xavi", variants: ["Xavi Hernandez"] },
-  { letter: "Y", type: "contiene", level: "facile", definition: "Squadra tedesca di Monaco di Baviera, la più titolata di Germania.",                  answer: "Bayern",     variants: ["Bayern Monaco", "Bayern Munich", "FC Bayern"] },
+  { letter: "Y", type: "inizia", level: "facile", definition: "Centrocampista ivoriano, ex Barcellona e Manchester City, quattro volte calciatore africano dell'anno.", answer: "Yaya Toure", variants: ["Toure", "Yaya"] },
   { letter: "Z", type: "inizia", level: "facile", definition: "Fuoriclasse francese, celebre per la testata nella finale del 2006.",                 answer: "Zidane",     variants: ["Zinedine Zidane"] },
 
   /* ----- seconde domande (alternative alle precedenti) ----- */
@@ -57,7 +58,7 @@ const QUESTIONS = [
   { letter: "E", type: "inizia", level: "media", definition: "Attaccante camerunese dell'Inter del Triplete.",                                       answer: "Eto'o",      variants: ["Samuel Eto'o"] },
   { letter: "F", type: "inizia", level: "facile", definition: "Posizione irregolare di un attaccante rispetto all'ultimo difensore al momento del passaggio.", answer: "Fuorigioco", variants: ["Fuori gioco"] },
   { letter: "G", type: "inizia", level: "media", definition: "Mediano del Milan e campione del mondo 2006, detto «Ringhio».",                        answer: "Gattuso",    variants: ["Rino Gattuso", "Gennaro Gattuso"] },
-  { letter: "H", type: "contiene", level: "facile", definition: "Squadra inglese di Old Trafford, dalla maglia rossa.",                                 answer: "Manchester United", variants: ["Man United", "Manchester Utd"] },
+  { letter: "H", type: "inizia", level: "media", definition: "Difensore e capitano spagnolo, bandiera del Real Madrid tra gli anni '90 e 2000.", answer: "Hierro", variants: ["Fernando Hierro"] },
   { letter: "I", type: "inizia", level: "media", definition: "Centrocampista spagnolo, autore del gol decisivo nella finale del Mondiale 2010.",     answer: "Iniesta",    variants: ["Andres Iniesta"] },
   { letter: "J", type: "inizia", level: "media", definition: "Centrocampista italo-brasiliano, campione d'Europa con l'Italia nel 2021.",            answer: "Jorginho",   variants: [] },
   { letter: "K", type: "inizia", level: "media", definition: "Ala georgiana del Napoli dello scudetto 2023.",                                        answer: "Kvaratskhelia", variants: ["Kvara", "Khvicha Kvaratskhelia"] },
@@ -74,7 +75,7 @@ const QUESTIONS = [
   { letter: "V", type: "inizia", level: "facile", definition: "Sistema video che assiste l'arbitro (sigla).",                                         answer: "VAR",        variants: ["Video Assistant Referee"] },
   { letter: "W", type: "inizia", level: "media", definition: "Attaccante liberiano del Milan, Pallone d'Oro 1995.",                                  answer: "Weah",       variants: ["George Weah"] },
   { letter: "X", type: "inizia", level: "media", definition: "Centrocampista svizzero, ex Arsenal e Bayer Leverkusen.",                              answer: "Xhaka",      variants: ["Granit Xhaka"] },
-  { letter: "Y", type: "contiene", level: "media", definition: "Attaccante argentino detto «la Joya», ex Juventus e Roma.",                            answer: "Dybala",     variants: ["Paulo Dybala"] },
+  { letter: "Y", type: "inizia", level: "media", definition: "Portiere svizzero, ex Borussia Mönchengladbach e Bayern Monaco, passato anche dall'Inter.", answer: "Yann Sommer", variants: ["Sommer"] },
   { letter: "Z", type: "inizia", level: "media", definition: "Portiere e capitano dell'Italia campione del mondo nel 1982.",                         answer: "Zoff",       variants: ["Dino Zoff"] },
 
   /* ----- calcio internazionale: 6 domande per lettera (2 facili, 2 medie, 2 difficili) ----- */
@@ -133,10 +134,10 @@ const QUESTIONS = [
   { letter: "I", type: "inizia", level: "difficile", definition: "Club inglese che vinse la Coppa UEFA nel 1981 con Bobby Robson in panchina.", answer: "Ipswich Town", variants: ["Ipswich"] },
   { letter: "I", type: "inizia", level: "difficile", definition: "Difensore serbo del Chelsea, vincitore della Champions League 2012.", answer: "Ivanovic", variants: ["Branislav Ivanovic"] },
   { letter: "J", type: "inizia", level: "facile", definition: "Attaccante brasiliano, ex Manchester City e Arsenal.", answer: "Jesus", variants: ["Gabriel Jesus"] },
-  { letter: "J", type: "contiene", level: "facile", definition: "Trequartista olandese dell'Inter del Triplete 2010.", answer: "Sneijder", variants: ["Wesley Sneijder"] },
-  { letter: "J", type: "contiene", level: "media", definition: "Centrocampista olandese del Milan di Sacchi, dal fisico possente.", answer: "Rijkaard", variants: ["Frank Rijkaard"] },
-  { letter: "J", type: "contiene", level: "media", definition: "Fantasista francese di origine armena, ex Inter e campione del mondo 1998.", answer: "Djorkaeff", variants: ["Youri Djorkaeff"] },
-  { letter: "J", type: "contiene", level: "difficile", definition: "Attaccante montenegrino del Real Madrid, autore del gol nella finale di Champions League 1998 contro la Juventus.", answer: "Mijatovic", variants: ["Predrag Mijatovic"] },
+  { letter: "J", type: "inizia", level: "facile", definition: "Il pallone ufficiale del Mondiale 2010, molto criticato dai portieri.", answer: "Jabulani", variants: [] },
+  { letter: "J", type: "inizia", level: "media", definition: "Nazionale balcanica scomparsa, semifinalista ai Mondiali del 1930 e del 1962.", answer: "Jugoslavia", variants: ["Yugoslavia"] },
+  { letter: "J", type: "inizia", level: "media", definition: "Trofeo originale della Coppa del Mondo, assegnato definitivamente al Brasile dopo il terzo titolo, nel 1970.", answer: "Jules Rimet", variants: ["Coppa Jules Rimet"] },
+  { letter: "J", type: "inizia", level: "difficile", definition: "Attaccante montenegrino, ex Fiorentina, Manchester City e Inter.", answer: "Jovetic", variants: ["Stevan Jovetic"] },
   { letter: "J", type: "inizia", level: "difficile", definition: "Ala brasiliana che segnò in tutte le partite del Mondiale 1970.", answer: "Jairzinho", variants: [] },
   { letter: "K", type: "inizia", level: "facile", definition: "Capitano dell'Inghilterra e attaccante, ex Tottenham e Bayern Monaco.", answer: "Kane", variants: ["Harry Kane"] },
   { letter: "K", type: "inizia", level: "facile", definition: "Allenatore tedesco che portò il Liverpool a vincere la Champions League 2019.", answer: "Klopp", variants: ["Jurgen Klopp"] },
@@ -174,10 +175,10 @@ const QUESTIONS = [
   { letter: "P", type: "inizia", level: "media", definition: "Club della capitale francese, acquistato nel 2011 da capitali qatarioti.", answer: "Paris Saint-Germain", variants: ["PSG", "Paris SG", "Paris Saint Germain"] },
   { letter: "P", type: "inizia", level: "difficile", definition: "Attaccante francese del Marsiglia, Pallone d'Oro 1991.", answer: "Papin", variants: ["Jean-Pierre Papin", "Jean Pierre Papin"] },
   { letter: "P", type: "inizia", level: "difficile", definition: "Club di Montevideo dalla maglia giallonera, vincitore di tre Coppe Intercontinentali.", answer: "Penarol", variants: ["CA Penarol"] },
-  { letter: "Q", type: "contiene", level: "facile", definition: "Gruppo di undici giocatori che gioca insieme.", answer: "Squadra", variants: [] },
-  { letter: "Q", type: "contiene", level: "facile", definition: "Difensore spagnolo del Barcellona, campione del mondo 2010.", answer: "Pique", variants: ["Gerard Pique"] },
-  { letter: "Q", type: "contiene", level: "media", definition: "Difensore brasiliano, capitano del PSG.", answer: "Marquinhos", variants: [] },
-  { letter: "Q", type: "contiene", level: "media", definition: "Allenatore della Spagna campione del mondo nel 2010.", answer: "Del Bosque", variants: ["Vicente Del Bosque"] },
+  { letter: "Q", type: "inizia", level: "facile", definition: "Le partite che assegnano i posti al Mondiale o all'Europeo.", answer: "Qualificazioni", variants: ["Qualificazione", "Le qualificazioni"] },
+  { letter: "Q", type: "inizia", level: "facile", definition: "L'ufficiale di gara che controlla i cambi dalla linea laterale, accanto alle panchine.", answer: "Quarto uomo", variants: ["Quarto ufficiale"] },
+  { letter: "Q", type: "inizia", level: "media", definition: "Capitale dell'Ecuador, a quasi 2.850 metri d'altitudine: giocarci in trasferta è un'impresa.", answer: "Quito", variants: [] },
+  { letter: "Q", type: "inizia", level: "media", definition: "Club londinese di Loftus Road dalla maglia a righe blu e bianche.", answer: "Queens Park Rangers", variants: ["QPR"] },
   { letter: "Q", type: "inizia", level: "difficile", definition: "Ala portoghese del Porto, celebre per il tiro di esterno piede chiamato «trivela».", answer: "Quaresma", variants: ["Ricardo Quaresma"] },
   { letter: "Q", type: "inizia", level: "difficile", definition: "Allenatore portoghese, a lungo vice di Alex Ferguson al Manchester United.", answer: "Queiroz", variants: ["Carlos Queiroz"] },
   { letter: "R", type: "inizia", level: "facile", definition: "Il club con più Champions League della storia, le «Merengues».", answer: "Real Madrid", variants: ["Real Madrid CF"] },
@@ -216,22 +217,22 @@ const QUESTIONS = [
   { letter: "W", type: "inizia", level: "media", definition: "Club inglese dei «Wolves», dalla maglia arancione.", answer: "Wolverhampton", variants: ["Wolves"] },
   { letter: "W", type: "inizia", level: "difficile", definition: "Attaccante francese che pareggiò al 94' la finale dell'Europeo 2000 contro l'Italia.", answer: "Wiltord", variants: ["Sylvain Wiltord"] },
   { letter: "W", type: "inizia", level: "difficile", definition: "Centrocampista olandese, vincitore della Champions League 2019 con il Liverpool.", answer: "Wijnaldum", variants: ["Georginio Wijnaldum"] },
-  { letter: "X", type: "contiene", level: "facile", definition: "I tempi supplementari, in inglese.", answer: "Extra time", variants: ["Extratime"] },
-  { letter: "X", type: "contiene", level: "facile", definition: "Soprannome inglese del Leicester City campione d'Inghilterra nel 2016.", answer: "Foxes", variants: ["The Foxes"] },
-  { letter: "X", type: "contiene", level: "media", definition: "Terzino brasiliano, ex Inter, Barcellona e PSG.", answer: "Maxwell", variants: [] },
-  { letter: "X", type: "contiene", level: "media", definition: "Club francese della Borgogna, a lungo guidato da Guy Roux.", answer: "Auxerre", variants: ["AJ Auxerre"] },
+  { letter: "X", type: "inizia", level: "facile", definition: "Centrocampista spagnolo, ex Liverpool, Real Madrid e Bayern, poi allenatore del Bayer Leverkusen.", answer: "Xabi Alonso", variants: ["Alonso"] },
+  { letter: "X", type: "inizia", level: "facile", definition: "Ala svizzera dal fisico compatto, ex Bayern, Inter e Liverpool.", answer: "Xherdan Shaqiri", variants: ["Shaqiri"] },
+  { letter: "X", type: "inizia", level: "media", definition: "Trequartista olandese cresciuto nel Barcellona, ex PSG e Lipsia.", answer: "Xavi Simons", variants: ["Simons"] },
+  { letter: "X", type: "inizia", level: "difficile", definition: "Città e club greci del nord della Grecia, nella regione della Tracia.", answer: "Xanthi", variants: ["Xanthi FC"] },
   { letter: "X", type: "inizia", level: "difficile", definition: "Club svizzero di Neuchâtel, ormai scomparso.", answer: "Xamax", variants: ["Neuchatel Xamax"] },
-  { letter: "X", type: "contiene", level: "difficile", definition: "Terzino destro dell'Arsenal che giocava con Adams, Keown e Winterburn.", answer: "Dixon", variants: ["Lee Dixon"] },
-  { letter: "Y", type: "contiene", level: "facile", definition: "Club inglese di colore azzurro cielo, allenato da Guardiola.", answer: "Manchester City", variants: ["Man City", "Manchester City FC"] },
-  { letter: "Y", type: "contiene", level: "facile", definition: "Attaccante francese, miglior marcatore di sempre dell'Arsenal.", answer: "Henry", variants: ["Thierry Henry"] },
+  { letter: "X", type: "inizia", level: "difficile", definition: "Allenatore spagnolo di Bolivia e altre nazionali sudamericane, detto «il Bigotón».", answer: "Xabier Azkargorta", variants: ["Azkargorta"] },
+  { letter: "Y", type: "inizia", level: "media", definition: "Fantasista francese di origine armena, ex Inter e campione del mondo 1998.", answer: "Youri Djorkaeff", variants: ["Djorkaeff"] },
+  { letter: "Y", type: "inizia", level: "media", definition: "Città giapponese che ospitò la finale del Mondiale 2002.", answer: "Yokohama", variants: [] },
   { letter: "Y", type: "inizia", level: "media", definition: "Ala spagnola cresciuta nella Masia, prodigio del Barcellona.", answer: "Yamal", variants: ["Lamine Yamal"] },
   { letter: "Y", type: "inizia", level: "media", definition: "Portiere sovietico detto «Ragno Nero», unico portiere Pallone d'Oro (1963).", answer: "Yashin", variants: ["Lev Yashin"] },
   { letter: "Y", type: "inizia", level: "difficile", definition: "Attaccante di Trinidad e Tobago, protagonista del Triplete del Manchester United nel 1999.", answer: "Yorke", variants: ["Dwight Yorke"] },
   { letter: "Y", type: "inizia", level: "difficile", definition: "Club svizzero di Berna, giallonero.", answer: "Young Boys", variants: ["BSC Young Boys"] },
   { letter: "Z", type: "inizia", level: "facile", definition: "Fantasista italiano che incantò la Premier League con la maglia del Chelsea.", answer: "Zola", variants: ["Gianfranco Zola"] },
   { letter: "Z", type: "inizia", level: "facile", definition: "Città svizzera sede della FIFA.", answer: "Zurigo", variants: ["Zurich"] },
-  { letter: "Z", type: "contiene", level: "media", definition: "Giovane autore del gol decisivo nella finale del Mondiale 2014.", answer: "Gotze", variants: ["Goetze", "Mario Gotze"] },
-  { letter: "Z", type: "contiene", level: "media", definition: "Attaccante bosniaco, ex Manchester City e Roma.", answer: "Dzeko", variants: ["Edin Dzeko"] },
+  { letter: "Z", type: "inizia", level: "media", definition: "Club di San Pietroburgo, vincitore della Coppa UEFA 2008.", answer: "Zenit", variants: ["Zenit San Pietroburgo"] },
+  { letter: "Z", type: "inizia", level: "media", definition: "Difensore ucraino, ex Manchester City e Arsenal.", answer: "Zinchenko", variants: ["Oleksandr Zinchenko"] },
   { letter: "Z", type: "inizia", level: "difficile", definition: "Attaccante cileno dell'Inter che portava il numero «1+8».", answer: "Zamorano", variants: ["Ivan Zamorano"] },
   { letter: "Z", type: "inizia", level: "difficile", definition: "Brasiliano vincitore di due Mondiali da giocatore (1958, 1962) e di uno da allenatore (1970).", answer: "Zagallo", variants: ["Mario Zagallo"] }
 ];
@@ -505,8 +506,8 @@ function isCorrect(input, q){
   QUESTIONS.forEach(q => {
     const L = q.letter.toLowerCase(), a = norm(q.answer);
     if (!ALPHABET.includes(q.letter)) console.warn("Lettera non valida:", q.letter);
-    const ok = q.type === "contiene" ? a.includes(L) : a.startsWith(L);
-    if (!ok) console.warn(`La risposta "${q.answer}" non rispetta "${q.type}" ${q.letter}`);
+    // la risposta esatta deve SEMPRE iniziare con la lettera
+    if (!a.startsWith(L)) console.warn(`La risposta "${q.answer}" non inizia con la lettera ${q.letter}`);
   });
 })();
 
@@ -550,7 +551,7 @@ function paint(){
 /* ---- Mostra la domanda corrente ---- */
 function showQuestion(){
   const q = st.deck[st.cur];
-  $("kind").innerHTML = (q.type === "contiene" ? "Contiene la" : "Inizia con") + " <b></b>";
+  $("kind").innerHTML = "Inizia con <b></b>";
   $("kind").querySelector("b").textContent = q.letter;
   $("def").textContent = q.definition;
   input.value = "";

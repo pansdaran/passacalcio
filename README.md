@@ -4,7 +4,7 @@
 
 Passacalcio is a single-file browser quiz game inspired by the Italian TV show *Passaparola*, with a football theme.
 
-- 26 letters in a circle, one "starts with / contains" clue per letter, 150 seconds in total.
+- 26 letters in a circle, one "starts with…" clue per letter, 150 seconds in total.
 - Type the answer and press Enter. "Passaparola" skips a letter and brings it back on the next lap.
 - Before playing you can pick a difficulty: *Mista* (all questions), *Facile*, *Media* or *Difficile*. The choice is remembered in the browser.
 - Answers ignore case, accents and extra spaces; each question can accept several variants.
@@ -14,10 +14,10 @@ Open `index.html` in any modern browser (desktop or phone) — no build step, no
 ## Adding questions
 
 The questions live in the `QUESTIONS` array at the top of `index.html` (`<script id="domande">`).
-Each entry has `letter`, `type` (`"inizia"` or `"contiene"`), `level` (`"facile"`, `"media"` or `"difficile"`, informational), `definition`, `answer` and `variants`.
-For people, `answer` is the surname and `variants` holds the full name.
+Each entry has `letter`, `type` (always `"inizia"`), `level` (`"facile"`, `"media"` or `"difficile"`, informational), `definition`, `answer` and `variants`.
+The `answer` must always **start with the letter**. For people it is normally the surname with the full name in `variants`; if the surname doesn't start with the letter, use the name that does (e.g. answer `"Xabi Alonso"`, variants `["Alonso"]`).
 
 You can add as many questions as you like for each letter (row order doesn't matter): every game
 picks **one at random per letter**, avoiding the one used in the previous game when possible.
 Every letter A–Z needs at least one question. Questions without a `level` only appear in *Mista*; for a single-level game each letter should have at least one question of that level (otherwise the game falls back to all that letter's questions). The browser console (F12) warns if an answer doesn't
-match its letter/type or if a letter has no question.
+start with its letter or if a letter has no question.
