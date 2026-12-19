@@ -304,7 +304,7 @@ function validate(inputs, context, opts) {
     });
   }
 
-  /* risposta o variante che coincide con risposta/variante di un'altra domanda della stessa lettera:
+  /* risposta o variante che coincide con risposta/variante di un'altra domanda (anche di un'altra lettera):
      probabilmente è la stessa entità in due domande, o due definizioni da distinguere bene */
   const everyone = [
     ...inputs.flatMap(inp => inp.arr.map((q, i) => ({ q, where: `${inp.name}${inp.lineOf(i)}`, input: true }))),
@@ -314,7 +314,7 @@ function validate(inputs, context, opts) {
   everyone.forEach((x, k) => {
     for (const s of new Set([x.q.answer, ...x.q.variants].map(norm))) {
       if (!s) continue;
-      const key = x.q.letter + ":" + s;
+      const key = s;                                         // senza lettera: la stessa entità può comparire sotto lettere diverse (es. «Xabi Alonso» e «Alonso»)
       if (!owners.has(key)) owners.set(key, []);
       owners.get(key).push(k);
     }
@@ -329,7 +329,7 @@ function validate(inputs, context, opts) {
       const x = everyone[k];
       if (!x.input) continue;
       const others = list.filter(j => j !== k).map(j => `${everyone[j].where} («${everyone[j].q.answer}», ${everyone[j].q.level})`);
-      warnings.push({ where: x.where, tag: `[${x.q.level}/${x.q.letter}] «${x.q.answer}»`, msg: `«${key.slice(2)}» è risposta o variante anche di: ${others.join("; ")} — stessa entità o definizioni da distinguere bene` });
+      warnings.push({ where: x.where, tag: `[${x.q.level}/${x.q.letter}] «${x.q.answer}»`, msg: `«${key}» è risposta o variante anche di: ${others.join("; ")} — stessa entità o definizioni da distinguere bene` });
     }
   }
 
