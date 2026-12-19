@@ -87,7 +87,9 @@ L'ordine di lavoro è: prima i nomi più noti (Medio), poi si scende verso il me
    Esempio: «Club finlandese che ha partecipato alla Conference League» non basta (anche l'Ilves inizia con I): si
    riscrive con un dato che vale solo per la risposta.
 2. **La definizione non contiene la risposta né parti di essa** (nome, cognome, città, variante). Il validatore lo controlla,
-   comprese le varianti: se la definizione cita «Zuculini», una variante «Franco Zuculini» non è ammessa.
+   comprese le varianti: se la definizione cita «Zuculini», una variante «Franco Zuculini» non è ammessa. Una definizione
+   *può* citare club o persone che sono la risposta di un'altra domanda (Juventus, Real Madrid…): la regola «una sola volta»
+   riguarda le risposte. Se non serve, preferisci comunque una descrizione indiretta.
 3. **Varietà.** Giocatori, allenatori, club, stadi, nazionali, competizioni, dirigenti, arbitri, record, curiosità.
    Non solo Serie A (al massimo ~35% di voci italiane in un lotto), non solo epoca recente (almeno ~25% con il fatto
    principale **prima del 1990**: dagli anni '50 a oggi). Evita che un lotto sia fatto per più della metà di giocatori.
@@ -113,8 +115,11 @@ L'ordine di lavoro è: prima i nomi più noti (Medio), poi si scende verso il me
   stadi, nazionalità e club principali). Qualunque cifra, anno, record o dettaglio di carriera va cercato.
 - **Difficile e Molto difficile**: il dettaglio che rende la domanda unica (e ogni numero o anno) ha **sempre almeno una
   verifica web**, con la fonte scritta nel campo `verifica`. «noto» non basta.
-- Preferisci pagine ufficiali (UEFA, FIFA, club, federazioni, leghe) o enciclopediche; per cifre e record almeno due fonti.
-  Una ricerca sintetizzata non è una garanzia: se una fonte segnala conflitti, trattalo come un dubbio.
+- Preferisci pagine ufficiali (UEFA, FIFA, club, federazioni, leghe, IFFHS, RSSSF) o enciclopediche; per cifre e record almeno due fonti.
+  WebSearch restituisce una *sintesi* con dei link: non è una garanzia, spesso corregge la premessa e può dare minuti e cifre diversi
+  tra fonti. Per cifre, date e record fai più ricerche con parole diverse (anche in inglese) e, quando resta un dubbio, leggi la pagina
+  con WebFetch (en.wikipedia.org, uefa.com, rsssf.org, iffhs.com e i siti dei club; alcuni domini possono essere bloccati dalla rete).
+  «Due fonti» sono due pagine indipendenti, non due link della stessa sintesi. Se una fonte segnala conflitti, trattalo come un dubbio.
 - Se non riesci a confermare: **non metterla nel lotto**. Scrivi la voce nel file dei dubbi del lotto
   (`<gruppo>.dubbi.md`) con l'affermazione incerta e che cosa hai provato. A fine lavoro le raccolgo in
   `domande-da-verificare.md` (radice del repository).
@@ -158,8 +163,10 @@ Dopo l'unione, la fonte delle domande resta `index.html`; `domande-lavoro/` è l
 ```
 
 - `cat`: `giocatore`, `allenatore`, `club`, `stadio`, `nazionale`, `competizione`, `dirigente`, `arbitro`, `record`, `curiosita`.
-- `epoca`: decennio del fatto principale della definizione (1950, 1960 … 2020), `null` se non ha senso.
-- `ita`: `true` se per rispondere serve il calcio italiano (club, giocatori, campionato o Nazionale azzurra).
+- `epoca`: decennio del fatto principale della definizione (1950, 1960 … 2020); `null` se il fatto copre più decenni o non ha un'epoca (es. uno stadio storico).
+- `ita`: `true` se la risposta è italiana (giocatore, allenatore, arbitro, club, stadio, istituzione) oppure se la definizione richiede di
+  conoscere il calcio italiano (scudetti, Serie A, Nazionale azzurra). Per figure straniere che hanno giocato in Italia: `false`, a meno che la
+  domanda ruoti proprio sull'Italia (es. il record di gol in Serie A).
 - `verifica`: `"noto"` (solo Medio, fatti canonici) oppure `"web: sito1 e sito2 (che cosa hai confermato)"`.
 - `alternative`: array di stringhe (può essere `[]`).
 
@@ -190,6 +197,7 @@ letti: parole simili alla risposta, formule da rileggere («ultimo», «giovane�
 4. Salva il lotto man mano in `domande-lavoro/<livello>/<gruppo>.json` e lancia il validatore sul file.
 5. Correggi gli errori; rileggi gli avvisi; verifica a mente la regola «una sola risposta».
 6. Ciò che non hai potuto confermare va in `<gruppo>.dubbi.md`, non nel lotto.
+7. Se consegni riserve (al massimo una per lettera oltre la quota), mettile in fondo al gruppo della lettera ed elencale per nome nel rapporto.
 
 Prima di consegnare un lotto controlla che: nessun errore del validatore; ogni voce ha la fonte; nessuna definizione
 contiene la risposta; nessuna formula che invecchia; il mix di categorie e di epoche rispetta le regole; il numero di voci
