@@ -486,6 +486,15 @@ const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 const LEVELS = { mista:"Mista", facile:"Facile", media:"Media", difficile:"Difficile" };
 let level = "mista";     // livello scelto: "mista" | "facile" | "media" | "difficile"
 try { const v = localStorage.getItem("passacalcio-level"); if (v in LEVELS) level = v; } catch(e){}
+/* ---- Domande già viste: salvate nel browser (localStorage), così non si ripetono tra partite.
+        Una domanda conta come "vista" solo quando compare davvero a schermo. ---- */
+const qid = q => q.letter + ":" + norm(q.answer);
+function loadSeen(){
+  try { const o = JSON.parse(localStorage.getItem("passacalcio-seen") || "{}"); return o && typeof o === "object" ? o : {}; }
+  catch(e){ return {}; }
+}
+function saveSeen(){ try { localStorage.setItem("passacalcio-seen", JSON.stringify(seen)); } catch(e){} }
+let seen = loadSeen();   // se localStorage non è disponibile, resta in memoria finché la pagina è aperta
 const lastPicked = {};   // ultima domanda uscita per lettera (per non ripeterla subito)
 
 /* ---- Pesca UNA domanda a caso per ogni lettera: il "mazzo" di questa partita.
@@ -495,8 +504,15 @@ function buildDeck(){
     // solo domande del livello scelto ("mista" = tutte); se per la lettera non ce ne sono, usa tutte
     let pool = QUESTIONS.filter(q => q.letter === L && (level === "mista" || q.level === level));
     if (!pool.length) pool = QUESTIONS.filter(q => q.letter === L);
-    const fresh = pool.filter(q => q !== lastPicked[L]);
-    const list = fresh.length ? fresh : pool;
+
+    // 1) pesca tra le domande MAI viste; 2) se sono finite, azzera la memoria di questo gruppo
+    //    e ricomincia (evitando comunque l'ultima uscita)
+    let list = pool.filter(q => !seen[qid(q)]);
+    if (!list.length){
+      pool.forEach(q => delete seen[qid(q)]); saveSeen();
+      list = pool.filter(q => q !== lastPicked[L]);
+      if (!list.length) list = pool;
+    }
     return lastPicked[L] = list[Math.floor(Math.random() * list.length)];
   });
 }
@@ -594,6 +610,7 @@ function paint(){
 /* ---- Mostra la domanda corrente ---- */
 function showQuestion(){
   const q = st.deck[st.cur];
+  if (!seen[qid(q)]){ seen[qid(q)] = 1; saveSeen(); }   // segna la domanda come vista
   $("kind").innerHTML = "Inizia con <b></b>";
   $("kind").querySelector("b").textContent = q.letter;
   $("def").textContent = q.definition;

@@ -19,6 +19,8 @@ Each entry has `letter`, `type` (always `"inizia"`), `level` (`"facile"`, `"medi
 The `answer` must always **start with the letter**. For people it is normally the surname with the full name in `variants`; if the surname doesn't start with the letter, use the name that does (e.g. answer `"Xabi Alonso"`, variants `["Alonso"]`).
 
 You can add as many questions as you like for each letter (row order doesn't matter): every game
-picks **one at random per letter**, avoiding the one used in the previous game when possible.
+picks **one at random per letter**, preferring questions the player has **never seen**. Seen questions are
+remembered in the browser (`localStorage`); when all the questions of a letter (within the chosen level)
+have been seen, that letter starts over. A question counts as seen only when it actually appears on screen.
 Every letter A–Z needs at least one question. Questions without a `level` only appear in *Mista*; for a single-level game each letter should have at least one question of that level (otherwise the game falls back to all that letter's questions). The browser console (F12) warns if an answer doesn't
 start with its letter or if a letter has no question.
