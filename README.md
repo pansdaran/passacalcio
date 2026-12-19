@@ -1,6 +1,6 @@
 # passacalcio-browser-game
 
-**Play online: https://pansdaran.github.io/passacalcio-browser-game/**
+**Play online: https://pansdaran.github.io/passacalcio/**
 
 Passacalcio is a single-file browser quiz game inspired by the Italian TV show *Passaparola*, with a football theme.
 
