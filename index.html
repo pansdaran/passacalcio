@@ -798,9 +798,9 @@ function nextIndex(from, status = st.status){      // vale per la ruota del gioc
    ============================================================ */
 const BOT_LEVELS = {
   //                 sa la risposta | passa se non la sa | secondi medi per pensare | ms per lettera scritta
-  amatore:        { name:"Amatore",        know:.50, pass:.70, think:7.0, ms:260 },
-  professionista: { name:"Professionista", know:.70, pass:.60, think:4.5, ms:200 },
-  fuoriclasse:    { name:"Fuoriclasse",    know:.86, pass:.50, think:3.7, ms:170 }
+  amatore:        { name:"Amatore",        know:.32, pass:.85, think:3.2, ms:190 },
+  professionista: { name:"Professionista", know:.50, pass:.80, think:2.0, ms:150 },
+  fuoriclasse:    { name:"Fuoriclasse",    know:.72, pass:.75, think:1.3, ms:110 }
 };
 const Q_LEVEL_ADJ   = { facile:+.15, media:0,  difficile:-.20 };  // le domande difficili riescono meno...
 const Q_LEVEL_THINK = { facile:.7,   media:1,  difficile:1.4 };   // ...e richiedono più tempo
@@ -813,23 +813,26 @@ function makeBot(key, rng = Math.random){
     key, name: cfg.name, rng,
     status: ALPHABET.split("").map(() => "idle"),   // come la ruota del giocatore: idle | ok | ko | pass
     laps:   ALPHABET.split("").map(() => 0),        // quante volte ha già passato ogni lettera
-    cur: 0, nextAt: 0, pending: null, done: false,
+    cur: 0, nextAt: 0, pending: null, done: false, endAt: Infinity,   // endAt: quando finisce la partita
 
     /* Decide cosa fare davanti alla domanda q. Restituisce:
          { kind:"answer", correct:true|false, delayMs }   oppure   { kind:"pass", delayMs } */
     decide(q, ctx = {}){
       const lap = ctx.lap || 0;                                         // 0 = prima volta, 1+ = giro successivo
+      const rush = (ctx.left ?? Infinity) < 12000;                      // ultimi 12 secondi: meglio tentare che passare
       // probabilità di sapere: dipende dal bot e dalla difficoltà della domanda; dimezza se l'ha già passata
       let p = Math.min(.97, Math.max(.05, cfg.know + (Q_LEVEL_ADJ[q.level] || 0)));
-      if (lap > 0) p *= .5;
+      if (lap > 0) p *= .25;
       // tempo di riflessione "umano": a campana intorno alla media, mai sotto 1,2 s
       const factor = Math.min(2.4, Math.max(.45, Math.exp(.35 * gauss(rng))));
-      const think = Math.max(1200, cfg.think * (Q_LEVEL_THINK[q.level] || 1) * 1000 * factor);
+      const think = Math.max(800, cfg.think * (Q_LEVEL_THINK[q.level] || 1) * 1000 * factor);
       const typing = n => 400 + n * cfg.ms * (.8 + .4 * rng());          // tempo per scrivere n lettere
       if (rng() < p)                                                     // la sa: risponde giusto
         return { kind:"answer", correct:true, delayMs: think + typing(q.answer.length) };
-      if (rng() < (lap > 0 ? cfg.pass * .7 : cfg.pass))                  // non la sa: di solito passa
-        return { kind:"pass", delayMs: Math.max(1200, think * .6) };
+      let passP = lap > 0 ? Math.max(cfg.pass, .95) : cfg.pass;           // ai giri successivi insiste a passare...
+      if (rush) passP *= .3;                                             // ...ma alla fine tira a indovinare
+      if (rng() < passP)                                                 // non la sa: di solito passa
+        return { kind:"pass", delayMs: Math.max(800, think * .6) };
       return { kind:"answer", correct:false,                             // oppure tira a indovinare e sbaglia
                delayMs: think * .9 + typing(5 + Math.floor(rng() * 5)) };
     }
@@ -838,7 +841,7 @@ function makeBot(key, rng = Math.random){
 
 /* Pianifica la prossima mossa del bot: chiede a decide() cosa fare e quando (from = istante in ms). */
 function botPlan(bot, deck, from){
-  bot.pending = bot.decide(deck[bot.cur], { lap: bot.laps[bot.cur] });
+  bot.pending = bot.decide(deck[bot.cur], { lap: bot.laps[bot.cur], left: bot.endAt - from });
   bot.nextAt = from + bot.pending.delayMs;
 }
 /* Esegue la mossa pianificata e prepara la successiva (a partire dall'istante in cui è avvenuta). */
@@ -873,7 +876,7 @@ function startGame(){
   };
   // sfida: il computer gioca la STESSA ruota, con il suo ritmo (decide() sceglie cosa fare e quando)
   const opp = $("opp").value;
-  if (BOT_LEVELS[opp]){ st.bot = makeBot(opp); botPlan(st.bot, st.deck, t0); }
+  if (BOT_LEVELS[opp]){ st.bot = makeBot(opp); st.bot.endAt = st.endAt; botPlan(st.bot, st.deck, t0); }
   $("intro").style.display = "none";
   $("play").style.display = "flex";
   $("summary").classList.remove("show");
