@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
 <title>Passacalcio</title>
+<script>
+/* tema e dimensione del testo salvati dall'utente, applicati subito (prima del disegno della pagina) */
+(function(){var d=document.documentElement,t,z;
+ try{t=localStorage.getItem("passacalcio-theme");z=localStorage.getItem("passacalcio-size");
+     if(!t&&matchMedia("(prefers-contrast: more)").matches)t="contrast";}catch(e){}
+ d.dataset.theme=["dark","light","contrast"].indexOf(t)>-1?t:"dark";
+ d.dataset.size=["normal","large","xlarge"].indexOf(z)>-1?z:"normal";})();
+</script>
 <meta name="claude:search" content="Passacalcio è un gioco a quiz a tema calcio ispirato al Passaparola: 26 lettere in cerchio, una definizione per ciascuna e 150 secondi per rispondere. Si digita la risposta, si può passare una lettera e riprenderla al giro dopo. Lettere azzurre, verdi, rosse o gialle su sfondo blu notte; funziona da computer e telefono.">
 
 <!-- ============================================================
@@ -258,13 +266,37 @@ const QUESTIONS = [
 
 <style>
   :root{
-    --bg:#071426; --bg2:#0d2347; --disc:#0f2a52; --line:rgba(255,255,255,.22);
+    --bg:#071426; --bg2:#0d2347; --disc:#0f2a52; --disc2:#16376a; --line:rgba(255,255,255,.22);
     --txt:#eaf2ff; --muted:#8fa8cc;
     --base:#2e9ae6;   /* azzurro: lettera non ancora giocata */
     --ok:#1fb25a;     /* verde: giusta */
     --ko:#e5484d;     /* rosso: sbagliata */
     --pass:#f5c518;   /* giallo: passata */
+    --on-pass:#3a2d00; --warn:#f5c518; --lb:rgba(255,255,255,.35);
+    --ok-t:var(--ok); --ko-t:var(--ko);   /* colori per il TESTO (nel tema ad alto contrasto sono più chiari) */
+    --panel:#071426; --field:rgba(0,0,0,.28); --soft:rgba(255,255,255,.07); --soft2:rgba(255,255,255,.12);
+    --ring:#fff; --ring-soft:rgba(255,255,255,.28); --ring-glow:rgba(255,255,255,.7); --ring-glow2:rgba(255,255,255,.9);
+    --ts:1; --tsi:1;  /* scala del testo: piena / attenuata (per le parti dentro il cerchio) */
   }
+  /* --- tema chiaro --- */
+  html[data-theme=light]{
+    --bg:#e9f0f9; --bg2:#ffffff; --disc:#d3e3f6; --disc2:#eef5fc; --line:rgba(11,27,51,.38);
+    --txt:#0b1b33; --muted:#3f5476; --base:#1b6fb8; --ok:#13803c; --ko:#c22727; --pass:#f5c518;
+    --on-pass:#2f2400; --warn:#8a5a00; --lb:rgba(11,27,51,.35);
+    --panel:#ffffff; --field:#ffffff; --soft:rgba(11,27,51,.07); --soft2:rgba(11,27,51,.12);
+    --ring:#0b1b33; --ring-soft:rgba(11,27,51,.25); --ring-glow:rgba(11,27,51,.45); --ring-glow2:rgba(11,27,51,.65);
+  }
+  /* --- tema ad alto contrasto --- */
+  html[data-theme=contrast]{
+    --bg:#000; --bg2:#000; --disc:#000; --disc2:#0a0a0a; --line:rgba(255,255,255,.9);
+    --txt:#fff; --muted:#e6e6e6; --base:#0a64c8; --ok:#0b8a3a; --ko:#d32020; --pass:#ffd400;
+    --on-pass:#000; --warn:#ffd400; --lb:#fff; --ok-t:#52f28a; --ko-t:#ff8080;
+    --panel:#000; --field:#000; --soft:rgba(255,255,255,.14); --soft2:rgba(255,255,255,.22);
+  }
+  /* --- dimensione del testo --- */
+  html[data-size=large]{--ts:1.3;--tsi:1.08}
+  html[data-size=xlarge]{--ts:1.6;--tsi:1.15}
+  :focus-visible{outline:3px solid var(--ring);outline-offset:2px}
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;height:100%}
   body{
@@ -277,43 +309,65 @@ const QUESTIONS = [
        display:flex;flex-direction:column;align-items:center;gap:10px}
 
   /* ---------- intestazione + contatori ---------- */
-  header{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px}
+  header{position:relative;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .hright{display:flex;align-items:center;gap:8px}
   h1{margin:0;font-size:clamp(20px,5vw,28px);letter-spacing:.5px;font-weight:800}
   h1 span{color:var(--base)}
   .counters{display:flex;gap:6px}
-  .chip{min-width:44px;text-align:center;padding:4px 9px;border-radius:99px;font-weight:700;font-size:14px;
-        background:rgba(255,255,255,.08);border:1px solid var(--line)}
-  .chip.ok{color:var(--ok)} .chip.ko{color:var(--ko)} .chip.pass{color:var(--pass)}
+  .chip{min-width:44px;text-align:center;padding:4px 9px;border-radius:99px;font-weight:700;font-size:calc(14px*var(--ts));
+        background:var(--soft);border:1px solid var(--line)}
+  .chip.ok{color:var(--ok-t)} .chip.ko{color:var(--ko-t)} .chip.pass{color:var(--warn)}
+
+  /* ---------- pannello accessibilità (tema + grandezza del testo) ---------- */
+  .gear{font:800 15px inherit;font-family:inherit;min-width:44px;min-height:34px;padding:4px 10px;border-radius:99px;
+        border:1px solid var(--line);background:var(--soft);color:var(--txt);cursor:pointer}
+  .setpanel{position:absolute;right:0;top:calc(100% + 6px);z-index:30;width:min(330px,100%);background:var(--panel);
+            border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+  .setpanel[hidden]{display:none}
+  .setpanel fieldset{border:0;margin:0 0 10px;padding:0}
+  .setpanel fieldset:last-child{margin:0}
+  .setpanel legend{font-weight:700;font-size:14px;color:var(--muted);padding:0;margin-bottom:6px}
+  .seg{display:flex;gap:6px;flex-wrap:wrap}
+  .seg button{flex:1;min-width:84px;font:700 14px inherit;font-family:inherit;padding:8px 6px;border-radius:10px;cursor:pointer;
+              color:var(--txt);background:var(--soft);border:2px solid var(--line)}
+  .seg button[aria-pressed=true],.lv[aria-pressed=true]{background:var(--base);border-color:var(--ring);color:#fff}
+  .seg button[aria-pressed=true]::before,.lv[aria-pressed=true]::before{content:"✓ "}
 
   /* ---------- tabellone circolare ---------- */
   /* container-type: tutte le misure interne usano "cqw" (% della larghezza del tabellone),
      così tutto scala da solo su telefono e computer. */
   .board{
-    position:relative; aspect-ratio:1; container-type:size;
+    position:relative; aspect-ratio:1; container-type:size; flex:none; /* flex:none: il cerchio non si schiaccia mai */
     width:min(100%, calc(100dvh - 150px), 640px); min-width:240px;
   }
   .board::before{ /* cerchio di centrocampo */
     content:""; position:absolute; inset:10.5%; border-radius:50%;
-    background:radial-gradient(circle at 50% 35%,#16376a,var(--disc));
+    background:radial-gradient(circle at 50% 35%,var(--disc2),var(--disc));
     border:.5cqw solid var(--line); box-shadow:inset 0 0 6cqw rgba(0,0,0,.35);
   }
   .letter{
     position:absolute; width:8.8cqw; height:8.8cqw; border-radius:50%;
     transform:translate(-50%,-50%);
-    display:grid; place-items:center; font-weight:800; font-size:4.3cqw;
-    background:var(--base); color:#fff; border:.35cqw solid rgba(255,255,255,.35);
+    display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1;
+    font-weight:800; font-size:4.3cqw;
+    background:var(--base); color:#fff; border:.35cqw solid var(--lb);
     transition:background .25s, transform .2s, box-shadow .2s;
     user-select:none;
   }
   .letter.ok{background:var(--ok)}
   .letter.ko{background:var(--ko)}
-  .letter.pass{background:var(--pass);color:#3a2d00}
+  .letter.pass{background:var(--pass);color:var(--on-pass)}
+  /* simbolo dentro la lettera: lo stato si capisce anche senza i colori (✓ giusta, ✗ sbagliata, • passata) */
+  .letter .sy{display:none;font-size:2.7cqw;margin-top:.3cqw}
+  .letter.ok .sy,.letter.ko .sy,.letter.pass .sy{display:block}
+  .letter.ok .ch,.letter.ko .ch,.letter.pass .ch{font-size:3.5cqw}
+  .letter.pass .sy{font-size:3.3cqw}
   .letter.cur{ /* lettera corrente evidenziata */
-    transform:translate(-50%,-50%) scale(1.28); z-index:2; border-color:#fff;
-    box-shadow:0 0 0 .7cqw rgba(255,255,255,.28),0 0 3cqw rgba(255,255,255,.7);
+    transform:translate(-50%,-50%) scale(1.28); z-index:2; border-color:var(--ring);
+    box-shadow:0 0 0 .7cqw var(--ring-soft),0 0 3cqw var(--ring-glow);
     animation:pulse 1.2s ease-in-out infinite;
   }
-  @keyframes pulse{50%{box-shadow:0 0 0 1.2cqw rgba(255,255,255,.12),0 0 4cqw rgba(255,255,255,.9)}}
+  @keyframes pulse{50%{box-shadow:0 0 0 1.2cqw var(--ring-soft),0 0 4cqw var(--ring-glow2)}}
 
   /* ---------- centro: timer, definizione, risposta ---------- */
   .center{
@@ -330,10 +384,10 @@ const QUESTIONS = [
   @keyframes shake{25%{transform:translate(-52%,-50%)}75%{transform:translate(-48%,-50%)}}
 
   .timer{font-size:11cqw;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:.2cqw}
-  .timer.warn{color:var(--pass)}
+  .timer.warn{color:var(--warn)}
   .timer.danger{color:var(--ko);animation:blink 1s steps(2) infinite}
   @keyframes blink{50%{opacity:.55}}
-  .bar{width:70%;height:1.1cqw;border-radius:9px;background:rgba(255,255,255,.14);overflow:hidden}
+  .bar{width:70%;height:1.1cqw;border-radius:9px;background:var(--soft2);overflow:hidden}
   .bar i{display:block;height:100%;width:100%;background:var(--base);transform-origin:left}
   .timer.warn~.bar i{background:var(--pass)} .timer.danger~.bar i{background:var(--ko)}
 
@@ -341,10 +395,11 @@ const QUESTIONS = [
   .kind b{color:#fff;background:var(--base);border-radius:1.2cqw;padding:0 1.4cqw;margin-left:.6cqw}
   .def{font-size:3.7cqw;line-height:1.25;margin:0;text-wrap:balance;max-height:21cqw;overflow:auto}
 
+  .qa{width:100%;display:flex;flex-direction:column;align-items:center;gap:1.6cqw}
   form{width:100%;display:flex}
   input[type=text]{
     width:100%; height:9.5cqw; min-height:36px; border-radius:99px;
-    border:.4cqw solid var(--line); background:rgba(0,0,0,.28); color:#fff; text-align:center;
+    border:.4cqw solid var(--line); background:var(--field); color:var(--txt); text-align:center;
     font:600 max(16px,4.4cqw) inherit; font-family:inherit; /* >=16px: evita lo zoom su iPhone */
     outline:none; padding:0 3cqw;
   }
@@ -352,14 +407,13 @@ const QUESTIONS = [
 
   /* schermata iniziale (dentro il cerchio) */
   .intro h2{margin:0 0 .5cqw;font-size:6.2cqw}
-  .intro p{margin:0;font-size:3.4cqw;line-height:1.3;color:var(--muted)}
+  .intro p{margin:0;font-size:calc(3.4cqw*var(--tsi));line-height:1.3;color:var(--muted)}
 
   /* scelta del livello di difficoltà */
   .levels{display:grid;grid-template-columns:1fr 1fr;gap:1.2cqw;margin:2cqw auto 0;width:92%}
-  .lv{font:700 3.1cqw inherit;font-family:inherit;cursor:pointer;color:var(--txt);padding:1.3cqw 0;border-radius:99px;
-      background:rgba(255,255,255,.07);border:.35cqw solid var(--line);transition:background .15s,border-color .15s}
-  .lv[aria-pressed=true]{background:var(--base);border-color:#fff;color:#fff}
-  .btn.ghost{background:rgba(255,255,255,.1);border:.35cqw solid var(--line)}
+  .lv{font:700 3.1cqw inherit;font-size:calc(3.1cqw*var(--tsi));font-family:inherit;cursor:pointer;color:var(--txt);padding:1.3cqw 0;border-radius:99px;
+      background:var(--soft);border:.35cqw solid var(--line);transition:background .15s,border-color .15s}
+  .btn.ghost{background:var(--soft2);border:.35cqw solid var(--line);color:var(--txt)}
   .summary .again{display:flex;gap:2cqw;justify-content:center}
   .summary .again .btn{font-size:max(14px,4.2cqw);padding:.7em 1.2em}
 
@@ -370,42 +424,51 @@ const QUESTIONS = [
   }
   .btn:active{transform:scale(.96)} .btn:hover{filter:brightness(1.1)}
   .btn.go{font-size:5cqw}
-  .btn.pass{background:var(--pass);color:#3a2d00}
+  .btn.pass{background:var(--pass);color:var(--on-pass)}
   .btn[disabled]{opacity:.4;pointer-events:none}
 
   /* ---------- sotto il tabellone ---------- */
   .under{width:100%;display:flex;flex-direction:column;align-items:center;gap:8px}
-  .status{min-height:1.4em;font-weight:600;font-size:15px;color:var(--muted);text-align:center}
-  .status.ok{color:var(--ok)} .status.ko{color:var(--ko)} .status.near{color:var(--pass)}
+  .status{min-height:1.4em;font-weight:600;font-size:calc(15px*var(--ts));color:var(--muted);text-align:center}
+  .status.ok{color:var(--ok-t)} .status.ko{color:var(--ko-t)} .status.near{color:var(--warn)}
   .actions{display:flex;gap:10px;width:min(100%,440px)}
-  .actions .btn{flex:1;font-size:18px;padding:.7em .5em}
+  .actions .btn{flex:1;font-size:min(calc(18px*var(--ts)),5.6vw);padding:.7em .3em;min-width:0}
   .btn.send{background:var(--ok)}
 
   /* ---------- riepilogo finale ---------- */
   .summary{
     position:absolute; inset:3%; z-index:5; border-radius:6cqw; overflow:auto;
-    background:#071426; border:.5cqw solid var(--line); padding:5cqw 5cqw 4cqw;
+    background:var(--panel); border:.5cqw solid var(--line); padding:5cqw 5cqw 4cqw;
     display:none; text-align:center;
   }
   .summary.show{display:block}
-  .summary .again{position:sticky;bottom:-4cqw;padding:2cqw 0 1cqw;background:linear-gradient(rgba(7,20,38,0),#071426 35%)}
+  .summary .again{position:sticky;bottom:-4cqw;padding:2cqw 0 1cqw;background:linear-gradient(transparent,var(--panel) 35%)}
   .summary h2{margin:0;font-size:7cqw}
-  .summary .sub{color:var(--muted);font-size:3.6cqw;margin:1cqw 0 3cqw}
+  .summary .sub{color:var(--muted);font-size:calc(3.6cqw*var(--tsi));margin:1cqw 0 3cqw}
   .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5cqw;margin-bottom:3cqw}
-  .stat{border-radius:3cqw;padding:2.5cqw 1cqw;background:rgba(255,255,255,.07);border:1px solid var(--line)}
+  .stat{border-radius:3cqw;padding:2.5cqw 1cqw;background:var(--soft);border:1px solid var(--line)}
   .stat b{display:block;font-size:9cqw;line-height:1}
   .stat span{font-size:3.2cqw;color:var(--muted);text-transform:uppercase;letter-spacing:.2cqw}
-  .stat.ok b{color:var(--ok)} .stat.ko b{color:var(--ko)} .stat.pass b{color:var(--pass)}
-  .review{text-align:left;font-size:3.4cqw;margin:0 0 3cqw;padding:0;list-style:none;
+  .stat.ok b{color:var(--ok-t)} .stat.ko b{color:var(--ko-t)} .stat.pass b{color:var(--warn)}
+  .review{text-align:left;font-size:calc(3.4cqw*var(--tsi));margin:0 0 3cqw;padding:0;list-style:none;
           display:grid;grid-template-columns:1fr 1fr;gap:1.2cqw 3cqw}
   .review li{display:flex;gap:1.5cqw;align-items:center}
   .review i{flex:none;width:5cqw;height:5cqw;border-radius:50%;display:grid;place-items:center;
             font-style:normal;font-weight:800;font-size:3cqw;color:#fff}
-  .review i.ko{background:var(--ko)} .review i.pass{background:var(--pass);color:#3a2d00} .review i.idle{background:var(--base)}
+  .review i.ko{background:var(--ko)} .review i.pass{background:var(--pass);color:var(--on-pass)} .review i.idle{background:var(--base)}
   .review small{display:block;color:var(--muted);font-size:2.8cqw;margin-top:2cqw;grid-column:1/-1}
 
-  /* telefoni bassi / tastiera aperta: più spazio al tabellone */
-  @media (max-height:640px){ header{display:none} .board{width:min(100%,calc(100dvh - 100px),640px)} }
+  /* testo grande: definizione e casella di risposta passano SOTTO il cerchio, dove c'è più spazio */
+  .qaslot{display:none;width:100%;max-width:560px}
+  html[data-play="1"]:not([data-size=normal]) .qaslot{display:block}
+  .qaslot .qa{gap:10px}
+  .qaslot .def{font-size:calc(18px*var(--ts));line-height:1.3;max-height:none}
+  .qaslot input[type=text]{height:auto;min-height:0;padding:.5em 1em;font-size:calc(18px*var(--ts));border-width:2px}
+  html:not([data-size=normal]) .timer{font-size:14cqw}
+  html:not([data-size=normal]) .kind{font-size:4.2cqw}
+
+  /* telefoni bassi / tastiera aperta: più spazio al tabellone (il titolo sparisce, restano punteggio e impostazioni) */
+  @media (max-height:640px){ h1{display:none} header{justify-content:flex-end} .board{width:min(100%,calc(100dvh - 130px),640px)} }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -414,14 +477,32 @@ const QUESTIONS = [
 <div class="app">
   <header>
     <h1>⚽ Passa<span>calcio</span></h1>
-    <div class="counters" aria-label="Punteggio">
-      <div class="chip ok"   id="cOk">0</div>
-      <div class="chip ko"   id="cKo">0</div>
-      <div class="chip pass" id="cPass">0</div>
+    <div class="hright">
+      <div class="counters" role="group" aria-label="Punteggio">
+        <div class="chip ok"   id="cOk">✓ 0</div>
+        <div class="chip ko"   id="cKo">✗ 0</div>
+        <div class="chip pass" id="cPass">• 0</div>
+      </div>
+      <button class="gear" id="btnSet" type="button" title="Accessibilità: tema e testo" aria-label="Accessibilità: tema e dimensione del testo"
+              aria-expanded="false" aria-controls="setPanel">Aa</button>
+    </div>
+    <div class="setpanel" id="setPanel" hidden>
+      <fieldset><legend>Tema</legend>
+        <div class="seg" data-pref="theme">
+          <button type="button" data-v="dark">Scuro</button>
+          <button type="button" data-v="light">Chiaro</button>
+          <button type="button" data-v="contrast">Alto contrasto</button>
+        </div></fieldset>
+      <fieldset><legend>Dimensione del testo</legend>
+        <div class="seg" data-pref="size">
+          <button type="button" data-v="normal">Normale</button>
+          <button type="button" data-v="large">Grande</button>
+          <button type="button" data-v="xlarge">Molto grande</button>
+        </div></fieldset>
     </div>
   </header>
 
-  <main class="board" id="board">
+  <main class="board" id="board" role="group" aria-label="Le 26 lettere">
     <!-- le 26 lettere vengono create da JavaScript -->
 
     <section class="center" id="center">
@@ -443,11 +524,13 @@ const QUESTIONS = [
         <div class="timer" id="timer" aria-live="off">02:30</div>
         <div class="bar"><i id="barFill"></i></div>
         <div class="kind" id="kind"></div>
-        <p class="def" id="def"></p>
-        <form id="form" autocomplete="off">
-          <input type="text" id="answer" placeholder="Scrivi la risposta…" enterkeyhint="send"
-                 autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Risposta">
-        </form>
+        <div class="qa" id="qa">
+          <p class="def" id="def" aria-live="polite"></p>
+          <form id="form" autocomplete="off">
+            <input type="text" id="answer" placeholder="Scrivi la risposta…" enterkeyhint="send"
+                   autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Risposta">
+          </form>
+        </div>
       </div>
     </section>
 
@@ -467,6 +550,8 @@ const QUESTIONS = [
       </div>
     </section>
   </main>
+
+  <div class="qaslot" id="qaSlot"></div>
 
   <div class="under">
     <div class="status" id="status" role="status" aria-live="polite"></div>
@@ -587,7 +672,9 @@ let st = null; // { status:[], cur, endAt, timerId, over, guesses:[] }
     const ang = -Math.PI/2 + i * 2*Math.PI/ALPHABET.length;
     const el = document.createElement("div");
     el.className = "letter";
-    el.textContent = letter;
+    el.innerHTML = '<span class="ch"></span><span class="sy" aria-hidden="true"></span>';
+    el.firstChild.textContent = letter;
+    el.setAttribute("role", "img");
     el.style.left = (50 + R*Math.cos(ang)) + "%";
     el.style.top  = (50 + R*Math.sin(ang)) + "%";
     board.appendChild(el);
@@ -596,15 +683,20 @@ let st = null; // { status:[], cur, endAt, timerId, over, guesses:[] }
 })();
 
 /* ---- Aggiorna colori lettere e contatori ---- */
+const SYMBOL = { ok:"✓", ko:"✗", pass:"•" };                       // simbolo dentro la lettera
+const STATE_TXT = { idle:"da giocare", ok:"giusta", ko:"sbagliata", pass:"passata" };
 function paint(){
   letterEls.forEach((el, i) => {
-    const s = st ? st.status[i] : "idle";
-    el.className = "letter" + (s !== "idle" ? " " + s : "") + (st && !st.over && st.cur === i ? " cur" : "");
+    const s = st ? st.status[i] : "idle", cur = st && !st.over && st.cur === i;
+    el.className = "letter" + (s !== "idle" ? " " + s : "") + (cur ? " cur" : "");
+    el.lastChild.textContent = SYMBOL[s] || "";
+    el.setAttribute("aria-label", ALPHABET[i] + ", " + STATE_TXT[s] + (cur ? ", lettera corrente" : ""));
   });
   const count = k => st ? st.status.filter(s => s === k).length : 0;
-  $("cOk").textContent = count("ok");
-  $("cKo").textContent = count("ko");
-  $("cPass").textContent = count("pass");
+  [["cOk","ok","✓","Giuste"],["cKo","ko","✗","Sbagliate"],["cPass","pass","•","Passate"]].forEach(([id,k,sym,name]) => {
+    $(id).textContent = sym + " " + count(k);
+    $(id).setAttribute("aria-label", name + ": " + count(k));
+  });
 }
 
 /* ---- Mostra la domanda corrente ---- */
@@ -651,6 +743,7 @@ function startGame(){
   $("play").style.display = "flex";
   $("summary").classList.remove("show");
   $("btnPass").disabled = false; $("btnSend").disabled = false;
+  document.documentElement.dataset.play = "1";
   setStatus("");
   showQuestion();
   tick();
@@ -722,6 +815,7 @@ function endGame(title){
   if (!st || st.over) return;
   st.over = true; clearInterval(st.timerId);
   $("btnPass").disabled = true; $("btnSend").disabled = true;
+  document.documentElement.dataset.play = "";
   input.blur(); paint();
 
   const c = k => st.status.filter(s => s === k).length;
@@ -738,7 +832,8 @@ function endGame(title){
     const li = document.createElement("li");
     const badge = document.createElement("i");
     badge.className = s === "idle" ? "idle" : s; badge.textContent = q.letter;
-    li.append(badge, document.createTextNode(q.answer));
+    const sym = { ko:"✗ ", pass:"• ", idle:"○ " }[s] || "";   // simbolo anche nell'elenco, non solo il colore
+    li.append(badge, document.createTextNode(sym + q.answer));
     ul.appendChild(li);
   });
   if (idle){
@@ -762,6 +857,7 @@ paintLevels();
 
 /* ---- Torna alla schermata iniziale (per cambiare livello) ---- */
 function showMenu(){
+  document.documentElement.dataset.play = "";
   if (st) clearInterval(st.timerId);
   st = null; paint(); setStatus("");
   $("summary").classList.remove("show");
@@ -770,6 +866,35 @@ function showMenu(){
   $("btnPass").disabled = true; $("btnSend").disabled = true;
 }
 $("btnMenu").addEventListener("click", showMenu);
+
+/* ---- Accessibilità: tema e dimensione del testo (salvati nel browser) ---- */
+const PREFS = { theme:["dark","light","contrast"], size:["normal","large","xlarge"] };
+function paintPrefs(){
+  document.querySelectorAll(".seg").forEach(seg => seg.querySelectorAll("button").forEach(b =>
+    b.setAttribute("aria-pressed", b.dataset.v === document.documentElement.dataset[seg.dataset.pref])));
+}
+// con il testo grande, definizione e casella di risposta stanno sotto il cerchio (più spazio)
+function placeQA(){
+  const big = document.documentElement.dataset.size !== "normal";
+  const target = big ? $("qaSlot") : $("play");
+  if ($("qa").parentNode !== target) target.appendChild($("qa"));
+}
+function setPref(k, v){
+  if (!PREFS[k].includes(v)) return;
+  document.documentElement.dataset[k] = v;
+  try { localStorage.setItem("passacalcio-" + k, v); } catch(e){}
+  paintPrefs(); if (k === "size") placeQA();
+}
+document.querySelectorAll(".seg").forEach(seg => seg.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (b) setPref(seg.dataset.pref, b.dataset.v);
+}));
+function toggleSet(open){ $("setPanel").hidden = !open; $("btnSet").setAttribute("aria-expanded", open); }
+$("btnSet").addEventListener("click", () => toggleSet($("setPanel").hidden));
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("setPanel").hidden){ toggleSet(false); $("btnSet").focus(); } });
+document.addEventListener("click", e => {
+  if (!$("setPanel").hidden && !$("setPanel").contains(e.target) && e.target !== $("btnSet")) toggleSet(false);
+});
+paintPrefs(); placeQA();
 
 $("btnStart").addEventListener("click", startGame);
 $("btnAgain").addEventListener("click", startGame);
