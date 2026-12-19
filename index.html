@@ -435,6 +435,28 @@ const QUESTIONS = [
   .actions .btn{flex:1;font-size:min(calc(18px*var(--ts)),5.6vw);padding:.7em .3em;min-width:0}
   .btn.send{background:var(--ok)}
 
+  /* ---------- sfida contro il computer ---------- */
+  .opp{display:flex;align-items:center;gap:8px;width:min(100%,440px)}
+  .opp label{font-weight:700;font-size:calc(15px*var(--ts));color:var(--muted)}
+  .opp select{flex:1;min-width:0;min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--field);color:var(--txt);
+              font-family:inherit;font-weight:600;font-size:max(16px,calc(16px*var(--ts)));padding:0 10px}
+  html[data-play="1"] .opp{display:none}
+  .botpanel{width:min(100%,440px);border:1px solid var(--line);border-radius:14px;padding:8px 10px;background:var(--soft)}
+  .botpanel[hidden]{display:none}
+  .bothead{display:flex;justify-content:space-between;gap:8px;font-size:calc(14px*var(--ts));margin-bottom:6px}
+  .bgrid{display:grid;grid-template-columns:repeat(13,1fr);gap:4px}
+  .bc{aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;
+      font-weight:800;font-size:11px;background:var(--base);color:#fff;border:1.5px solid var(--lb)}
+  .bc .sy{display:none;font-size:7px;margin-top:1px}
+  .bc.ok{background:var(--ok)} .bc.ko{background:var(--ko)} .bc.pass{background:var(--pass);color:var(--on-pass)}
+  .bc.ok .sy,.bc.ko .sy,.bc.pass .sy{display:block}
+  .bc.cur{border-color:var(--ring);box-shadow:0 0 0 2px var(--ring-soft)}
+  .vs{margin:0 0 3cqw;padding:2.5cqw 3cqw;border-radius:3cqw;border:1px solid var(--line);background:var(--soft);
+      font-size:calc(3.6cqw*var(--tsi))}
+  .vs[hidden]{display:none}
+  .vs strong{display:block;font-size:1.25em;margin-bottom:.4cqw}
+  .vs span{color:var(--muted)}
+
   /* ---------- riepilogo finale ---------- */
   .summary{
     position:absolute; inset:3%; z-index:5; border-radius:6cqw; overflow:auto;
@@ -538,6 +560,7 @@ const QUESTIONS = [
     <section class="summary" id="summary" aria-live="polite">
       <h2 id="sumTitle">Fine partita!</h2>
       <div class="sub" id="sumSub"></div>
+      <div class="vs" id="vs" hidden><strong id="vsWho"></strong><span id="vsDetail"></span></div>
       <div class="stats">
         <div class="stat ok"><b id="sOk">0</b><span>Giuste</span></div>
         <div class="stat ko"><b id="sKo">0</b><span>Sbagliate</span></div>
@@ -555,10 +578,24 @@ const QUESTIONS = [
 
   <div class="under">
     <div class="status" id="status" role="status" aria-live="polite"></div>
+    <div class="opp" id="oppRow">
+      <label for="opp">Sfida</label>
+      <select id="opp">
+        <option value="solo">Da solo</option>
+        <option value="amatore">Computer: Amatore</option>
+        <option value="professionista">Computer: Professionista</option>
+        <option value="fuoriclasse">Computer: Fuoriclasse</option>
+      </select>
+    </div>
     <div class="actions">
       <button class="btn send" id="btnSend" type="button" disabled>Rispondi</button>
       <button class="btn pass" id="btnPass" type="button" disabled>Passaparola</button>
     </div>
+    <!-- la ruota del computer (solo nelle sfide) -->
+    <section class="botpanel" id="botPanel" hidden aria-label="Avversario: computer">
+      <div class="bothead"><strong id="botName">Computer</strong><span id="botScore"></span></div>
+      <div class="bgrid" id="botGrid"></div>
+    </section>
   </div>
 </div>
 
@@ -683,6 +720,35 @@ let st = null; // { status:[], cur, endAt, timerId, over, guesses:[] }
 })();
 
 /* ---- Aggiorna colori lettere e contatori ---- */
+/* ---- La ruota in miniatura del computer (2 righe da 13 lettere) ---- */
+const botCells = [...ALPHABET].map(L => {
+  const el = document.createElement("div");
+  el.innerHTML = '<span class="ch"></span><span class="sy" aria-hidden="true"></span>';
+  el.firstChild.textContent = L; el.className = "bc";
+  $("botGrid").appendChild(el);
+  return el;
+});
+function paintBot(){
+  const b = st && st.bot;
+  $("botPanel").hidden = !b; if (!b) return;
+  $("botName").textContent = "Computer · " + b.name;
+  const c = k => b.status.filter(s => s === k).length;
+  $("botScore").textContent = `✓ ${c("ok")}  ✗ ${c("ko")}  • ${c("pass")}`;
+  botCells.forEach((el, i) => {
+    const s = b.status[i];
+    el.className = "bc" + (s !== "idle" ? " " + s : "") + (!b.done && !st.over && b.cur === i ? " cur" : "");
+    el.lastChild.textContent = SYMBOL[s] || "";
+  });
+}
+/* Applica le mosse del bot "scadute" fino a ora (mai oltre la fine della partita). */
+function botCatchUp(){
+  const b = st && st.bot; if (!b) return;
+  const limit = Math.min(performance.now(), st.endAt);
+  let moved = false, guard = 0;
+  while (!b.done && b.nextAt <= limit && guard++ < 200){ botStep(b, st.deck); moved = true; }
+  if (moved) paintBot();
+}
+
 const SYMBOL = { ok:"✓", ko:"✗", pass:"•" };                       // simbolo dentro la lettera
 const STATE_TXT = { idle:"da giocare", ok:"giusta", ko:"sbagliata", pass:"passata" };
 function paint(){
@@ -697,6 +763,7 @@ function paint(){
     $(id).textContent = sym + " " + count(k);
     $(id).setAttribute("aria-label", name + ": " + count(k));
   });
+  paintBot();
 }
 
 /* ---- Mostra la domanda corrente ---- */
@@ -713,14 +780,77 @@ function showQuestion(){
 
 /* ---- Prossima lettera ancora in gioco (giuste/sbagliate vengono saltate).
         Le "passate" restano nel giro e tornano al giro successivo. ---- */
-function nextIndex(from){
-  const n = st.deck.length;
+function nextIndex(from, status = st.status){      // vale per la ruota del giocatore e per quella del bot
+  const n = status.length;
   for (let k = 1; k <= n; k++){
     const i = (from + k) % n;
-    if (st.status[i] === "idle" || st.status[i] === "pass") return i;
+    if (status[i] === "idle" || status[i] === "pass") return i;
   }
   return -1; // ruota completata
 }
+
+/* ============================================================
+   3) AVVERSARIO: IL COMPUTER
+   ------------------------------------------------------------
+   Il bot è un "giocatore" con la sua ruota (le stesse 26 domande del giocatore).
+   Non scrive nulla: decide() sceglie, tirando a probabilità, se RISPONDERE
+   (giusto o sbagliato) oppure PASSARE, e dopo quanto tempo. Così non è mai istantaneo.
+   ============================================================ */
+const BOT_LEVELS = {
+  //                 sa la risposta | passa se non la sa | secondi medi per pensare | ms per lettera scritta
+  amatore:        { name:"Amatore",        know:.50, pass:.70, think:7.0, ms:260 },
+  professionista: { name:"Professionista", know:.70, pass:.60, think:4.5, ms:200 },
+  fuoriclasse:    { name:"Fuoriclasse",    know:.86, pass:.50, think:3.7, ms:170 }
+};
+const Q_LEVEL_ADJ   = { facile:+.15, media:0,  difficile:-.20 };  // le domande difficili riescono meno...
+const Q_LEVEL_THINK = { facile:.7,   media:1,  difficile:1.4 };   // ...e richiedono più tempo
+
+const gauss = rng => Math.sqrt(-2 * Math.log(1 - rng())) * Math.cos(2 * Math.PI * rng());   // numero "a campana"
+
+function makeBot(key, rng = Math.random){
+  const cfg = BOT_LEVELS[key];
+  return {
+    key, name: cfg.name, rng,
+    status: ALPHABET.split("").map(() => "idle"),   // come la ruota del giocatore: idle | ok | ko | pass
+    laps:   ALPHABET.split("").map(() => 0),        // quante volte ha già passato ogni lettera
+    cur: 0, nextAt: 0, pending: null, done: false,
+
+    /* Decide cosa fare davanti alla domanda q. Restituisce:
+         { kind:"answer", correct:true|false, delayMs }   oppure   { kind:"pass", delayMs } */
+    decide(q, ctx = {}){
+      const lap = ctx.lap || 0;                                         // 0 = prima volta, 1+ = giro successivo
+      // probabilità di sapere: dipende dal bot e dalla difficoltà della domanda; dimezza se l'ha già passata
+      let p = Math.min(.97, Math.max(.05, cfg.know + (Q_LEVEL_ADJ[q.level] || 0)));
+      if (lap > 0) p *= .5;
+      // tempo di riflessione "umano": a campana intorno alla media, mai sotto 1,2 s
+      const factor = Math.min(2.4, Math.max(.45, Math.exp(.35 * gauss(rng))));
+      const think = Math.max(1200, cfg.think * (Q_LEVEL_THINK[q.level] || 1) * 1000 * factor);
+      const typing = n => 400 + n * cfg.ms * (.8 + .4 * rng());          // tempo per scrivere n lettere
+      if (rng() < p)                                                     // la sa: risponde giusto
+        return { kind:"answer", correct:true, delayMs: think + typing(q.answer.length) };
+      if (rng() < (lap > 0 ? cfg.pass * .7 : cfg.pass))                  // non la sa: di solito passa
+        return { kind:"pass", delayMs: Math.max(1200, think * .6) };
+      return { kind:"answer", correct:false,                             // oppure tira a indovinare e sbaglia
+               delayMs: think * .9 + typing(5 + Math.floor(rng() * 5)) };
+    }
+  };
+}
+
+/* Pianifica la prossima mossa del bot: chiede a decide() cosa fare e quando (from = istante in ms). */
+function botPlan(bot, deck, from){
+  bot.pending = bot.decide(deck[bot.cur], { lap: bot.laps[bot.cur] });
+  bot.nextAt = from + bot.pending.delayMs;
+}
+/* Esegue la mossa pianificata e prepara la successiva (a partire dall'istante in cui è avvenuta). */
+function botStep(bot, deck){
+  const a = bot.pending, i = bot.cur;
+  if (a.kind === "pass"){ bot.status[i] = "pass"; bot.laps[i]++; }
+  else bot.status[i] = a.correct ? "ok" : "ko";
+  const n = nextIndex(i, bot.status);
+  if (n === -1){ bot.done = true; bot.pending = null; return; }        // ruota completata
+  bot.cur = n; botPlan(bot, deck, bot.nextAt);
+}
+
 
 function setStatus(text, cls){
   const s = $("status"); s.textContent = text; s.className = "status" + (cls ? " " + cls : "");
@@ -734,11 +864,16 @@ function flash(cls){
 
 /* ---- Avvio partita ---- */
 function startGame(){
+  const t0 = performance.now();
   st = {
     deck: buildDeck(),                       // domande casuali di questa partita
     status: ALPHABET.split("").map(() => "idle"), cur: 0, over: false, guesses: {}, retried: {},
-    endAt: performance.now() + GAME_SECONDS * 1000   // il timer parte solo ora
+    endAt: t0 + GAME_SECONDS * 1000,         // il timer parte solo ora
+    bot: null
   };
+  // sfida: il computer gioca la STESSA ruota, con il suo ritmo (decide() sceglie cosa fare e quando)
+  const opp = $("opp").value;
+  if (BOT_LEVELS[opp]){ st.bot = makeBot(opp); botPlan(st.bot, st.deck, t0); }
   $("intro").style.display = "none";
   $("play").style.display = "flex";
   $("summary").classList.remove("show");
@@ -752,6 +887,7 @@ function startGame(){
 
 /* ---- Timer ---- */
 function tick(){
+  botCatchUp();
   const left = Math.max(0, st.endAt - performance.now());
   const sec = Math.ceil(left / 1000);
   const t = $("timer");
@@ -813,6 +949,7 @@ function advance(){
 /* ---- Fine partita + riepilogo ---- */
 function endGame(title){
   if (!st || st.over) return;
+  botCatchUp();
   st.over = true; clearInterval(st.timerId);
   $("btnPass").disabled = true; $("btnSend").disabled = true;
   document.documentElement.dataset.play = "";
@@ -823,6 +960,20 @@ function endGame(title){
   $("sumTitle").textContent = title;
   $("sumSub").textContent = `Livello ${LEVELS[level]} · ` + (ok === 26 ? "perfetto, sei un fuoriclasse 🏆" : `hai indovinato ${ok} lettere su 26.`);
   $("sOk").textContent = ok; $("sKo").textContent = ko; $("sPass").textContent = pa;
+
+  // Sfida: chi ha vinto? (più giuste; a parità, meno errori)
+  const vs = $("vs");
+  if (st.bot){
+    const b = st.bot, bc = k => b.status.filter(s => s === k).length, bOk = bc("ok"), bKo = bc("ko");
+    $("vsWho").textContent =
+      ok > bOk ? `Hai vinto! ${ok} a ${bOk}` :
+      ok < bOk ? `Ha vinto il computer: ${bOk} a ${ok}` :
+      ko < bKo ? `Pareggio ${ok} a ${bOk}, ma hai meno errori: vinci tu!` :
+      ko > bKo ? `Pareggio ${ok} a ${bOk}, ma il computer ha meno errori: vince lui` :
+                 `Pareggio perfetto: ${ok} a ${bOk}`;
+    $("vsDetail").textContent = `Computer (${b.name}): ✓ ${bOk}  ✗ ${bKo}  • ${bc("pass")}`;
+    vs.hidden = false;
+  } else vs.hidden = true;
 
   // Elenco delle lettere da ripassare con la risposta corretta
   const ul = $("review"); ul.innerHTML = "";
@@ -854,6 +1005,10 @@ document.querySelectorAll(".lv").forEach(b => b.addEventListener("click", () => 
   try { localStorage.setItem("passacalcio-level", level); } catch(e){}
 }));
 paintLevels();
+
+/* ---- Scelta dell'avversario (ricordata nel browser) ---- */
+try { const v = localStorage.getItem("passacalcio-opp"); if (v === "solo" || BOT_LEVELS[v]) $("opp").value = v; } catch(e){}
+$("opp").addEventListener("change", () => { try { localStorage.setItem("passacalcio-opp", $("opp").value); } catch(e){} });
 
 /* ---- Torna alla schermata iniziale (per cambiare livello) ---- */
 function showMenu(){
