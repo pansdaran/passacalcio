@@ -9,7 +9,9 @@
 <!-- ============================================================
      1) DOMANDE  (struttura dati separata dal codice del gioco)
      ------------------------------------------------------------
-     Ogni voce:
+     Puoi inserire quante domande vuoi per ogni lettera: a ogni
+     partita il gioco ne sceglie UNA a caso per lettera.
+     L'ordine delle righe non conta. Ogni voce:
        letter     -> lettera A-Z
        type       -> "inizia" (la risposta INIZIA con la lettera)
                      "contiene" (la risposta CONTIENE la lettera)
@@ -44,7 +46,35 @@ const QUESTIONS = [
   { letter: "W", type: "inizia",   definition: "Celebre stadio di Londra che ospita le finali inglesi.",                              answer: "Wembley",    variants: ["Stadio di Wembley"] },
   { letter: "X", type: "inizia",   definition: "Regista catalano, anima del Barcellona di Guardiola e della Spagna campione del mondo 2010.", answer: "Xavi", variants: ["Xavi Hernandez"] },
   { letter: "Y", type: "contiene", definition: "Squadra tedesca di Monaco di Baviera, la più titolata di Germania.",                  answer: "Bayern",     variants: ["Bayern Monaco", "Bayern Munich", "FC Bayern"] },
-  { letter: "Z", type: "inizia",   definition: "Fuoriclasse francese, celebre per la testata nella finale del 2006.",                 answer: "Zidane",     variants: ["Zinedine Zidane"] }
+  { letter: "Z", type: "inizia",   definition: "Fuoriclasse francese, celebre per la testata nella finale del 2006.",                 answer: "Zidane",     variants: ["Zinedine Zidane"] },
+
+  /* ----- seconde domande (alternative alle precedenti) ----- */
+  { letter: "A", type: "inizia",   definition: "Squadra bergamasca, in nerazzurro, vincitrice dell'Europa League nel 2024.",           answer: "Atalanta",   variants: ["Atalanta BC"] },
+  { letter: "B", type: "inizia",   definition: "Squadra rossoblù del capoluogo dell'Emilia-Romagna.",                                  answer: "Bologna",    variants: ["Bologna FC"] },
+  { letter: "C", type: "inizia",   definition: "Si batte dalla bandierina quando il pallone esce dalla linea di fondo toccato da un difensore.", answer: "Corner", variants: ["Calcio d'angolo"] },
+  { letter: "D", type: "inizia",   definition: "Portiere azzurro, miglior giocatore dell'Europeo 2021, ex Milan e PSG.",               answer: "Donnarumma", variants: ["Gianluigi Donnarumma"] },
+  { letter: "E", type: "inizia",   definition: "Attaccante camerunese dell'Inter del Triplete.",                                       answer: "Eto'o",      variants: ["Samuel Eto'o"] },
+  { letter: "F", type: "inizia",   definition: "Posizione irregolare di un attaccante rispetto all'ultimo difensore al momento del passaggio.", answer: "Fuorigioco", variants: ["Fuori gioco"] },
+  { letter: "G", type: "inizia",   definition: "Mediano del Milan e campione del mondo 2006, detto «Ringhio».",                        answer: "Gattuso",    variants: ["Rino Gattuso", "Gennaro Gattuso"] },
+  { letter: "H", type: "contiene", definition: "Squadra inglese di Old Trafford, dalla maglia rossa.",                                 answer: "Manchester United", variants: ["Man United", "Manchester Utd"] },
+  { letter: "I", type: "inizia",   definition: "Centrocampista spagnolo, autore del gol decisivo nella finale del Mondiale 2010.",     answer: "Iniesta",    variants: ["Andres Iniesta"] },
+  { letter: "J", type: "inizia",   definition: "Centrocampista italo-brasiliano, campione d'Europa con l'Italia nel 2021.",            answer: "Jorginho",   variants: [] },
+  { letter: "K", type: "inizia",   definition: "Ala georgiana del Napoli dello scudetto 2023.",                                        answer: "Kvaratskhelia", variants: ["Kvara", "Khvicha Kvaratskhelia"] },
+  { letter: "L", type: "inizia",   definition: "Attaccante belga e potente centravanti, passato da Inter e Roma.",                     answer: "Lukaku",     variants: ["Romelu Lukaku"] },
+  { letter: "M", type: "inizia",   definition: "Fuoriclasse argentino, campione del mondo 2022 e più volte Pallone d'Oro.",            answer: "Messi",      variants: ["Lionel Messi"] },
+  { letter: "N", type: "inizia",   definition: "Fuoriclasse ceco della Juventus, Pallone d'Oro 2003.",                                 answer: "Nedved",     variants: ["Pavel Nedved"] },
+  { letter: "O", type: "inizia",   definition: "Nazionale «arancione» del calcio totale.",                                             answer: "Olanda",     variants: [] },
+  { letter: "P", type: "inizia",   definition: "Fantasista francese della Juventus, Pallone d'Oro nel 1983, 1984 e 1985.",             answer: "Platini",    variants: ["Michel Platini"] },
+  { letter: "Q", type: "inizia",   definition: "Fase a eliminazione diretta che precede le semifinali.",                               answer: "Quarti di finale", variants: ["Quarti"] },
+  { letter: "R", type: "inizia",   definition: "«Golden boy» del Milan, Pallone d'Oro 1969.",                                          answer: "Rivera",     variants: ["Gianni Rivera"] },
+  { letter: "S", type: "inizia",   definition: "Il titolo di campione d'Italia.",                                                      answer: "Scudetto",   variants: [] },
+  { letter: "T", type: "inizia",   definition: "Squadra granata, rivale cittadina della Juventus.",                                    answer: "Torino",     variants: ["Torino FC"] },
+  { letter: "U", type: "inizia",   definition: "Squadra friulana dalla maglia bianconera.",                                            answer: "Udinese",    variants: [] },
+  { letter: "V", type: "inizia",   definition: "Sistema video che assiste l'arbitro (sigla).",                                         answer: "VAR",        variants: ["Video Assistant Referee"] },
+  { letter: "W", type: "inizia",   definition: "Attaccante liberiano del Milan, Pallone d'Oro 1995.",                                  answer: "Weah",       variants: ["George Weah"] },
+  { letter: "X", type: "inizia",   definition: "Centrocampista svizzero, ex Arsenal e Bayer Leverkusen.",                              answer: "Xhaka",      variants: ["Granit Xhaka"] },
+  { letter: "Y", type: "contiene", definition: "Attaccante argentino detto «la Joya», ex Juventus e Roma.",                            answer: "Dybala",     variants: ["Paulo Dybala"] },
+  { letter: "Z", type: "inizia",   definition: "Portiere e capitano dell'Italia campione del mondo nel 1982.",                         answer: "Zoff",       variants: ["Dino Zoff"] }
 ];
 </script>
 
@@ -251,6 +281,19 @@ const QUESTIONS = [
    2) LOGICA DI GIOCO
    ============================================================ */
 const GAME_SECONDS = 150;
+const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const lastPicked = {};   // ultima domanda uscita per lettera (per non ripeterla subito)
+
+/* ---- Pesca UNA domanda a caso per ogni lettera: il "mazzo" di questa partita.
+        Se per la lettera ci sono più domande, evita quella uscita nella partita prima. ---- */
+function buildDeck(){
+  return [...ALPHABET].map(L => {
+    const pool = QUESTIONS.filter(q => q.letter === L);
+    const fresh = pool.filter(q => q !== lastPicked[L]);
+    const list = fresh.length ? fresh : pool;
+    return lastPicked[L] = list[Math.floor(Math.random() * list.length)];
+  });
+}
 
 /* ---- Normalizzazione: ignora maiuscole, accenti, spazi e punteggiatura ----
    "  Paolo  MALDINI " -> "paolomaldini" ;  "Kakà" -> "kaka" */
@@ -269,10 +312,12 @@ function isCorrect(input, q){
 
 /* ---- Controllo di coerenza sulle domande (solo avvisi in console) ---- */
 (function validate(){
-  if (QUESTIONS.length !== 26) console.warn("Le domande dovrebbero essere 26, sono", QUESTIONS.length);
-  QUESTIONS.forEach((q, i) => {
+  [...ALPHABET].forEach(L => {
+    if (!QUESTIONS.some(q => q.letter === L)) console.warn("Nessuna domanda per la lettera", L);
+  });
+  QUESTIONS.forEach(q => {
     const L = q.letter.toLowerCase(), a = norm(q.answer);
-    if (q.letter !== String.fromCharCode(65 + i)) console.warn("Ordine lettere inatteso:", q.letter, "in posizione", i);
+    if (!ALPHABET.includes(q.letter)) console.warn("Lettera non valida:", q.letter);
     const ok = q.type === "contiene" ? a.includes(L) : a.startsWith(L);
     if (!ok) console.warn(`La risposta "${q.answer}" non rispetta "${q.type}" ${q.letter}`);
   });
@@ -285,16 +330,17 @@ const letterEls = [];
 
 /* ---- Stato partita ---- */
 let st = null; // { status:[], cur, endAt, timerId, over, guesses:[] }
+ // st.deck[i] = domanda estratta per la lettera i
 // status[i]: "idle" (mai giocata) | "ok" | "ko" | "pass"
 
 /* ---- Disegna le 26 lettere in cerchio (A in alto, senso orario) ---- */
 (function buildCircle(){
   const R = 45.5; // raggio in % del tabellone
-  QUESTIONS.forEach((q, i) => {
-    const ang = -Math.PI/2 + i * 2*Math.PI/QUESTIONS.length;
+  [...ALPHABET].forEach((letter, i) => {
+    const ang = -Math.PI/2 + i * 2*Math.PI/ALPHABET.length;
     const el = document.createElement("div");
     el.className = "letter";
-    el.textContent = q.letter;
+    el.textContent = letter;
     el.style.left = (50 + R*Math.cos(ang)) + "%";
     el.style.top  = (50 + R*Math.sin(ang)) + "%";
     board.appendChild(el);
@@ -316,7 +362,7 @@ function paint(){
 
 /* ---- Mostra la domanda corrente ---- */
 function showQuestion(){
-  const q = QUESTIONS[st.cur];
+  const q = st.deck[st.cur];
   $("kind").innerHTML = (q.type === "contiene" ? "Contiene la" : "Inizia con") + " <b></b>";
   $("kind").querySelector("b").textContent = q.letter;
   $("def").textContent = q.definition;
@@ -328,7 +374,7 @@ function showQuestion(){
 /* ---- Prossima lettera ancora in gioco (giuste/sbagliate vengono saltate).
         Le "passate" restano nel giro e tornano al giro successivo. ---- */
 function nextIndex(from){
-  const n = QUESTIONS.length;
+  const n = st.deck.length;
   for (let k = 1; k <= n; k++){
     const i = (from + k) % n;
     if (st.status[i] === "idle" || st.status[i] === "pass") return i;
@@ -349,7 +395,8 @@ function flash(cls){
 /* ---- Avvio partita ---- */
 function startGame(){
   st = {
-    status: QUESTIONS.map(() => "idle"), cur: 0, over: false, guesses: {},
+    deck: buildDeck(),                       // domande casuali di questa partita
+    status: ALPHABET.split("").map(() => "idle"), cur: 0, over: false, guesses: {},
     endAt: performance.now() + GAME_SECONDS * 1000   // il timer parte solo ora
   };
   $("intro").style.display = "none";
@@ -379,7 +426,7 @@ $("form").addEventListener("submit", e => {
   if (!st || st.over) return;
   const guess = input.value.trim();
   if (!guess) return;                       // casella vuota: ignora
-  const q = QUESTIONS[st.cur];
+  const q = st.deck[st.cur];
   if (isCorrect(guess, q)){
     st.status[st.cur] = "ok";
     setStatus("✓ Esatto! " + q.answer, "ok"); flash("flash-ok");
@@ -424,7 +471,7 @@ function endGame(title){
 
   // Elenco delle lettere da ripassare con la risposta corretta
   const ul = $("review"); ul.innerHTML = "";
-  QUESTIONS.forEach((q, i) => {
+  st.deck.forEach((q, i) => {
     const s = st.status[i];
     if (s === "ok") return;
     const li = document.createElement("li");

@@ -12,4 +12,9 @@ Open `index.html` in any modern browser (desktop or phone) — no build step, no
 
 The questions live in the `QUESTIONS` array at the top of `index.html` (`<script id="domande">`).
 Each entry has `letter`, `type` (`"inizia"` or `"contiene"`), `definition`, `answer` and `variants`.
-For people, `answer` is the surname and `variants` holds the full name. Keep 26 entries, A–Z.
+For people, `answer` is the surname and `variants` holds the full name.
+
+You can add as many questions as you like for each letter (row order doesn't matter): every game
+picks **one at random per letter**, avoiding the one used in the previous game when possible.
+Every letter A–Z needs at least one question. The browser console (F12) warns if an answer doesn't
+match its letter/type or if a letter has no question.
