@@ -11,7 +11,7 @@ Open `index.html` in any modern browser (desktop or phone) — no build step, no
 ## Adding questions
 
 The questions live in the `QUESTIONS` array at the top of `index.html` (`<script id="domande">`).
-Each entry has `letter`, `type` (`"inizia"` or `"contiene"`), `definition`, `answer` and `variants`.
+Each entry has `letter`, `type` (`"inizia"` or `"contiene"`), `level` (`"facile"`, `"media"` or `"difficile"`, informational), `definition`, `answer` and `variants`.
 For people, `answer` is the surname and `variants` holds the full name.
 
 You can add as many questions as you like for each letter (row order doesn't matter): every game
