@@ -1,5 +1,7 @@
 # passacalcio-browser-game
 
+**Play online: https://pansdaran.github.io/passacalcio-browser-game/**
+
 Passacalcio is a single-file browser quiz game inspired by the Italian TV show *Passaparola*, with a football theme.
 
 - 26 letters in a circle, one "starts with / contains" clue per letter, 150 seconds in total.
