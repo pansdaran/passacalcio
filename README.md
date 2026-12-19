@@ -8,6 +8,7 @@ Passacalcio is a single-file browser quiz game inspired by the Italian TV show *
 - Type the answer and press Enter. "Passaparola" skips a letter and brings it back on the next lap.
 - Before playing you can pick a difficulty: *Mista* (all questions), *Facile*, *Media* or *Difficile*. The choice is remembered in the browser.
 - Answers ignore case, accents and extra spaces; each question can accept several variants.
+- Typos are forgiven: a single wrong, missing, extra or swapped letter in an answer of 7+ letters gives a "Quasi!" and one free retry (no penalty); on the retry a near-miss is accepted. Shorter answers must be exact (see `NEAR_MIN_LEN`).
 
 Open `index.html` in any modern browser (desktop or phone) — no build step, no dependencies.
 
