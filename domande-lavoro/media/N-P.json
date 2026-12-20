@@ -1,0 +1,718 @@
+[
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Centrocampista olandese che nella finale del Mondiale 1974 trasformò un rigore nel secondo minuto, prima che un solo tedesco avesse toccato palla.",
+  "answer": "Neeskens",
+  "variants": [
+   "Johan Neeskens"
+  ],
+  "cat": "giocatore",
+  "epoca": 1970,
+  "ita": false,
+  "verifica": "web: inside.fifa.com, en.wikipedia.org e si.com (finale 1974 Germania Ovest-Olanda 2-1: rigore di Neeskens nel 2° minuto, nessun tedesco aveva toccato palla; Breitner pareggiò su rigore al 25', Müller segnò al 43'; una fonte minore dà il 1° minuto, non usata)",
+  "alternative": [
+   "Nedved e Neuer: di altre nazionalità ed epoche",
+   "Nordahl: svedese degli anni '50"
+  ]
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Centrocampista ceco detto «Furia ceca», Pallone d'Oro 2003 con la Juventus, che saltò per squalifica la finale di Champions League di quell'anno.",
+  "answer": "Nedved",
+  "variants": [
+   "Pavel Nedved"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "web: uefa.com, irishtimes.com e football-italia.net (ammonito nella semifinale di ritorno Juventus-Real Madrid 3-1 e quindi squalificato per la finale 2003 contro il Milan; Pallone d'Oro 2003; soprannome «Furia Ceca»; il numero di gialli è discordante tra le fonti e non è usato)",
+  "alternative": [
+   "Neeskens: olandese degli anni '70",
+   "Neuer: portiere tedesco",
+   "Nesta: difensore italiano, mai Pallone d'Oro"
+  ]
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Portiere tedesco campione del mondo nel 2014, premiato come miglior portiere del torneo e celebre per le uscite lontano dall'area da «portiere-libero».",
+  "answer": "Neuer",
+  "variants": [
+   "Manuel Neuer"
+  ],
+  "cat": "giocatore",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "web: si.com, bundesliga.com e dfb.de (Guanto d'oro ai Mondiali 2014 vinti dalla Germania in finale 1-0 sull'Argentina; fama di «sweeper-keeper» nata in quel torneo)",
+  "alternative": [
+   "Navas: portiere costaricano, nel 2014 tra i finalisti del premio ma non lo vinse",
+   "Nedved: centrocampista ceco"
+  ]
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Centravanti svedese del Milan, cinque volte capocannoniere della Serie A tra il 1950 e il 1955, uno dei tre protagonisti del trio «Gre-No-Li».",
+  "answer": "Nordahl",
+  "variants": [
+   "Gunnar Nordahl"
+  ],
+  "cat": "giocatore",
+  "epoca": 1950,
+  "ita": true,
+  "verifica": "web: en.wikipedia.org, acmilan.com e inside.fifa.com (cinque titoli di capocannoniere con il Milan: 1949-50, 1950-51, 1952-53, 1953-54, 1954-55; trio svedese con Gren e Liedholm; i gol stagionali variano tra le fonti e non sono usati)",
+  "alternative": [
+   "Neeskens: olandese degli anni '70",
+   "Nedved: ceco, non fu capocannoniere"
+  ]
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club che nel 2022-23 vinse il terzo scudetto della sua storia, il primo dopo 33 anni, assicurandoselo con un pareggio a Udine.",
+  "answer": "Napoli",
+  "variants": [
+   "SSC Napoli",
+   "Società Sportiva Calcio Napoli",
+   "Partenopei"
+  ],
+  "cat": "club",
+  "epoca": 2020,
+  "ita": true,
+  "verifica": "web: cbssports.com, aljazeera.com e goal.com (4/5/2023 Udinese-Napoli 1-1; titolo 2022-23, terzo dopo 1986-87 e 1989-90, attesa di 33 anni)",
+  "alternative": [
+   "Nottingham Forest: inglese, già nel gioco",
+   "Novara e Nocerina: nessuno scudetto"
+  ]
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club del nord-est dell'Inghilterra che nel marzo 2025 vinse a Wembley la Coppa di Lega battendo 2-1 il Liverpool, con le reti di Burn e Isak.",
+  "answer": "Newcastle",
+  "variants": [
+   "Newcastle United",
+   "Newcastle Utd",
+   "Magpies"
+  ],
+  "cat": "club",
+  "epoca": 2020,
+  "ita": false,
+  "verifica": "web: skysports.com, cbssports.com e nbcsports.com (16/3/2025 finale di Carabao Cup, Liverpool-Newcastle 1-2: Burn al 45', Isak al 52', Chiesa per il Liverpool; i cronisti parlano di attesa di 56 anni dal 1969 o di 70 dal 1955, cifra non usata)",
+  "alternative": [
+   "Nottingham Forest: già nel gioco, non vinse la Coppa di Lega 2025",
+   "Norwich City: nessun trofeo nel 2025"
+  ]
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Nazionale scandinava che a Francia '98 batté 2-1 il Brasile a Marsiglia con un rigore di Rekdal nel finale.",
+  "answer": "Norvegia",
+  "variants": [
+   "Norway",
+   "Norge"
+  ],
+  "cat": "nazionale",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "web: espn.com, fbref.com e fifa.com (23/6/1998 allo Stade Vélodrome, Brasile-Norvegia 1-2: Bebeto, poi Flo all'83' e rigore di Rekdal all'89'; i minuti di Bebeto variano tra le fonti e non sono usati)",
+  "alternative": [
+   "Nigeria: africana, nel 1998 batté la Spagna e non il Brasile",
+   "Svezia e Danimarca: scandinave ma con altre iniziali"
+  ]
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Cittadina svizzera sul lago di Ginevra dove ha sede la UEFA, che vi si trasferì da Berna nel 1995.",
+  "answer": "Nyon",
+  "variants": [],
+  "cat": "curiosita",
+  "epoca": null,
+  "ita": false,
+  "verifica": "web: uefa.com e en.wikipedia.org (UEFA a Berna dal 1960, trasferita a Nyon nel 1995; «House of European Football» inaugurata nel 1999; prima sede a Parigi nel 1954)",
+  "alternative": [
+   "Neuchâtel: altra città svizzera, ma senza la sede UEFA",
+   "Nizza e Napoli: non svizzere"
+  ]
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Allenatore danese che nel 1992 portò la Danimarca al titolo europeo, battendo 2-0 la Germania in finale dopo un ripescaggio improvviso al posto della Jugoslavia.",
+  "answer": "Nielsen",
+  "variants": [
+   "Møller Nielsen",
+   "Moller Nielsen",
+   "Richard Nielsen",
+   "Richard Møller Nielsen",
+   "Richard Moller Nielsen"
+  ],
+  "cat": "allenatore",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "web: uefa.com e en.wikipedia.org (finale Euro 1992 a Göteborg, Danimarca-Germania 2-0 il 26/6/1992, gol di Jensen e Vilfort; commissario tecnico Richard Møller Nielsen; Danimarca ripescata al posto della Jugoslavia; i giorni di preparazione variano tra le fonti e non sono usati)",
+  "alternative": [
+   "Nagelsmann: tedesco, già nel gioco, mai campione d'Europa",
+   "Neville e Nuno: mai alla guida della Danimarca campione d'Europa"
+  ]
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Competizione europea per squadre nazionali nata nel 2018, la cui prima finale fu vinta 1-0 a Porto nel 2019 dai padroni di casa con un gol di Guedes.",
+  "answer": "Nations League",
+  "variants": [
+   "UEFA Nations League",
+   "Lega delle Nazioni"
+  ],
+  "cat": "competizione",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "web: uefa.com, skysports.com e si.com (9/6/2019 allo Estádio do Dragão di Porto, Portogallo-Olanda 1-0, gol di Guedes al 60'; prima edizione della competizione)",
+  "alternative": [
+   "Nazioni Cup / Coppa delle Nazioni: nome non usato per la competizione UEFA"
+  ]
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Nazionale oceaniana che al Mondiale 2010 uscì al primo turno senza perdere neppure una partita, con tre pareggi tra cui un 1-1 con l'Italia, vincitrice del torneo precedente.",
+  "answer": "Nuova Zelanda",
+  "variants": [
+   "New Zealand",
+   "All Whites"
+  ],
+  "cat": "nazionale",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "web: fifa.com, nzherald.co.nz e rnz.co.nz (girone 2010: 1-1 con la Slovacchia, 1-1 con l'Italia con gol di Smeltz, 0-0 con il Paraguay; unica squadra del torneo a restare imbattuta; eliminata dopo il girone; il minuto del pareggio con la Slovacchia varia tra le fonti e non è usato)",
+  "alternative": [
+   "Norvegia: non giocò il Mondiale 2010",
+   "Nigeria: nel 2010 perse due partite su tre"
+  ]
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Nazionale africana che nel 1996 vinse ad Atlanta l'oro olimpico battendo 3-2 in finale l'Argentina, prima squadra del suo continente a riuscirci.",
+  "answer": "Nigeria",
+  "variants": [
+   "Super Eagles"
+  ],
+  "cat": "nazionale",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "web: olympics.com, fifa.com e olympedia.org (3/8/1996 finale di Atlanta, Nigeria-Argentina 3-2; primo oro olimpico di una nazionale africana; in semifinale 4-3 sul Brasile dopo i supplementari; i marcatori elencati da una pagina minore di 11v11 divergono e non sono usati)",
+  "alternative": [
+   "Norvegia: europea",
+   "Nuova Zelanda: oceaniana, mai in finale olimpica"
+  ]
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Portiere costaricano protagonista dei quarti di finale raggiunti dal suo Paese al Mondiale 2014, poi vincitore con il Real Madrid di tre Champions League consecutive, dal 2016 al 2018.",
+  "answer": "Navas",
+  "variants": [
+   "Keylor Navas"
+  ],
+  "cat": "giocatore",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org, ticotimes.net e uefa.com (Costa Rica ai quarti del Mondiale 2014 per la prima volta; Champions League 2015-16, 2016-17 e 2017-18 con il Real Madrid, primo costaricano a vincere la finale)",
+  "alternative": [
+   "Neuer: tedesco, campione del mondo 2014",
+   "Nedved: ceco, mai vincitore di Champions League"
+  ]
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Stadio di Roma che ospitò la finale del Mondiale 1990 e, nel 1984, quella di Coppa dei Campioni in cui il Liverpool batté ai rigori i padroni di casa.",
+  "answer": "Olimpico",
+  "variants": [
+   "Stadio Olimpico"
+  ],
+  "cat": "stadio",
+  "epoca": null,
+  "ita": true,
+  "verifica": "web: uefa.com, liverpoolfc.com e en.wikipedia.org (finale 1990 Germania Ovest-Argentina 1-0 all'Olimpico; finale di Coppa dei Campioni 1984 Roma-Liverpool 1-1 e 2-4 ai rigori nello stadio di casa della Roma)",
+  "alternative": [
+   "Olympiastadion di Berlino: finale 2006, non queste finali",
+   "Olympiastadion di Monaco: finale 1974, non queste",
+   "Old Trafford: Manchester, finale 2003"
+  ]
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Stadio inglese detto «Teatro dei Sogni», che nel 2003 ospitò la finale di Champions League tutta italiana tra Milan e Juventus, decisa ai rigori.",
+  "answer": "Old Trafford",
+  "variants": [
+   "Old Trafford Stadium"
+  ],
+  "cat": "stadio",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "web: uefa.com, acmilan.com e en.wikipedia.org (28/5/2003 Milan-Juventus 0-0 e 3-2 ai rigori a Old Trafford; soprannome «Theatre of Dreams»; l'attribuzione a Bobby Charlton è dibattuta e non è usata)",
+  "alternative": [
+   "Olimpico: Roma, mai sede di quella finale",
+   "Olympiastadion: Berlino o Monaco, non Manchester"
+  ]
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Nazionale che perse le finali mondiali del 1974 contro la Germania Ovest, del 1978 contro l'Argentina e del 2010 contro la Spagna.",
+  "answer": "Olanda",
+  "variants": [
+   "Paesi Bassi",
+   "Netherlands",
+   "Holland",
+   "Oranje",
+   "Arancioni"
+  ],
+  "cat": "nazionale",
+  "epoca": null,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org, beinsports.com e topendsports.com (finali perse: 1974 2-1 con la Germania Ovest, 1978 3-1 ai supplementari con l'Argentina, 2010 1-0 ai supplementari con la Spagna)",
+  "alternative": [
+   "Ungheria: perse le finali 1938 e 1954, già nel gioco (U)",
+   "Oman: mai finalista"
+  ]
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club francese che nel 1993 batté 1-0 il Milan a Monaco di Baviera, primo della Francia a vincere la Champions League, e fu poi travolto da uno scandalo di partite truccate.",
+  "answer": "Olympique Marsiglia",
+  "variants": [
+   "Marsiglia",
+   "Marseille",
+   "Olympique de Marseille",
+   "Olympique Marseille",
+   "OM"
+  ],
+  "cat": "club",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "web: uefa.com, goal.com e om.fr (26/5/1993 a Monaco di Baviera, Marsiglia-Milan 1-0, gol di Boli al 43'; primo club francese campione d'Europa; partita truccata con il Valenciennes in campionato, titolo nazionale revocato; il titolo europeo restò valido)",
+  "alternative": [
+   "Olympique Lione (Lione, già nel gioco): mai vincitore di Champions League",
+   "Olympiacos: club greco"
+  ]
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club del Pireo che nel 2024 vinse ad Atene la Conference League battendo 1-0 la Fiorentina ai supplementari, primo trofeo europeo di un club greco.",
+  "answer": "Olympiacos",
+  "variants": [
+   "Olympiakos",
+   "Olimpiakos"
+  ],
+  "cat": "club",
+  "epoca": 2020,
+  "ita": false,
+  "verifica": "web: uefa.com, espn.com e cbssports.com (29/5/2024, finale di Conference League Olympiacos-Fiorentina 1-0 dopo i supplementari, gol di El Kaabi; primo trofeo europeo per un club greco)",
+  "alternative": [
+   "Olympique Marsiglia: francese",
+   "Osasuna e Oviedo: club spagnoli senza quel trofeo"
+  ]
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Termine con cui in Italia si indica il calciatore nato all'estero da famiglia emigrata dall'Italia e ammesso a giocare per l'azzurro, come il campione del mondo 2006 Camoranesi.",
+  "answer": "Oriundo",
+  "variants": [
+   "Oriundi"
+  ],
+  "cat": "curiosita",
+  "epoca": null,
+  "ita": true,
+  "verifica": "web: en.wikipedia.org, sport.sky.it e ilpost.it (oriundo: persona nata altrove ma di origine italiana, in calcio il giocatore straniero di ascendenza italiana; esempi Sívori e Camoranesi, la cui idoneità derivava da un bisnonno emigrato in Argentina)",
+  "alternative": [
+   "Oriundo è l'unico termine italiano con la O per il calciatore di origine italiana nato all'estero"
+  ]
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Arbitro italiano che nel 2020 diresse a Lisbona la finale di Champions League, vinta 1-0 dal Bayern Monaco sul Paris Saint-Germain.",
+  "answer": "Orsato",
+  "variants": [
+   "Daniele Orsato"
+  ],
+  "cat": "arbitro",
+  "epoca": 2020,
+  "ita": true,
+  "verifica": "web: uefa.com, psg.fr e en.wikipedia.org (designato dalla Commissione arbitri UEFA per la finale del 23/8/2020 allo stadio da Luz di Lisbona, Paris Saint-Germain-Bayern 0-1; assistenti Manganelli e Giallatini)",
+  "alternative": [
+   "Oliver (Michael Oliver, inglese): non arbitrò la finale 2020"
+  ]
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Mediano dell'Inter campione del mondo con l'Italia nel 1982, citato da Ligabue nella canzone «Una vita da mediano».",
+  "answer": "Oriali",
+  "variants": [
+   "Gabriele Oriali",
+   "Lele Oriali",
+   "Lele"
+  ],
+  "cat": "giocatore",
+  "epoca": 1980,
+  "ita": true,
+  "verifica": "web: inter.it, avvenire.it e en.wikipedia.org (centrocampista difensivo dell'Inter con scudetti 1970-71 e 1979-80; nella rosa dell'Italia campione del mondo 1982; Ligabue lo cita nel brano «Una vita da mediano»)",
+  "alternative": [
+   "Orsi: oriundo degli anni '30, non mediano dell'Inter",
+   "Oriali è l'unico giocatore con la O citato in quella canzone"
+  ]
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Attaccante inglese che a 18 anni segnò all'Argentina ai Mondiali 1998 dopo una corsa partita da metà campo e che nel 2001, con il Liverpool, vinse il Pallone d'Oro.",
+  "answer": "Owen",
+  "variants": [
+   "Michael Owen"
+  ],
+  "cat": "giocatore",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org, si.com e liverpoolfc.com (ottavi 1998 a Saint-Étienne, Inghilterra-Argentina: gol di Owen a 18 anni; Pallone d'Oro 2001 assegnato il 18/12/2001, primo inglese dopo Keegan)",
+  "alternative": [
+   "Özil e Osimhen: stranieri di altra epoca",
+   "Overmars e Okocha: già nel gioco"
+  ]
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Fantasista tedesco di origini turche, campione del mondo nel 2014, che nel 2013 passò dal Real Madrid all'Arsenal con un trasferimento allora record per il club inglese.",
+  "answer": "Özil",
+  "variants": [
+   "Mesut Özil",
+   "Oezil"
+  ],
+  "cat": "giocatore",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "web: skysports.com, fourfourtwo.com e uefa.com (settembre 2013, da Real Madrid ad Arsenal per una cifra record per il club; l'importo varia tra le fonti, da 42,4 a 43 milioni di sterline, e non è usato); campione del mondo 2014: fatto noto",
+  "alternative": [
+   "Owen: inglese",
+   "Oyarzabal: spagnolo, non passò all'Arsenal"
+  ]
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Attaccante spagnolo subentrato dalla panchina che nel 2024, a Berlino, segnò nel finale il gol decisivo della finale europea vinta 2-1 sull'Inghilterra.",
+  "answer": "Oyarzabal",
+  "variants": [
+   "Mikel Oyarzabal"
+  ],
+  "cat": "giocatore",
+  "epoca": 2020,
+  "ita": false,
+  "verifica": "web: uefa.com, espn.com e foxsports.com (14/7/2024 all'Olympiastadion, Spagna-Inghilterra 2-1: Oyarzabal entra al 68' per Morata e segna all'86', dopo il pareggio di Palmer al 73'; ESPN indica l'87', correzione ABC e UEFA 86')",
+  "alternative": [
+   "Olmo: spagnolo a segno nelle semifinali, non nella finale",
+   "Özil e Owen: non spagnoli"
+  ]
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Attaccante nigeriano che nel 2022-23 fu il primo africano a vincere la classifica cannonieri della Serie A, con 26 gol, trascinando la sua squadra allo scudetto.",
+  "answer": "Osimhen",
+  "variants": [
+   "Victor Osimhen"
+  ],
+  "cat": "giocatore",
+  "epoca": 2020,
+  "ita": true,
+  "verifica": "web: sscnapoli.it, goal.com e channelstv.com (2022-23: 26 gol in campionato, capocannoniere, primo africano a riuscirci; scudetto del Napoli); i gol in carriera di Weah variano tra le fonti e non sono usati",
+  "alternative": [
+   "Okocha: nigeriano ma centrocampista di altra epoca, già nel gioco",
+   "Özil e Owen: non nigeriani"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Fuoriclasse francese, capocannoniere con nove gol dell'Europeo 1984 vinto dalla sua nazionale; con la Juventus vinse tre Palloni d'Oro di fila, dal 1983 al 1985.",
+  "answer": "Platini",
+  "variants": [
+   "Michel Platini"
+  ],
+  "cat": "giocatore",
+  "epoca": 1980,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org, theanalyst.com e topendsports.com (Pallone d'Oro 1983, 1984 e 1985, primo a vincerlo tre volte consecutive; capocannoniere dell'Europeo 1984 con nove gol; capocannoniere di Serie A tre stagioni di fila)",
+  "alternative": [
+   "Papin: Pallone d'Oro 1991 una sola volta",
+   "Pirlo e Panenka: altre epoche e nazionalità"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Regista italiano campione del mondo nel 2006 che ai quarti dell'Europeo 2012 contro l'Inghilterra, ai rigori, segnò con un tocco morbido al centro, a cucchiaio.",
+  "answer": "Pirlo",
+  "variants": [
+   "Andrea Pirlo"
+  ],
+  "cat": "giocatore",
+  "epoca": 2010,
+  "ita": true,
+  "verifica": "web: uefa.com, irishtimes.com e the42.ie (24/6/2012 a Kiev, Inghilterra-Italia 0-0 e 2-4 ai rigori: Pirlo segna il rigore «alla Panenka» davanti a Hart)",
+  "alternative": [
+   "Pagliuca e Peruzzi: portieri",
+   "Platini: francese, altra epoca"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Centrocampista cecoslovacco che nella finale dell'Europeo 1976 segnò con un pallonetto morbido al centro il rigore decisivo contro la Germania Ovest: il gesto prese poi il suo nome.",
+  "answer": "Panenka",
+  "variants": [
+   "Antonín Panenka"
+  ],
+  "cat": "giocatore",
+  "epoca": 1970,
+  "ita": false,
+  "verifica": "web: uefa.com e irishtimes.com (20/6/1976 a Belgrado, Cecoslovacchia-Germania Ovest 2-2 e 5-3 ai rigori, primo shoot-out di una finale europea: Panenka beffa Maier con il pallonetto)",
+  "alternative": [
+   "Pirlo: copiò il gesto nel 2012 ma non ne è l'ideatore",
+   "Platini: capocannoniere dell'Europeo 1984, non del 1976"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club francese della capitale che nel 2025 vinse la prima Champions League della sua storia, battendo 5-0 l'Inter a Monaco di Baviera.",
+  "answer": "Paris Saint-Germain",
+  "variants": [
+   "PSG",
+   "Paris SG",
+   "Paris St Germain"
+  ],
+  "cat": "club",
+  "epoca": 2020,
+  "ita": false,
+  "verifica": "web: espn.com, skysports.com e aljazeera.com (31/5/2025 all'Allianz Arena, Paris Saint-Germain-Inter 5-0: doppietta di Doué, Hakimi, Kvaratskhelia e Mayulu; primo titolo europeo del club, allenatore Luis Enrique)",
+  "alternative": [
+   "Porto e PSV: vincitori in altri anni",
+   "Panathinaikos e Parma: mai vincitori di Champions League"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club lusitano che nel 1987 vinse a Vienna la Coppa dei Campioni rimontando il Bayern Monaco, con un gol di tacco di Madjer.",
+  "answer": "Porto",
+  "variants": [
+   "FC Porto",
+   "Futebol Clube do Porto",
+   "Oporto",
+   "Dragões"
+  ],
+  "cat": "club",
+  "epoca": 1980,
+  "ita": false,
+  "verifica": "web: uefa.com, dfb.de e en.wikipedia.org (27/5/1987 nel Praterstadion di Vienna, Porto-Bayern 2-1: Kögl al 25', Madjer di tacco al 77', Juary all'80')",
+  "alternative": [
+   "PSV: olandese, Coppa dei Campioni 1988",
+   "Panathinaikos: perse la finale 1971"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club olandese che nel 1988, allenato da Guus Hiddink, vinse la Coppa dei Campioni battendo ai rigori il Benfica a Stoccarda dopo lo 0-0.",
+  "answer": "PSV",
+  "variants": [
+   "PSV Eindhoven",
+   "Philips Sport Vereniging"
+  ],
+  "cat": "club",
+  "epoca": 1980,
+  "ita": false,
+  "verifica": "web: uefa.com e en.wikipedia.org (25/5/1988 al Neckarstadion, PSV-Benfica 0-0 dopo i supplementari e 6-5 ai rigori; allenatore Guus Hiddink; parata di Van Breukelen)",
+  "alternative": [
+   "Porto: portoghese, Coppa dei Campioni 1987",
+   "Panathinaikos: greco, finalista 1971"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Stadio della capitale francese che ospitò la finale della prima Coppa dei Campioni, nel 1956, e quelle dell'Europeo 1960 e 1984.",
+  "answer": "Parc des Princes",
+  "variants": [
+   "Parco dei Principi",
+   "Parc de Princes"
+  ],
+  "cat": "stadio",
+  "epoca": null,
+  "ita": false,
+  "verifica": "web: uefa.com e en.wikipedia.org (finale 1956 Real Madrid-Reims 4-3 al Parc des Princes; finali degli Europei 1960 e 1984 nello stesso stadio; il numero di finali europee per club ospitate varia tra le fonti e non è usato)",
+  "alternative": [
+   "Prater: Vienna, non Parigi",
+   "Parc Olympique Lyonnais: Lione, non sede di quelle finali"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Allenatore argentino che nel 2019 portò il Tottenham alla prima finale di Champions League della sua storia, persa 2-0 a Madrid contro il Liverpool.",
+  "answer": "Pochettino",
+  "variants": [
+   "Mauricio Pochettino"
+  ],
+  "cat": "allenatore",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "web: tottenhamhotspur.com, washingtontimes.com e skysports.com (1/6/2019 al Wanda Metropolitano, Tottenham-Liverpool 0-2, Salah su rigore al 2' e Origi all'87'; prima finale di Champions League degli Spurs; Pochettino in panchina)",
+  "alternative": [
+   "Pellegrini: cileno, mai finalista di Champions League",
+   "Pioli e Prandelli: italiani, mai in finale di Champions League"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Premio del quotidiano Marca al capocannoniere della Liga spagnola, intitolato a un attaccante dell'Athletic Bilbao morto a 29 anni.",
+  "answer": "Pichichi",
+  "variants": [
+   "Trofeo Pichichi"
+  ],
+  "cat": "curiosita",
+  "epoca": 1950,
+  "ita": false,
+  "verifica": "web: laliga.com, rsssf.org e en.wikipedia.org (trofeo Marca al capocannoniere della Liga dal 1952-53, intitolato a Rafael Moreno Aranzadi detto «Pichichi», attaccante dell'Athletic Bilbao morto a 29 anni; non è un premio ufficiale della Lega; l'anno di nascita del nome varia tra le fonti, 1952-53 o 1953, e non è usato)",
+  "alternative": [
+   "Zarra: premio Marca al miglior spagnolo, con la Z",
+   "Pallone d'Oro: premio di France Football, non spagnolo"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Nazionale che nel 2016 vinse il suo primo grande torneo, battendo 1-0 la Francia ai supplementari a Saint-Denis con un gol del subentrato Éder.",
+  "answer": "Portogallo",
+  "variants": [
+   "Portugal",
+   "Lusitani"
+  ],
+  "cat": "nazionale",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "web: uefa.com, espn.com e skysports.com (10/7/2016 allo Stade de France, Portogallo-Francia 1-0 dopo i supplementari, gol di Éder al 109'; primo titolo di un torneo maggiore per il Portogallo)",
+  "alternative": [
+   "Polonia: mai campione d'Europa",
+   "Paesi Bassi (Olanda): campione nel 1988, non nel 2016"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club emiliano che negli anni Novanta vinse una Coppa delle Coppe (1993, battendo 3-1 il Royal Antwerp a Wembley) e due Coppe UEFA, nel 1995 e nel 1999, la prima in finale sulla Juventus.",
+  "answer": "Parma",
+  "variants": [
+   "Parma Calcio",
+   "Parma AC",
+   "Parma FC",
+   "Gialloblù",
+   "Crociati"
+  ],
+  "cat": "club",
+  "epoca": 1990,
+  "ita": true,
+  "verifica": "web: en.wikipedia.org, uefa.com e fbref.com (12/5/1993 Parma-Royal Antwerp 3-1 a Wembley; Coppa UEFA 1995 Parma-Juventus 2-1 complessivo; Coppa UEFA 1999 Parma-Marsiglia 3-0 a Mosca)",
+  "alternative": [
+   "Perugia e Piacenza: club italiani senza trofei europei",
+   "Panathinaikos: greco, finalista 1971"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Nazionale europea che chiuse al terzo posto sia il Mondiale 1974 sia quello del 1982, battendo nelle finali di consolazione prima il Brasile e poi la Francia.",
+  "answer": "Polonia",
+  "variants": [
+   "Poland",
+   "Polska"
+  ],
+  "cat": "nazionale",
+  "epoca": null,
+  "ita": false,
+  "verifica": "web: foxnews.com, dfb.de ed espn.com (6/7/1974 Polonia-Brasile 1-0 con gol di Lato; 10/7/1982 Polonia-Francia 3-2 ad Alicante)",
+  "alternative": [
+   "Portogallo: terzo nel 1966, non nel 1974 e 1982",
+   "Paesi Bassi: finalista, non terzo in quegli anni"
+  ]
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Riconoscimento individuale assegnato dalla rivista France Football dal 1956, anno in cui lo vinse per primo Stanley Matthews.",
+  "answer": "Pallone d'Oro",
+  "variants": [
+   "Ballon d'Or"
+  ],
+  "cat": "curiosita",
+  "epoca": 1950,
+  "ita": false,
+  "verifica": "web: uefa.com, topendsports.com ed espn.com (primo premio assegnato il 18/12/1956 a Stanley Matthews, allora al Blackpool, davanti a Di Stéfano; organizzazione di France Football confermata da più fonti)",
+  "alternative": [
+   "Pichichi: premio spagnolo del quotidiano Marca, non di France Football"
+  ]
+ }
+]
