@@ -1,0 +1,780 @@
+[
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club belga che vinse la Coppa delle Coppe nel 1976 (4-2 al West Ham) e nel 1978 (4-0 all'Austria Vienna).",
+    "answer": "Anderlecht",
+    "variants": [
+      "RSC Anderlecht",
+      "Royal Sporting Club Anderlecht",
+      "Anderlecht Bruxelles"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (finali di Coppa delle Coppe 1976 Anderlecht-West Ham 4-2 e 1978 Anderlecht-Austria Wien 4-0; persa quella del 1977 con l'Amburgo) e uefa.com (storia della Supercoppa UEFA 1976 e 1978, con Anderlecht detentore della Coppa delle Coppe)",
+    "alternative": [
+      "Antwerp: mai vincitore di Coppa delle Coppe",
+      "Austria Vienna: sconfitta in finale nel 1978"
+    ]
+  },
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club basco che nel 2001 perse la finale di Coppa UEFA a Dortmund per 5-4 contro il Liverpool, con un autogol ai supplementari.",
+    "answer": "Alavés",
+    "variants": [
+      "Deportivo Alavés"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com (Liverpool-Alavés 5-4 dopo i supplementari, 16 maggio 2001; golden goal con autogol di Geli) e en.wikipedia.org (2001 UEFA Cup final, Westfalenstadion di Dortmund)",
+    "alternative": [
+      "Athletic Bilbao: finalista di Coppa UEFA nel 1977, ma contro la Juventus e non nel 2001"
+    ]
+  },
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club cipriota che nel 2011-12 fu il primo del suo Paese a raggiungere i quarti di finale di Champions League, fermato dal Real Madrid.",
+    "answer": "APOEL",
+    "variants": [
+      "APOEL Nicosia",
+      "APOEL FC"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com (APOEL primo club cipriota nei quarti di Champions League 2011-12; Real Madrid vince 3-0 e 5-2) e en.wikipedia.org (stagione 2011-12 dell'APOEL: ottavi con il Lione ai rigori)",
+    "alternative": [
+      "Anorthosis Famagosta: nella fase a gironi della Champions 2008-09 ma mai ai quarti",
+      "AEK Larnaca: mai ai quarti di finale di Champions League"
+    ]
+  },
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club di Buenos Aires che nel 1985 vinse la Copa Libertadores (ai rigori sull'América de Cali) e quello stesso anno perse ai rigori la Coppa Intercontinentale con la Juventus.",
+    "answer": "Argentinos Juniors",
+    "variants": [
+      "Argentinos",
+      "Argentinos Jrs",
+      "Asociación Atlética Argentinos Juniors"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1985 Copa Libertadores: spareggio con América de Cali 1-1, 5-4 ai rigori; 1985 Intercontinental Cup) e rsssf.org (Coppa Intercontinentale 1985: Juventus-Argentinos 2-2, 4-2 ai rigori, Tokyo, 8 dicembre)",
+    "alternative": [
+      "Atlético Nacional: vinse la Libertadores nel 1989 e nel 2016, non nel 1985",
+      "Argentina (nazionale): la definizione parla di un club"
+    ]
+  },
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante argentino dell'Inter che nella stagione 1958-59 segnò 33 gol in Serie A, primato per un campionato a 18 squadre.",
+    "answer": "Angelillo",
+    "variants": [
+      "Antonio Angelillo",
+      "Antonio Valentín Angelillo",
+      "Valentín Angelillo"
+    ],
+    "cat": "record",
+    "epoca": 1950,
+    "ita": true,
+    "verifica": "web: inter.it (Angelillo, 33 gol in 33 gare nel 1958-59) e en.wikipedia.org (Antonio Angelillo e 1958–59 Serie A: record di gol in un campionato a 18 squadre; Higuaín arriva a 36 ma con 20 squadre)",
+    "alternative": [
+      "Altafini: nel 1958-59 al Milan, senza arrivare a quel record"
+    ]
+  },
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista ghanese tra i migliori africani dei primi anni '90, vincitore con il Marsiglia della Champions League 1993 nella finale persa dal Milan.",
+    "answer": "Abedi Pelé",
+    "variants": [
+      "Abedi",
+      "Abedi Ayew",
+      "Abedi Ayew Pelé",
+      "Ayew"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Abedi Pele e 1993 UEFA Champions League final, Marsiglia-Milan 1-0) e ligue1.com (Marsiglia campione d'Europa 1993; calcio d'angolo di Pelé per il gol di Boli)",
+    "alternative": [
+      "Ayew (André, Jordan): figli di Abedi, non vincitori della Champions 1993",
+      "Bokšić: in rosa nel Marsiglia 1993, ma croato e con l'iniziale B"
+    ]
+  },
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Fantasista russo che il 21 aprile 2009 segnò tutti e quattro i gol dei Gunners nel 4-4 sul campo del Liverpool.",
+    "answer": "Arshavin",
+    "variants": [
+      "Andrey Arshavin",
+      "Andrei Arshavin",
+      "Andrej Arshavin",
+      "Aršavin",
+      "Arscavin"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com (Arshavin hits four in epic Anfield encounter) e skysports.com (Liverpool-Arsenal 4-4, 21 aprile 2009, Arshavin segna tutti e quattro i gol dell'Arsenal)",
+    "alternative": [
+      "Akinfeev: portiere russo del CSKA, non segnò",
+      "Aldonin/Anyukov: altri russi con la A, nessuno legato a quella partita"
+    ]
+  },
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Presidente-padrone che negli anni '80 guidò il Pisa, lo portò in Serie A nel 1982 e a cui è stato intitolato lo stadio cittadino.",
+    "answer": "Anconetani",
+    "variants": [
+      "Romeo Anconetani"
+    ],
+    "cat": "dirigente",
+    "epoca": 1980,
+    "ita": true,
+    "verifica": "web: pisasportingclub.com (storia: club rilevato da Romeo Anconetani nel 1978; ritorno in Serie A il 13 giugno 1982; stadio a lui intitolato) e en.wikipedia.org (SC Pisa); lanazione.it (morto il 3 novembre 1999)",
+    "alternative": [
+      "Anzalone: presidente della Roma, non del Pisa",
+      "Agnelli: presidente della Juventus, non del Pisa"
+    ]
+  },
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio di San Sebastián che nel 1993 prese il posto dell'Atotxa come casa della Real Sociedad.",
+    "answer": "Anoeta",
+    "variants": [
+      "Estadio Anoeta",
+      "Estadio de Anoeta",
+      "Estadio Municipal de Anoeta",
+      "Reale Arena"
+    ],
+    "cat": "stadio",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Anoeta Stadium: costruito per sostituire l'Atotxa, primo match di calcio 13 agosto 1993) e realsociedad.eus (Atotxa: ultima partita 22 giugno 1993)",
+    "alternative": [
+      "Atotxa: il vecchio stadio, che la definizione dice sostituito"
+    ]
+  },
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante colombiano che il 17 settembre 1997 segnò una tripletta al Barcellona in Champions League con il Newcastle, dopo gli anni al Parma.",
+    "answer": "Asprilla",
+    "variants": [
+      "Faustino Asprilla",
+      "Tino Asprilla",
+      "Tino"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Faustino Asprilla: Parma dal 1992, Newcastle, 57 presenze e 20 gol con la Colombia) e goal.com (tripletta nel 3-2 al Barcellona, 17 settembre 1997, prima partita del Newcastle in Champions League)",
+    "alternative": [
+      "Adebayor: attaccante togolese, nessun legame con Newcastle-Barcellona",
+      "Anelka: francese, mai al Newcastle"
+    ]
+  },
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Difensore brasiliano campione del mondo nel 1994, bandiera della Roma per tredici stagioni dal 1990 dopo l'esperienza al Benfica.",
+    "answer": "Aldair",
+    "variants": [
+      "Aldair Nascimento dos Santos",
+      "Aldair Santos"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: asroma.com (Aldair: dal Benfica alla Roma nel 1990, 436 presenze, numero 6 ritirato) e en.wikipedia.org (Aldair: Brasile campione del mondo 1994, 81 presenze)",
+    "alternative": [
+      "Alemão: centrocampista brasiliano del Napoli, non difensore né della Roma"
+    ]
+  },
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club egiziano con più vittorie di ogni altro nella Champions League africana: dodici fino alla stagione 2023-24.",
+    "answer": "Al Ahly",
+    "variants": [
+      "Ahly",
+      "El Ahly",
+      "Al Ahly SC",
+      "Al Ahly Cairo"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: guinnessworldrecords.com (12 vittorie in CAF Champions League, ultima nel 2023-24) e cafonline.com (Al Ahly primo; Zamalek e TP Mazembe a cinque)",
+    "alternative": [
+      "Asante Kotoko: club ghanese, due titoli",
+      "Al-Ahli (Arabia Saudita/Libia): non egiziani e senza questo primato"
+    ]
+  },
+  {
+    "letter": "A",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale africana che esordì ai Mondiali nel 2006 nel girone con Portogallo, Messico e Iran: due pareggi (0-0 e 1-1) e una sconfitta.",
+    "answer": "Angola",
+    "variants": [],
+    "cat": "nazionale",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: aljazeera.com (Angola-Iran 1-1 a Lipsia, 21 giugno 2006; Angola terza nel Gruppo D con due punti) e 11v11.com (Portogallo-Angola 1-0, 11 giugno 2006; Messico-Angola 0-0, 16 giugno 2006)",
+    "alternative": [
+      "Algeria: già usata e nessuna presenza a quei Mondiali",
+      "Australia: al Mondiale 2006 ma nel girone con Brasile, Croazia, Giappone"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Arbitro tunisino che nei quarti di finale dei Mondiali 1986 tra Argentina e Inghilterra convalidò il gol di mano di Maradona.",
+    "answer": "Bennaceur",
+    "variants": [
+      "Ali Bennaceur",
+      "Ali Ben Nasser",
+      "Ali Bin Nasser",
+      "Ben Nasser",
+      "Bin Nasser"
+    ],
+    "cat": "arbitro",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Ali Ben Nasser, nome alternativo Ali Bin Nasser/Ben Naceur: arbitro di Argentina-Inghilterra 2-1, quarti di finale 1986) e fourfourtwo.com (Bin Nasser: dice di non aver visto il fallo di mano e di aver applicato le istruzioni FIFA)",
+    "alternative": [
+      "Bogdan Dochev: guardalinee bulgaro, non l'arbitro (cognome Dochev)"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Difensore francese nato ad Abidjan, che di testa segnò l'unico gol della finale di Champions League 1993.",
+    "answer": "Boli",
+    "variants": [
+      "Basile Boli"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Basile Boli, nato ad Abidjan; 1993 UEFA Champions League final, Marsiglia-Milan 1-0, gol di testa) e ligue1.com (gol su calcio d'angolo di Pelé, 26 maggio 1993 a Monaco)",
+    "alternative": [
+      "Barthez: portiere del Marsiglia 1993, non autore del gol"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante svedese, terzo ai Mondiali 1994 e vincitore con il Parma di Coppa delle Coppe e Coppa UEFA, poi deludente al Leeds nel 1995.",
+    "answer": "Brolin",
+    "variants": [
+      "Tomas Brolin",
+      "Thomas Brolin"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Tomas Brolin: Svezia terza ai Mondiali 1994; Parma, Coppa delle Coppe 1993 e Coppa UEFA 1995; Leeds nel 1995) e thescore.com (Leeds 1995 per 4,5 milioni di sterline, esperienza fallimentare)",
+    "alternative": [
+      "Bergkamp: già usato, olandese"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante croato cresciuto nell'Hajduk, che giocò poi per Marsiglia, Lazio e Juventus e chiuse la carriera al Middlesbrough nel 2003.",
+    "answer": "Bokšić",
+    "variants": [
+      "Alen Bokšić"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Alen Bokšić: Hajduk 1987-91, Marsiglia, Lazio 1993-96, Juventus 1996-97, Lazio 1997-2000, Middlesbrough 2000-03) e worldfootball.net (carriera di club)",
+    "alternative": [
+      "Boban: croato del Milan, mai a Marsiglia, Lazio, Juventus o Middlesbrough"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore che nel 1985 portò il Verona al suo unico scudetto, per poi guidare anche Genoa e Inter.",
+    "answer": "Bagnoli",
+    "variants": [
+      "Osvaldo Bagnoli"
+    ],
+    "cat": "allenatore",
+    "epoca": 1980,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org (Osvaldo Bagnoli: Verona 1981-90, scudetto 1984-85) e inter.it (Bagnoli, dalla Bovisa alla panchina dell'Inter; Genoa 1990-92, Inter 1992-94)",
+    "alternative": [
+      "Bersellini: scudetto con l'Inter nel 1980, non con il Verona",
+      "Bearzot: già usato, CT azzurro"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore ed ex centrocampista, bronzo olimpico nel 1928, che vinse lo scudetto con la Fiorentina nel 1956 e con il Bologna nel 1964.",
+    "answer": "Bernardini",
+    "variants": [
+      "Fulvio Bernardini"
+    ],
+    "cat": "allenatore",
+    "epoca": 1950,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org (Fulvio Bernardini: scudetto Fiorentina 1955-56, Bologna 1963-64, Coppa Italia Lazio 1957-58) e olympedia.org (bronzo ai Giochi di Amsterdam 1928)",
+    "alternative": [
+      "Bagnoli: scudetto solo con il Verona",
+      "Bersellini: scudetto solo con l'Inter"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore detto «sergente di ferro», alla guida dell'Inter nello scudetto del 1980 e poi della Sampdoria nella Coppa Italia 1985.",
+    "answer": "Bersellini",
+    "variants": [
+      "Eugenio Bersellini"
+    ],
+    "cat": "allenatore",
+    "epoca": 1980,
+    "ita": true,
+    "verifica": "web: inter.it (scheda allenatore: scudetto 1979-80, il dodicesimo, conquistato il 27 aprile 1980) e en.wikipedia.org (Eugenio Bersellini: soprannome «sergente di ferro»; Coppa Italia 1984-85 con la Sampdoria)",
+    "alternative": [
+      "Bagnoli: scudetto con il Verona, non con l'Inter",
+      "Bearzot: già usato, CT azzurro e non allenatore dell'Inter"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club corso finalista di Coppa UEFA nel 1978, battuto dal PSV; nel 1992 il crollo di una tribuna del suo stadio provocò una strage prima di una semifinale di Coppa di Francia.",
+    "answer": "Bastia",
+    "variants": [
+      "SC Bastia",
+      "SEC Bastia",
+      "Sporting Bastia",
+      "Sporting Club de Bastia"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1978 UEFA Cup final: PSV batte il Bastia 3-0 complessivo, 0-0 e 3-0; Furiani disaster, 5 maggio 1992, semifinale di Coppa di Francia contro il Marsiglia) e uefa.com (UEFA ricorda le vittime di Bastia)",
+    "alternative": [
+      "Ajaccio: l'altro club corso, mai in una finale europea"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio di Sheffield nato nel 1855 per il cricket, casa dello Sheffield United dal 1889.",
+    "answer": "Bramall Lane",
+    "variants": [
+      "Bramall",
+      "Bramall Lane Stadium"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Bramall Lane: aperto nel 1855 come campo da cricket; lo Sheffield United vi gioca stabilmente dal 1889) e premierleague.com (scheda dello stadio)",
+    "alternative": [
+      "Bloomfield Road: stadio del Blackpool, non di Sheffield",
+      "Burnden Park: stadio del Bolton, non di Sheffield"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Torneo annuale tra le quattro nazionali del Regno Unito, nato nel 1884 e soppresso dopo l'edizione 1983-84, vinta dall'Irlanda del Nord.",
+    "answer": "British Home Championship",
+    "variants": [
+      "Home Championship",
+      "British Championship",
+      "Home Nations Championship",
+      "Home Internationals",
+      "Torneo Interbritannico",
+      "Torneo britannico"
+    ],
+    "cat": "competizione",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1983–84 British Home Championship, vinta dall'Irlanda del Nord; torneo 1884-1984) e rsssf.org (British Home Championship overview)",
+    "alternative": [
+      "Balkan Cup (Coppa dei Balcani): torneo tra nazionali balcaniche, non britanniche"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista argentino che segnò il gol decisivo, il 3-2, nella finale dei Mondiali 1986 contro la Germania Ovest, su passaggio di Maradona.",
+    "answer": "Burruchaga",
+    "variants": [
+      "Jorge Burruchaga"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: fifa.com (Burruchaga segna il gol vittoria nella finale Argentina-Germania Ovest 3-2, Azteca, 29 giugno 1986) e gulfnews.com (assist di Maradona; marcatori Brown, Valdano, Burruchaga)",
+    "alternative": [
+      "Brown (José Luis): segnò il primo gol della finale, non il decisivo"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista irlandese cresciuto all'Arsenal, vincitore di due scudetti con la Juventus e poi in campo con Sampdoria, Inter e Ascoli.",
+    "answer": "Brady",
+    "variants": [
+      "Liam Brady"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Liam Brady: Arsenal 1973-80, Juventus 1980-82 con due scudetti, Sampdoria 1982-84, Inter 1984-86, Ascoli 1986-87) e arsenal.com (Brady lascia l'Arsenal per la Juventus)",
+    "alternative": [
+      "Boniek: polacco della Juventus ma non passato per Arsenal, Sampdoria, Inter o Ascoli"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante polacco terzo ai Mondiali 1982, passato dal Widzew Łódź alla Juventus e poi alla Roma.",
+    "answer": "Boniek",
+    "variants": [
+      "Zbigniew Boniek",
+      "Zibi Boniek",
+      "Zibì"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Zbigniew Boniek: Widzew, Juventus 1982, Roma 1985; Polonia bronzo ai Mondiali 1982) e uefa.com (Poland's pride and joy: Zbigniew Boniek at 60)",
+    "alternative": [
+      "Brady: irlandese, passato per la Juventus ma non per la Roma",
+      "Błaszczykowski e Boruc: polacchi senza Juventus e Roma"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale che esordì ai Mondiali nel 2014 in Brasile, nel girone con Argentina, Nigeria e Iran: una sola vittoria, 3-1 all'Iran.",
+    "answer": "Bosnia-Erzegovina",
+    "variants": [
+      "Bosnia",
+      "Bosnia Herzegovina",
+      "Bosnia and Herzegovina",
+      "Bosnia e Erzegovina"
+    ],
+    "cat": "nazionale",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Bosnia and Herzegovina at the FIFA World Cup: debutto 2014, Gruppo F) e uefa.com (2014: sconfitte con Argentina 2-1 e Nigeria 1-0, vittoria 3-1 con l'Iran; CT Safet Sušić)",
+    "alternative": [
+      "Belgio/Bolivia/Bulgaria: nessuna era al debutto mondiale nel 2014"
+    ]
+  },
+  {
+    "letter": "B",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio di Siviglia, sede del Betis, che ai Mondiali 1982 ospitò due partite del Brasile: contro Scozia e Nuova Zelanda.",
+    "answer": "Benito Villamarín",
+    "variants": [
+      "Villamarín",
+      "Estadio Benito Villamarín",
+      "Heliópolis"
+    ],
+    "cat": "stadio",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: espanaestadios.com (España 82, Sevilla, Estadio Benito Villamarín: due partite) e en.wikipedia.org (Estadio Benito Villamarín: Brasile-Scozia 4-1 il 18 giugno e Brasile-Nuova Zelanda 4-0 il 23 giugno 1982)",
+    "alternative": [
+      "Bernabéu: già usato, stadio di Madrid",
+      "Balaídos: stadio di Vigo, altra sede dei Mondiali 1982"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club gallese che nel 1927 vinse la FA Cup battendo 1-0 l'Arsenal a Wembley, portando il trofeo fuori dall'Inghilterra.",
+    "answer": "Cardiff City",
+    "variants": [
+      "Cardiff",
+      "Cardiff City FC"
+    ],
+    "cat": "club",
+    "epoca": 1920,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1927 FA Cup final: Cardiff City-Arsenal 1-0 a Wembley, 23 aprile 1927, gol di Hughie Ferguson) e cardiffcityfc.co.uk (storia della vittoria in FA Cup, 1927)",
+    "alternative": [
+      "Chelsea e Charlton: club inglesi, non gallesi"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore argentino finalista di Champions League con il Valencia nel 2000 e nel 2001, e nel 2002 privato dello scudetto all'ultima giornata alla guida dell'Inter.",
+    "answer": "Cúper",
+    "variants": [
+      "Héctor Cúper",
+      "Héctor Raúl Cúper"
+    ],
+    "cat": "allenatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Héctor Cúper: finali di Champions League perse con il Valencia nel 2000 e nel 2001; Mallorca finalista di Coppa delle Coppe 1999) e uefa.com (Inter 2001-02: scudetto sfumato all'ultima giornata dopo la sconfitta con la Lazio)",
+    "alternative": [
+      "Capello: già usato, non allenò il Valencia"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Fantasista peruviano capace di cinque gol ai Mondiali 1978 con il Perù; cresciuto all'Alianza Lima, giocò anche a Basilea e Porto.",
+    "answer": "Cubillas",
+    "variants": [
+      "Teófilo Cubillas"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Teófilo Cubillas: Alianza Lima, Basilea 1973, Porto, cinque gol nel 1978) e espn.com (Scarpa d'Argento 1978 con cinque gol, dietro Kempes)",
+    "alternative": [
+      "Chumpitaz: difensore e capitano del Perù, non marcatore",
+      "Cueto: centrocampista peruviano, nessuna esperienza a Porto o Basilea"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Arbitro inglese che nel 2016 diresse la finale di Champions League a Milano e quella degli Europei a Parigi.",
+    "answer": "Clattenburg",
+    "variants": [
+      "Mark Clattenburg"
+    ],
+    "cat": "arbitro",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com (Clattenburg designato per la finale di Champions League 2016 e per quella di Euro 2016) e thefa.com (Clattenburg arbitro della finale di Euro 2016; Portogallo-Francia 1-0)",
+    "alternative": [
+      "Collina: già usato, arbitro italiano, finali del 1999 e 2002",
+      "Çakır: arbitro turco, non diresse quelle due finali"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Arbitro messicano di origine uruguaiana che diresse la finale dei Mondiali 1990, espulse Monzón e Dezotti e concesse il rigore decisivo alla Germania Ovest.",
+    "answer": "Codesal",
+    "variants": [
+      "Edgardo Codesal",
+      "Edgardo Codesal Mendez"
+    ],
+    "cat": "arbitro",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Edgardo Codesal: arbitro nato a Montevideo, finale Mondiali 1990 Germania Ovest-Argentina 1-0; espulsioni di Monzón e Dezotti; rigore di Brehme per fallo di Sensini su Völler) e si.com (Argentina-Germania, l'arbitro Codesal)",
+    "alternative": [
+      "Clattenburg: arbitro inglese di finali del 2016"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere paraguaiano, specialista di punizioni e rigori, che nel 1999 segnò tre gol su rigore in una sola partita di campionato con il Vélez Sarsfield.",
+    "answer": "Chilavert",
+    "variants": [
+      "José Luis Chilavert",
+      "Chila"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (José Luis Chilavert: tripletta su rigore con il Vélez contro il Ferro Carril Oeste) e guinnessworldrecords.com (6-1 del 28 novembre 1999, tre rigori, record di gol di un portiere in una partita)",
+    "alternative": [
+      "Čech: già usato, portiere ceco, nessuna tripletta"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale asiatica che esordì ai Mondiali nel 2002, con Bora Milutinović in panchina, e perse tutte e tre le partite senza segnare.",
+    "answer": "Cina",
+    "variants": [
+      "China",
+      "Repubblica Popolare Cinese"
+    ],
+    "cat": "nazionale",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (2002 FIFA World Cup Group C: Brasile, Turchia, Costa Rica, Cina senza punti né gol) e travelnotes.org (Brasile-Cina 4-0, Cina-Costa Rica 0-2, Turchia-Cina 3-0; CT Milutinović)",
+    "alternative": [
+      "Costa Rica: già usata, nel girone con la Cina ma vincente 2-0 e a segno",
+      "Camerun e Croazia: al Mondiale 2002 ma già presenti in edizioni precedenti"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club di un quartiere cittadino del Veneto che nel 2001-02, alla prima stagione in Serie A, si qualificò per la Coppa UEFA allenato da Luigi Delneri.",
+    "answer": "Chievo",
+    "variants": [
+      "ChievoVerona",
+      "AC ChievoVerona"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org (2001–02 AC ChievoVerona season: promosso nel 2001, quinto in Serie A e qualificato alla Coppa UEFA 2002-03) e sport.sky.it (Chievo 2001-2002, allenatore Delneri)",
+    "alternative": [
+      "Cittadella: club veneto, non in Serie A nel 2001-02",
+      "Carpi: promosso in A solo nel 2015, in Emilia"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio alla periferia di Parigi che ospitò la cerimonia d'apertura dei Giochi olimpici del 1924 e la finale dei Mondiali del 1938.",
+    "answer": "Colombes",
+    "variants": [
+      "Stade de Colombes",
+      "Stade Olympique de Colombes",
+      "Stade Yves-du-Manoir",
+      "Yves-du-Manoir",
+      "Stade Olympique Yves-du-Manoir"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Stade Yves-du-Manoir: tre partite dei Mondiali 1938 inclusa la finale; ex Stade olympique de Colombes) e olympics.com (stadio della cerimonia d'apertura dei Giochi 1924)",
+    "alternative": [
+      "Charléty: altro stadio parigino, non sede di quelle due manifestazioni"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Torneo tra squadre inglesi e italiane, la cui edizione del 1970 vide lo Swindon Town proclamato vincitore dopo la finale interrotta per incidenti a Napoli.",
+    "answer": "Coppa Anglo-Italiana",
+    "variants": [
+      "Anglo-Italian Cup",
+      "Coppa Italo-Inglese"
+    ],
+    "cat": "competizione",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1970 Anglo-Italian Cup: finale Napoli-Swindon al San Paolo il 28 maggio 1970 non conclusa per lanci di oggetti, trofeo assegnato allo Swindon) e 11v11.com (Napoli-Swindon Town, 1970)",
+    "alternative": [
+      "Coppa Intertoto: torneo europeo diverso",
+      "Coppa delle Coppe: torneo europeo diverso",
+      "Anglo-Italian League Cup (1969-70): torneo parallelo di coppe di lega, non questo"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club russo che nel 2005 vinse la Coppa UEFA a Lisbona battendo 3-1 lo Sporting padrone di casa.",
+    "answer": "CSKA Mosca",
+    "variants": [
+      "CSKA",
+      "CSKA Moskva",
+      "CSKA Moscow",
+      "TsSKA Mosca"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (2005 UEFA Cup final: Sporting CP-CSKA Mosca 1-3, 18 maggio 2005, José Alvalade) e uefa.com (Carvalho inspires CSKA to landmark victory)",
+    "alternative": [
+      "CSKA Sofia: club bulgaro, mai vincitore della Coppa UEFA",
+      "Celtic: finalista nel 2003 della Coppa UEFA, ma sconfitto"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore inglese dalla lingua tagliente, campione d'Inghilterra con il Derby County nel 1972 e due volte campione d'Europa con il Nottingham Forest.",
+    "answer": "Clough",
+    "variants": [
+      "Brian Clough",
+      "Brian Howard Clough"
+    ],
+    "cat": "allenatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: uefa.com (Brian Clough and the miracle of Nottingham: titolo con il Derby nel 1971/72, Forest campione d'Europa) e en.wikipedia.org (1979–80 Nottingham Forest season: Forest-Amburgo 1-0 a Madrid; Coppa dei Campioni 1979 contro il Malmö)",
+    "alternative": [
+      "Charlton: già usato, giocatore, non allenatore di Derby e Forest",
+      "Cúper: argentino, mai al Derby o al Forest"
+    ]
+  },
+  {
+    "letter": "C",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club di Santiago, primo cileno a vincere la Copa Libertadores: nel 1991 batté l'Olimpia paraguaiano.",
+    "answer": "Colo-Colo",
+    "variants": [
+      "Club Social y Deportivo Colo-Colo"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1991 Copa Libertadores finals: Colo-Colo-Olimpia 3-0 complessivo, 0-0 e 3-0, primo titolo di un club cileno) e rsssf.org (Copa Libertadores de América 1991)",
+    "alternative": [
+      "Cobreloa: club cileno finalista nel 1981 e 1982, sconfitto",
+      "Cruzeiro: club brasiliano vincitore nel 1976 e 1997"
+    ]
+  }
+]
