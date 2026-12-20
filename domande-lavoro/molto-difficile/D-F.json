@@ -1,0 +1,778 @@
+[
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Centravanti inglese che nel 1927-28 segnò 60 gol nel campionato di prima divisione con la maglia dell'Everton, primato di reti in una sola stagione.",
+    "answer": "Dean",
+    "variants": [
+      "Dixie Dean",
+      "William Dean",
+      "William Ralph Dean"
+    ],
+    "cat": "record",
+    "epoca": 1920,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e guinnessworldrecords.com (60 gol in campionato nel 1927-28, Everton campione; unico a 60 in una stagione di campionato inglese)",
+    "alternative": [
+      "Camsell: 59 gol ma in Second Division, e inizia con C"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante argentino che con 299 gol in Division 1 (Reims, Monaco, Tours e Toulon) chiuse la carriera da miglior marcatore nella storia del massimo campionato francese.",
+    "answer": "Delio Onnis",
+    "variants": [
+      "Onnis"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: guinnessworldrecords.com e rsssf.org (299 gol nel massimo campionato francese con Reims, Monaco, Tours, Toulon; primatista di sempre del campionato)",
+    "alternative": [
+      "Dalmat, Djorkaeff, Dugarry: nessuno ha numeri simili in Division 1"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club irlandese che il 29 settembre 2016 batté 1-0 il Maccabi Tel Aviv nella fase a gironi di Europa League, con gol di Kilduff.",
+    "answer": "Dundalk",
+    "variants": [
+      "Dundalk FC"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Dundalk F.C. in European football) e rte.ie (1-0 al Maccabi Tel Aviv il 29/9/2016, gol di Ciarán Kilduff, prima vittoria irlandese in un girone europeo)",
+    "alternative": [
+      "Dundee United: scozzese, mai protagonista di una simile impresa irlandese",
+      "Derry City: club nordirlandese in campionato irlandese, mai vinto in un girone UEFA"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Ala azzurra che a pochi minuti dalla fine pareggiò la prima finale dell'Europeo 1968 contro la Jugoslavia, 1-1 che costrinse alla ripetizione della partita.",
+    "answer": "Domenghini",
+    "variants": [
+      "Angelo Domenghini"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": true,
+    "verifica": "web: uefa.com e en.wikipedia.org (Euro 1968 final: Džajić al 39', pareggio di Domenghini intorno all'80', ripetizione 2-0 con Riva e Anastasi)",
+    "alternative": [
+      "Džajić: segnò per la Jugoslavia e inizia con Dž (già usato)",
+      "Anastasi, Riva: segnarono nella ripetizione"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club sovietico che nel novembre 1945, in tournée in Gran Bretagna, pareggiò 3-3 con il Chelsea e vinse 10-1 con il Cardiff City e 4-3 con l'Arsenal.",
+    "answer": "Dinamo Mosca",
+    "variants": [
+      "Dynamo Mosca",
+      "Dynamo Moscow",
+      "Dinamo Moskva",
+      "Dynamo Moskva"
+    ],
+    "cat": "club",
+    "epoca": 1940,
+    "ita": false,
+    "verifica": "web: fourfourtwo.com e rferl.org (tournée del 1945: Chelsea 3-3, Cardiff City 10-1, Arsenal 4-3; il risultato col Rangers è discusso e non è usato)",
+    "alternative": [
+      "Dinamo Kiev, Dinamo Tbilisi: la tournée del 1945 fu della Dinamo di Mosca"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Impianto di Amsterdam che l'Ajax usò dal 1934 al 1996: la gara d'addio fu un 5-1 al Willem II con tripletta di Finidi George.",
+    "answer": "De Meer",
+    "variants": [
+      "Stadion De Meer",
+      "De Meer Stadion"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e wikiwand.com (aperto il 9/12/1934, ultima gara il 28/4/1996 Ajax-Willem II 5-1, tripletta di Finidi George)",
+    "alternative": [
+      "De Kuip: stadio del Feyenoord a Rotterdam"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Arbitro tedesco occidentale che nel 1959, a Stoccarda, diresse la finale di Coppa dei Campioni vinta 2-0 dal Real Madrid sul Reims.",
+    "answer": "Dusch",
+    "variants": [
+      "Albert Dusch"
+    ],
+    "cat": "arbitro",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (finale 1959 Real Madrid-Reims 2-0 al Neckarstadion di Stoccarda, arbitro Albert Dusch, Germania Ovest)",
+    "alternative": [
+      "Dienst: svizzero, già usato, arbitrò altre finali",
+      "Delaunay: francese, già usato"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante ungherese che nella stagione 1945-46 segnò 66 gol in campionato con la maglia dello Szentlőrinc.",
+    "answer": "Deák",
+    "variants": [
+      "Ferenc Deák"
+    ],
+    "cat": "giocatore",
+    "epoca": 1940,
+    "ita": false,
+    "verifica": "web: rsssf.org (Hungary - Topscorers: Deák, Szentlőrinc, 66 nel 1945-46) e en.wikipedia.org (1945-46 Nemzeti Bajnokság I: 66 gol, davanti a Zsengellér con 51)",
+    "alternative": [
+      "Dean: 60 gol in Inghilterra nel 1927-28, ma con l'Everton"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club colombiano finalista sconfitto di Copa Libertadores nel 1978 contro il Boca Juniors e nel 1999, ai rigori, contro il Palmeiras.",
+    "answer": "Deportivo Cali",
+    "variants": [
+      "Cali",
+      "AD Cali",
+      "Asociación Deportivo Cali"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Deportivo Cali; 1978 Copa Libertadores finals; 1999 Copa Libertadores Finals) e elpais.com.co (finalista 1978 e 1999)",
+    "alternative": [
+      "Deportivo La Coruña: spagnolo, mai in Libertadores (già usato)",
+      "Deportes Tolima: mai in finale"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Centrocampista polacco, capocannoniere del torneo olimpico di Monaco 1972, vinto dalla Polonia, con nove gol.",
+    "answer": "Deyna",
+    "variants": [
+      "Kazimierz Deyna",
+      "Kaz Deyna"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e 11v11.com (Olimpiadi 1972: Deyna capocannoniere con 9 gol, oro alla Polonia)",
+    "alternative": [
+      "Lubański: polacco ma non capocannoniere di Monaco 1972 (inizia con L)"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante tedesco che il 17 agosto 1977 segnò sei gol in una sola partita di Bundesliga, nel 7-2 del Colonia sul Werder Brema.",
+    "answer": "Dieter Müller",
+    "variants": [
+      "Dieter Mueller"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: dfb.de (Six goal hero Dieter Müller) e datencenter.dfb.de (Colonia-Werder Brema 7-2 del 17/8/1977, sei gol di Müller, record della Bundesliga)",
+    "alternative": [
+      "Gerd Müller: altro attaccante tedesco, ma inizia con G"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Presidente del Bologna per circa trent'anni, fino alla morte nel 1964; a lui è intitolato lo stadio della città.",
+    "answer": "Dall'Ara",
+    "variants": [
+      "Renato Dall'Ara"
+    ],
+    "cat": "dirigente",
+    "epoca": 1930,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e bolognafc.it (presidente dal 26/1/1934 al 1964; scudetti 1936, 1937, 1939, 1941; stadio intitolato nel 1983)",
+    "alternative": [
+      "Dino Viola: presidente della Roma (già usato)"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club scozzese vincitore della Scottish Cup nel 1961 che nel 1968-69 raggiunse la semifinale di Coppa delle Coppe, battuto dallo Slovan Bratislava poi vincitore.",
+    "answer": "Dunfermline",
+    "variants": [
+      "Dunfermline Athletic",
+      "Dunfermline Athletic FC"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Dunfermline Athletic F.C. in European football; 1968-69 European Cup Winners' Cup) e uefa.com (semifinale persa 2-1 complessivo con lo Slovan, vincitore finale sul Barcellona)",
+    "alternative": [
+      "Dundee United: scozzese, già usato, mai in semifinale di Coppa delle Coppe nel 1969"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club della Sassonia che vinse otto titoli nella DDR-Oberliga, tre dei quali consecutivi dal 1976 al 1978.",
+    "answer": "Dinamo Dresda",
+    "variants": [
+      "Dynamo Dresda",
+      "Dynamo Dresden",
+      "Dinamo Dresden",
+      "SG Dynamo Dresden"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (List of East German football champions; DDR-Oberliga) e bundesliga.com (otto titoli: 1953, 1971, 1973, 1976, 1977, 1978, 1989, 1990)",
+    "alternative": [
+      "Dinamo Berlino (BFC): altra Dynamo della DDR, titoli dal 1979 al 1988, inizia con B"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club del Lussemburgo che nel 2018-19 fu il primo del suo Paese a giocare la fase a gironi di una competizione UEFA per club: in Europa League con Milan, Betis e Olympiacos.",
+    "answer": "Dudelange",
+    "variants": [
+      "F91 Dudelange",
+      "Dudelange F91"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (F91 Dudelange) e uefa.com (primo club lussemburghese in un girone europeo, 2018-19, con Milan, Betis, Olympiacos)",
+    "alternative": [
+      "Differdange: altro club lussemburghese, mai nella fase a gironi UEFA"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club della Bassa Sassonia che vinse la Bundesliga 1966-67 con Helmuth Johannsen in panchina.",
+    "answer": "Eintracht Braunschweig",
+    "variants": [
+      "Braunschweig",
+      "Eintracht Brunswick",
+      "Brunswick"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: datencenter.dfb.de e en.wikipedia.org (campione di Germania 1966-67, allenatore Helmuth Johannsen)",
+    "alternative": [
+      "Eintracht Francoforte: già usato, mai campione di Bundesliga nel 1966-67"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore e dirigente ungherese, direttore tecnico del Grande Torino, morto nel disastro aereo di Superga del 4 maggio 1949.",
+    "answer": "Erbstein",
+    "variants": [
+      "Ernő Egri Erbstein",
+      "Egri Erbstein",
+      "Ernest Erbstein",
+      "Ernő Erbstein"
+    ],
+    "cat": "allenatore",
+    "epoca": 1940,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e ilpost.it (nato a Nagyvárad, direttore tecnico del Torino 1946-49, morto a Superga il 4/5/1949)",
+    "alternative": [
+      "Egri Erbstein è l'unico dirigente del Torino con questa iniziale"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore romeno in panchina quando la Steaua Bucarest vinse la Coppa dei Campioni 1986 ai rigori sul Barcellona; guidò poi anche la nazionale.",
+    "answer": "Emerich Jenei",
+    "variants": [
+      "Jenei",
+      "Ienei",
+      "Emeric Ienei",
+      "Emerich Ienei",
+      "Imre Jenei"
+    ],
+    "cat": "allenatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Jenei/Ienei allenatore della Steaua nella finale di Siviglia del 7/5/1986, poi commissario tecnico della Romania dal 1986)",
+    "alternative": [
+      "Anghel Iordănescu: con la Steaua nel 1986 era il vice, non il capo allenatore"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nazionale africana che nel 1962, ospitando il torneo ad Addis Abeba, vinse la Coppa d'Africa battendo 4-2 ai supplementari i campioni uscenti.",
+    "answer": "Etiopia",
+    "variants": [
+      "Ethiopia"
+    ],
+    "cat": "nazionale",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: rsssf.org e cafonline.com (finale del 21/1/1962 Etiopia-RAU 4-2 dopo i supplementari, Addis Abeba)",
+    "alternative": [
+      "Egitto: era la finalista sconfitta (già usato)"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Prima edizione del torneo continentale per rappresentative, con sole quattro squadre in fase finale in Francia: la finale di Parigi la vinse ai supplementari l'Unione Sovietica 2-1 sulla Jugoslavia.",
+    "answer": "Europeo 1960",
+    "variants": [
+      "Euro 1960",
+      "Euro 60",
+      "Europei 1960",
+      "Campionato europeo 1960",
+      "Coppa delle Nazioni Europee 1960",
+      "European Nations Cup 1960"
+    ],
+    "cat": "competizione",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com e rsssf.org (finale 10/7/1960 Parc des Princes URSS-Jugoslavia 2-1 dopo supplementari, Ponedelnik; quattro squadre in fase finale)",
+    "alternative": [
+      "Europeo 1968: Italia campione, già usato; Europeo 1964: Spagna campione, non fu la prima edizione"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante danese che agli ottavi del Mondiale 1998 contro la Nigeria segnò a pochi secondi dal suo ingresso in campo dalla panchina.",
+    "answer": "Ebbe Sand",
+    "variants": [
+      "Sand"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fifa.com/plus.fifa.com (Danimarca-Nigeria 4-1 del 28/6/1998 allo Stade de France, gol di Sand da subentrato; il dato dei 16 secondi è calcolato sul tempo di gioco effettivo e non è usato)",
+    "alternative": [
+      "Elkjær: danese, già usato, giocò il Mondiale 1986"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Centrocampista tedesco, il più giovane degli undici scesi in campo nella finale dei Mondiali 1954 a Berna e ultimo sopravvissuto di quel gruppo, scomparso nel 2021.",
+    "answer": "Eckel",
+    "variants": [
+      "Horst Eckel"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: dfb.de e uefa.com (22 anni nella finale 1954, più giovane della squadra; morto il 3/12/2021 come ultimo sopravvissuto del gruppo campione del mondo 1954)",
+    "alternative": [
+      "Effenberg, Eranio: già usati, di altre epoche"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club danese di una città portuale sul Mare del Nord, campione nazionale nel 1961, 1962, 1963 e 1965 e ancora nel 1979.",
+    "answer": "Esbjerg",
+    "variants": [
+      "Esbjerg fB"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: rsssf.org (Denmark - List of Champions) e uefa.com (cinque titoli: 1961, 1962, 1963, 1965, 1979)",
+    "alternative": [
+      "Elsinore/Helsingør: mai campione di Danimarca con questo palmarès"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Impianto di Oeiras, alle porte di Lisbona, sede della finale di Coppa dei Campioni 1967 in cui il Celtic batté 2-1 l'Inter.",
+    "answer": "Estádio Nacional",
+    "variants": [
+      "Estádio Nacional do Jamor",
+      "Jamor"
+    ],
+    "cat": "stadio",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1967 European Cup final, Estádio Nacional, Lisbona, Celtic-Inter 2-1) e en.wikipedia.org (1990 Taça de Portugal final: Estádio Nacional a Oeiras)",
+    "alternative": [
+      "Estadio Nacional di Santiago e di Lima: non ospitarono quella finale"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club della periferia di Lisbona che nel 1990 vinse la Taça de Portugal, battendo 2-0 il Farense nella ripetizione della finale.",
+    "answer": "Estrela da Amadora",
+    "variants": [
+      "Estrela",
+      "CF Estrela da Amadora",
+      "Estrela Amadora"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e abola.pt (finale 1990: 1-1 il 27/5, ripetizione il 3/6/1990 Estrela 2-0 Farense, finale di Coppa del Portogallo vinta)",
+    "alternative": [
+      "Estoril: mai vincitore della coppa nazionale"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Arbitro svedese che diresse la finale dei Mondiali 1934 tra Italia e Cecoslovacchia, dopo aver arbitrato anche la semifinale degli azzurri contro l'Austria.",
+    "answer": "Eklind",
+    "variants": [
+      "Ivan Eklind"
+    ],
+    "cat": "arbitro",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e 11v11.com (Eklind arbitro di Italia-Austria 1-0 a San Siro il 3/6/1934 e della finale di Roma)",
+    "alternative": [
+      "Ellis: inglese, arbitrò la prima finale di Coppa dei Campioni, non i Mondiali 1934"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Arbitro inglese dello Yorkshire che nel 1956 a Parigi diresse la prima finale della storia della Coppa dei Campioni, Real Madrid-Reims 4-3.",
+    "answer": "Ellis",
+    "variants": [
+      "Arthur Ellis",
+      "Arthur Edward Ellis"
+    ],
+    "cat": "arbitro",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e olympedia.org (arbitro della finale del 13/6/1956 al Parc des Princes, Real Madrid-Reims 4-3; nato nello Yorkshire)",
+    "alternative": [
+      "Eklind: svedese, Mondiali 1934"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nazionale asiatica che al Mondiale 1990 perse tutte e tre le partite del girone: 2-0 con la Colombia, 5-1 con la Germania Ovest e 4-1 con la Jugoslavia.",
+    "answer": "Emirati Arabi Uniti",
+    "variants": [
+      "Emirati Arabi",
+      "Emirati",
+      "UAE",
+      "United Arab Emirates"
+    ],
+    "cat": "nazionale",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: thenationalnews.com e historicalkits.co.uk (Mondiale 1990, girone D: Colombia-EAU 2-0 del 9/6, Germania Ovest-EAU 5-1 del 15/6, Jugoslavia-EAU 4-1 del 19/6)",
+    "alternative": []
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club tunisino che nel 2007 vinse la Champions League africana battendo in finale l'Al Ahly: 0-0 all'andata e 3-1 al Cairo.",
+    "answer": "Étoile du Sahel",
+    "variants": [
+      "Étoile Sportive du Sahel",
+      "ES Sahel",
+      "ESS"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (2007 CAF Champions League final) e mg.co.za (Étoile du Sahel batte l'Al Ahly 3-1 al ritorno dopo lo 0-0 dell'andata)",
+    "alternative": [
+      "Espérance: altro club tunisino (già usato), non vinse la CAF Champions League 2007"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Difensore cileno, giocatore sudamericano dell'anno (premio del quotidiano venezuelano El Mundo) nel 1974, 1975 e 1976 con l'Internacional.",
+    "answer": "Figueroa",
+    "variants": [
+      "Elías Figueroa",
+      "Elias Ricardo Figueroa"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Elías Figueroa; South American Footballer of the Year: 1974, 1975, 1976) e wikiwand.com (Internacional dal 1972, titoli brasiliani 1975 e 1976)",
+    "alternative": [
+      "Francescoli: già usato, uruguaiano del 1980s"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante portoghese del Porto che vinse due volte la Scarpa d'Oro europea, nel 1983 e nel 1985, ed era detto «Bi-bota».",
+    "answer": "Fernando Gomes",
+    "variants": [
+      "Gomes"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (Golden Boot 1983 con 36 gol e 1985 con 39 gol, entrambe con il Porto)",
+    "alternative": [
+      "Eusébio, Gerd Müller, Dudu Georgescu: altri vincitori per due volte della Scarpa d'Oro, ma non del Porto negli anni '80"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore inglese che con l'Athletic Bilbao completò la doppietta campionato-coppa del Re nel 1930 e nel 1931.",
+    "answer": "Fred Pentland",
+    "variants": [
+      "Pentland",
+      "Frederick Pentland"
+    ],
+    "cat": "allenatore",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: athletic-club.eus e olympedia.org (Pentland all'Athletic dal 1929: campionati 1930 e 1931, doppietta con la Copa del Rey)",
+    "alternative": []
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club albanese che nel 1987-88 batté 1-0 in casa il Barcellona in Coppa UEFA, ma fu eliminato dopo il 4-1 dell'andata.",
+    "answer": "Flamurtari",
+    "variants": [
+      "Flamurtari Vlorë",
+      "Flamurtari Valona"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1987-88 UEFA Cup; 1987-88 FC Barcelona season) e worldfootball.net (andata Barcellona-Flamurtari 4-1 del 25/11/1987, ritorno Flamurtari-Barcellona 1-0 del 9/12/1987)",
+    "alternative": []
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Impianto della Renania-Palatinato che fino al 1985 si chiamava come la sua collina e che nel 2006 ospitò gli ottavi di finale del Mondiale tra Italia e Australia.",
+    "answer": "Fritz-Walter-Stadion",
+    "variants": [
+      "Fritz Walter Stadium",
+      "Betzenberg",
+      "Betzenbergstadion"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Fritz-Walter-Stadion, ex Betzenbergstadion, ribattezzato nel 1985) e kaiserslautern.de (quattro gironi e gli ottavi Italia-Australia 2-1 nel Mondiale 2006)",
+    "alternative": [
+      "Ernst-Happel-Stadion: stadio di Vienna (già usato)"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Stadio di Salvador de Bahia dove nel 2007 il crollo di una tribuna uccise sette persone; ricostruito, ospitò nel 2014 un 5-1 dell'Olanda sulla Spagna.",
+    "answer": "Fonte Nova",
+    "variants": [
+      "Estádio Fonte Nova",
+      "Arena Fonte Nova",
+      "Octávio Mangabeira",
+      "Estádio Octávio Mangabeira"
+    ],
+    "cat": "stadio",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Estádio Fonte Nova / Arena Fonte Nova) e stadiumdb.com (crollo del 2007 con sette morti, demolizione 2010, nuovo stadio per Confederations Cup 2013 e Mondiale 2014: Olanda-Spagna 5-1)",
+    "alternative": [
+      "Maracanã: altro stadio brasiliano (M), non teatro di quel crollo"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore brasiliano di genitori italiani che guidò la nazionale al primo titolo mondiale, in Svezia nel 1958, e tornò in panchina anche nel 1966.",
+    "answer": "Feola",
+    "variants": [
+      "Vicente Feola",
+      "Vicente Italo Feola"
+    ],
+    "cat": "allenatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e olympedia.org (CT del Brasile campione del mondo 1958, di nuovo CT al Mondiale 1966; nato a San Paolo da genitori italiani)",
+    "alternative": [
+      "Aymoré Moreira: CT del Brasile nel 1962 (inizia con A, non è lui)"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Centrocampista italiano campione del mondo nel 1934 e nel 1938, vincitore di otto scudetti con tre squadre: Juventus, Inter e Bologna.",
+    "answer": "Ferrari",
+    "variants": [
+      "Giovanni Ferrari"
+    ],
+    "cat": "giocatore",
+    "epoca": 1930,
+    "ita": true,
+    "verifica": "web: rsssf.org (giocatori con quattro o più scudetti: cinque con la Juventus, due con l'Inter, uno con il Bologna) e en.wikipedia.org (campione del mondo 1934 e 1938)",
+    "alternative": [
+      "Ferraris IV (Attilio Ferraris): altro azzurro del 1934, ma non il vincitore di otto scudetti"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Difensore azzurro, oro olimpico a Berlino 1936 e campione del mondo nel 1938, poi allenatore dell'Inter con due scudetti consecutivi, nel 1953 e nel 1954.",
+    "answer": "Foni",
+    "variants": [
+      "Alfredo Foni"
+    ],
+    "cat": "allenatore",
+    "epoca": 1950,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e olympedia.org (oro a Berlino 1936, Mondiale 1938; allenatore dell'Inter campione 1952-53 e 1953-54)",
+    "alternative": []
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Regista dello Schalke 04 anni '30, fulcro del «Schalker Kreisel» e capitano della Germania, sei volte campione tedesco tra il 1934 e il 1942.",
+    "answer": "Fritz Szepan",
+    "variants": [
+      "Szepan"
+    ],
+    "cat": "giocatore",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e datencenter.dfb.de (titoli dello Schalke 1934, 1935, 1937, 1939, 1940, 1942; capitano della nazionale tedesca)",
+    "alternative": [
+      "Fritz Walter: capitano della Germania del 1954, altra epoca"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Ala inglese, giocatore di una sola squadra, il Preston North End, con 433 presenze e 187 gol in campionato, e 76 presenze e 30 gol con la nazionale.",
+    "answer": "Finney",
+    "variants": [
+      "Tom Finney",
+      "Sir Tom Finney"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (433 presenze e 187 gol in campionato con il Preston; 76 presenze e 30 gol in nazionale)",
+    "alternative": [
+      "Facchetti: bandiera dell'Inter, non inglese (già usato)"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Federazione fondata a Londra il 26 ottobre 1863 alla Freemasons' Tavern, con Ebenezer Cobb Morley come primo segretario.",
+    "answer": "Football Association",
+    "variants": [
+      "The Football Association",
+      "The FA",
+      "FA"
+    ],
+    "cat": "curiosita",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: thefa.com e en.wikipedia.org (fondata il 26/10/1863 alla Freemasons' Tavern, Great Queen Street; Morley primo segretario)",
+    "alternative": [
+      "FIFA: fondata a Parigi nel 1904, non a Londra nel 1863"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Campionato inglese fondato nel 1888 da dodici club per iniziativa di William McGregor, dell'Aston Villa; il primo titolo andò al Preston North End, imbattuto.",
+    "answer": "Football League",
+    "variants": [
+      "The Football League"
+    ],
+    "cat": "competizione",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: cityam.com e en.wikipedia.org (1888-89 Football League: 12 club fondatori, ideatore McGregor, Preston campione senza sconfitte)",
+    "alternative": [
+      "FA Cup: coppa (già usata), non il campionato"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Stadio di Leicester che il club lasciò nel 2002 dopo 111 anni, congedandosi l'11 maggio con un 2-1 al Tottenham.",
+    "answer": "Filbert Street",
+    "variants": [
+      "Filbert"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: lcfc.com e en.wikipedia.org (casa del Leicester City dal 1891 al maggio 2002; 11/5/2002 Leicester-Tottenham 2-1, gol di Dickov e Piper; poi Walkers Stadium)",
+    "alternative": [
+      "Fratton Park: stadio del Portsmouth, altra città"
+    ]
+  }
+]
