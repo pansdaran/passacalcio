@@ -1,0 +1,705 @@
+[
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista svedese, oro olimpico a Londra nel 1948, arrivato al Milan nel 1949 per giocare con Nordahl e Liedholm e poi passato alla Fiorentina.",
+    "answer": "Gren",
+    "variants": [
+      "Gunnar Gren"
+    ],
+    "cat": "giocatore",
+    "epoca": 1940,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e acmilan.com (oro olimpico 1948 con la Svezia, al Milan dal 1949 nel trio con Nordahl e Liedholm, poi alla Fiorentina nel 1953)",
+    "alternative": [
+      "Gunnar Nordahl: stesso trio e stesso oro 1948, ma non andò alla Fiorentina (e la definizione lo nomina)"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista scozzese, due titoli inglesi con il Derby County di Clough e autore, ai Mondiali 1978, di un celebre gol all'Olanda.",
+    "answer": "Gemmill",
+    "variants": [
+      "Archie Gemmill"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fourfourtwo.com (gol a Mendoza nel 3-2 sull'Olanda nel 1978; con il Derby i primi due titoli di campione d'Inghilterra)",
+    "alternative": [
+      "Scott Gemmill: figlio, centrocampista scozzese, senza gol celebri ai Mondiali"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere zimbabweano del Liverpool, passato alla storia per i movimenti «a gambe molli» con cui nel 1984 disturbò i rigoristi della Roma nella finale di Coppa dei Campioni.",
+    "answer": "Grobbelaar",
+    "variants": [
+      "Bruce Grobbelaar"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: uefa.com e liverpoolfc.com (finale 1984 all'Olimpico, 1-1 e rigori 4-2; il «spaghetti legs» di Grobbelaar prima dei tiri di Conti e Graziani; portiere zimbabweano)",
+    "alternative": [
+      "Gilmar: portiere brasiliano di altra epoca, nessun legame con il Liverpool"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Terzino belga, campione d'Europa con il PSV nel 1988; da allenatore vinse il campionato turco 2006 con il Galatasaray e guidò il Marsiglia.",
+    "answer": "Gerets",
+    "variants": [
+      "Eric Gerets",
+      "Erik Gerets"
+    ],
+    "cat": "allenatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (Gerets al PSV 1985-92 e Coppa dei Campioni 1988; Galatasaray campione 2005-06, 16° titolo, con Gerets in panchina; Marsiglia 2007-09)",
+    "alternative": [
+      "Guus Hiddink: allenatore (non terzino) del PSV 1988, olandese, mai al Galatasaray campione 2006"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere brasiliano titolare ai Mondiali 1958 e 1962, entrambi vinti dal Brasile; in club passò dal Corinthians a quello di Pelé.",
+    "answer": "Gilmar",
+    "variants": [
+      "Gylmar",
+      "Gilmar dos Santos Neves",
+      "Gylmar dos Santos Neves"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (Gylmar dos Santos Neves, titolare nei Mondiali 1958 e 1962; Corinthians 1951-61, Santos 1961-69)",
+    "alternative": [
+      "Gilmar Rinaldi: altro portiere brasiliano, non titolare ai Mondiali 1958/1962"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante del Torino campione d'Italia 1976 che nel 1984 sbagliò un rigore, sulla traversa, nella finale di Coppa dei Campioni persa dalla Roma contro il Liverpool.",
+    "answer": "Graziani",
+    "variants": [
+      "Francesco Graziani",
+      "Ciccio Graziani"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": true,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale 1984, Roma-Liverpool 1-1 e 2-4 ai rigori, Graziani colpì la traversa; Torino scudetto 1976 con Graziani)",
+    "alternative": [
+      "Conti: anche lui sbagliò un rigore in quella finale ma era un'ala della Roma, iniziale C"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club polacco che nel 1970 perse a Vienna la finale di Coppa delle Coppe contro il Manchester City (1-2).",
+    "answer": "Górnik Zabrze",
+    "variants": [
+      "Gornik"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e 11v11.com (finale 29 aprile 1970 al Prater di Vienna, Manchester City-Górnik Zabrze 2-1, gol di Young, Lee su rigore e Oślizło)",
+    "alternative": [
+      "Gwardia o altri club polacchi: nessun altro polacco giocò quella finale"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club svizzero che ha vinto più campionati nazionali e più Coppe di Svizzera di ogni altro.",
+    "answer": "Grasshoppers",
+    "variants": [
+      "Grasshopper",
+      "Grasshopper Club",
+      "GC",
+      "Grasshopper Club Zürich"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: gcz.ch e en.wikipedia.org (record di 27 campionati svizzeri e 19 Coppe di Svizzera)",
+    "alternative": [
+      "Grenchen o Gossau: mai vincitori del campionato svizzero (nessun G ha più titoli)"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club argentino che Diego Maradona allenò dal 2019 fino alla morte, nel 2020.",
+    "answer": "Gimnasia",
+    "variants": [
+      "Gimnasia La Plata",
+      "Gimnasia y Esgrima La Plata",
+      "Gimnasia y Esgrima",
+      "El Lobo"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: goal.com e stadiumastro.com (Maradona allenatore del Gimnasia y Esgrima La Plata da settembre 2019 fino alla morte il 25 novembre 2020)",
+    "alternative": [
+      "Godoy Cruz: altro club argentino con la G, ma nel 2019-20 Maradona guidava un solo club argentino, il Gimnasia"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club belga del Limburgo nato nel 1988 dalla fusione di Waterschei e Winterslag, campione del Belgio per la prima volta nel 1999.",
+    "answer": "Genk",
+    "variants": [
+      "KRC Genk",
+      "Racing Genk",
+      "RC Genk"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (KRC Genk formato nel 1988 dalla fusione di Waterschei e Winterslag; titoli nazionali 1999, 2002, 2011, 2019)",
+    "alternative": [
+      "Gent: altro club belga con G, non nato dalla fusione di Waterschei e Winterslag"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale esordiente a un grande torneo nel 2024, dove batté 2-0 il Portogallo nella fase a gironi e fu fermata dalla Spagna negli ottavi.",
+    "answer": "Georgia",
+    "variants": [
+      "Sakartvelo"
+    ],
+    "cat": "nazionale",
+    "epoca": 2020,
+    "ita": false,
+    "verifica": "web: uefa.com e espn.com (Euro 2024: Georgia-Portogallo 2-0 il 26 giugno a Gelsenkirchen, prima partecipazione a un torneo maggiore; ottavi Spagna-Georgia 4-1)",
+    "alternative": [
+      "Germania, Grecia: nazionali con la G ma non esordienti a un grande torneo nel 2024"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Arbitro italiano che diresse la finale dei Mondiali 1978 tra Argentina e Olanda, il primo del nostro Paese a farlo.",
+    "answer": "Gonella",
+    "variants": [
+      "Sergio Gonella"
+    ],
+    "cat": "arbitro",
+    "epoca": 1970,
+    "ita": true,
+    "verifica": "web: uefa.com e en.wikipedia.org (Sergio Gonella arbitro della finale Argentina-Olanda 3-1 del 25 giugno 1978, primo italiano a dirigere una finale mondiale; datencenter.dfb.de)",
+    "alternative": [
+      "Collina: arbitro della finale 2002, non quella del 1978 (iniziale C)"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Presidente del Perugia che nel 2002 rescisse il contratto del coreano Ahn dopo il gol all'Italia ai Mondiali e nel 2003 tesserò Saadi Gheddafi.",
+    "answer": "Gaucci",
+    "variants": [
+      "Luciano Gaucci"
+    ],
+    "cat": "dirigente",
+    "epoca": 2000,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e irishexaminer.com (Luciano Gaucci presidente del Perugia dal 1991; Ahn Jung-hwan licenziato dopo il golden goal all'Italia; Saadi Gheddafi al Perugia nel 2003, uefa.com)",
+    "alternative": [
+      "Galliani: dirigente italiano ma del Milan, nessun legame con Perugia"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Torneo estivo organizzato dal Barcellona dal 1966 in onore del fondatore del club; nella prima edizione i catalani batterono 3-1 il Colonia in finale.",
+    "answer": "Gamper",
+    "variants": [
+      "Trofeo Joan Gamper",
+      "Trofeo Gamper",
+      "Joan Gamper Trophy",
+      "Trofeu Joan Gamper",
+      "Joan Gamper"
+    ],
+    "cat": "competizione",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: rsssf.org e en.wikipedia.org (Trofeo Joan Gamper dal 1966 in onore di Hans Gamper, 1966 finale Barcellona-Colonia 3-1 secondo fcbarcelona.com)",
+    "alternative": [
+      "Gamper (la persona): il fondatore, ma la definizione descrive un torneo"
+    ]
+  },
+  {
+    "letter": "G",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio francese che ospitò partite dell'Europeo 1984 e dei Mondiali 1998, tra cui il quarto di finale Germania-Croazia (0-3).",
+    "answer": "Gerland",
+    "variants": [
+      "Stade de Gerland",
+      "Stade Gerland",
+      "Gerland Stadium"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e national-football-teams.com (Stade de Gerland sede di Euro 1984 e Mondiali 1998; quarto di finale Germania-Croazia 0-3)",
+    "alternative": [
+      "Geoffroy-Guichard: altro stadio francese con G e partite di Euro 1984 e Mondiali 1998, ma non il quarto Germania-Croazia"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Ala svedese capocannoniere della prima Coppa delle Coppe (1961), vinta dalla sua Fiorentina contro i Rangers; giocò poi nel Milan e nel Napoli.",
+    "answer": "Hamrin",
+    "variants": [
+      "Kurt Hamrin"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: rsssf.org e en.wikipedia.org (Fiorentina-Rangers 4-1 complessivo nella finale 1961; Hamrin primo capocannoniere della Coppa delle Coppe; poi Milan e Napoli)",
+    "alternative": [
+      "Hasselbaink, Hateley: altri H, ma non svedesi né degli anni '60"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista tedesco che aprì le marcature nella finale mondiale del 1966 persa contro l'Inghilterra; in Italia giocò con Bologna e Juventus.",
+    "answer": "Haller",
+    "variants": [
+      "Helmut Haller"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (gol al 12' nella finale del 1966, Inghilterra-Germania Ovest 4-2 d.t.; Bologna dal 1962, Juventus 1968-73)",
+    "alternative": [
+      "Held: tedesco in campo in quella finale, ma senza gol e mai in Italia",
+      "Hurst: inglese, non tedesco"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centravanti tedesco, autore dei due gol della finale dell'Europeo 1980 a Roma vinta 2-1 sul Belgio e noto per i colpi di testa.",
+    "answer": "Hrubesch",
+    "variants": [
+      "Horst Hrubesch"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale Euro 1980, Germania Ovest-Belgio 2-1 allo Stadio Olimpico, doppietta di Hrubesch; il «mostro del gioco di testa»)",
+    "alternative": [
+      "Hoeneß: attaccante tedesco di quell'Europeo, ma non segnò in finale"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante olandese capocannoniere della Premier League nel 1998-99 (a pari merito) con il Leeds e nel 2000-01 con il Chelsea; in mezzo giocò all'Atlético Madrid.",
+    "answer": "Hasselbaink",
+    "variants": [
+      "Jimmy Floyd Hasselbaink",
+      "Jerrel Hasselbaink",
+      "Jimmy Hasselbaink"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: premierleague.com e en.wikipedia.org (Scarpa d'oro 1998-99 con Owen e Yorke a 18 gol, 2000-01 con 23 gol al Chelsea; Atlético Madrid nel mezzo)",
+    "alternative": [
+      "Heskey, Henry: altri attaccanti H della Premier, ma non olandesi né con quel doppio titolo"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centravanti inglese passato dal Portsmouth al Milan nel 1984, poi al Monaco e infine ai Rangers.",
+    "answer": "Hateley",
+    "variants": [
+      "Mark Hateley"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: acmilan.com e rangers.co.uk (Portsmouth, Milan dal luglio 1984, Monaco dal 1987, Rangers dal 1990; asmonaco.com)",
+    "alternative": [
+      "Wilkins, Blissett: inglesi al Milan negli anni '80, ma iniziali diverse"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore tedesco che vinse la Champions League con due club diversi, Borussia Dortmund (1997) e Bayern Monaco (2001), e poi guidò la Svizzera fino ai Mondiali 2014.",
+    "answer": "Hitzfeld",
+    "variants": [
+      "Ottmar Hitzfeld"
+    ],
+    "cat": "allenatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e bundesliga.com (Champions League 1996-97 con il Dortmund e 2000-01 con il Bayern; CT della Svizzera 2008-14)",
+    "alternative": [
+      "Happel: altro allenatore vincitore con due club (Feyenoord e Amburgo), ma austriaco e mai CT della Svizzera",
+      "Heynckes: tedesco, Champions con Real Madrid e Bayern, mai CT svizzero"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore inglese che portò la Svizzera ai Mondiali 1994, guidò l'Inter nella finale di Coppa UEFA 1997 e il Fulham in quella di Europa League 2010.",
+    "answer": "Hodgson",
+    "variants": [
+      "Roy Hodgson"
+    ],
+    "cat": "allenatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Svizzera ai Mondiali 1994; Inter alla finale di Coppa UEFA 1997; Fulham sconfitto 2-1 dall'Atlético in finale nel 2010)",
+    "alternative": [
+      "Hiddink: olandese, mai alla guida di Svizzera o Fulham",
+      "Houllier: francese"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Commissario tecnico della Francia dal 1976 al 1984: portò i Bleus alla semifinale dei Mondiali 1982 e al titolo europeo 1984.",
+    "answer": "Hidalgo",
+    "variants": [
+      "Michel Hidalgo"
+    ],
+    "cat": "allenatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: fff.fr e uefa.com (CT della Francia dal 27 marzo 1976 al 27 giugno 1984; semifinale Mondiali 1982 persa ai rigori con la Germania Ovest; Euro 1984 vinto in casa, 2-0 alla Spagna)",
+    "alternative": [
+      "Jacquet: CT del Mondiale 1998, non del 1982/1984 (iniziale J)"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club di Edimburgo che nel 1955-56 fu il primo britannico a disputare la Coppa dei Campioni, fermato in semifinale dal Reims.",
+    "answer": "Hibernian",
+    "variants": [
+      "Hibs",
+      "Hibernian FC"
+    ],
+    "cat": "club",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e hibernianfc.co.uk (Hibernian primo club del Regno Unito in competizione europea nel 1955-56, 4-0 al Rot-Weiss Essen, semifinale persa con il Reims)",
+    "alternative": [
+      "Hearts: altro club di Edimburgo con la H, ma non il primo britannico in Coppa dei Campioni"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club dalmata che nel 1984 raggiunse la semifinale di Coppa UEFA, eliminato dal Tottenham poi vincitore.",
+    "answer": "Hajduk Spalato",
+    "variants": [
+      "Hajduk",
+      "Hajduk Split",
+      "HNK Hajduk Split",
+      "NK Hajduk Split"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: worldfootball.net e en.wikipedia.org (Coppa UEFA 1983-84: quarti con lo Sparta Praga, semifinale con il Tottenham, 2-1 e 0-1; Tottenham vince la coppa contro l'Anderlecht)",
+    "alternative": [
+      "Hamburger SV: finalista di Coppa UEFA nel 1982, non semifinalista nel 1984 contro il Tottenham"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club della capitale ungherese di Puskás, Kocsis e Czibor: nel 1956 il suo turno di Coppa dei Campioni contro l'Athletic Bilbao fu giocato in parte a Bruxelles a causa della rivolta ungherese.",
+    "answer": "Honvéd",
+    "variants": [
+      "Budapest Honvéd",
+      "Kispest Honvéd",
+      "Honvéd Budapest"
+    ],
+    "cat": "club",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: uefa.com e europeana.eu (andata a Bilbao 2-3, ritorno spostato a Bruxelles 3-3 il 20 dicembre 1956; Puskás, Kocsis e Czibor non rientrarono in Ungheria)",
+    "alternative": [
+      "Hungária o altri club di Budapest con H: nessun altro coinvolto in quella partita"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio di Zurigo inaugurato nel 1929, sede di partite dei Mondiali 1954 e casa di un celebre club svizzero fino alla chiusura, nel 2007.",
+    "answer": "Hardturm",
+    "variants": [],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e gcz.ch (stadio aperto nel 1929, ospitò partite dei Mondiali 1954, casa del Grasshopper Club fino alla chiusura nel 2007)",
+    "alternative": [
+      "Hampden: stadio scozzese, non svizzero",
+      "Letzigrund: altro stadio di Zurigo, iniziale L"
+    ]
+  },
+  {
+    "letter": "H",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante messicano che vinse cinque volte il titolo di capocannoniere della Liga: una con un club di Madrid e quattro con il grande rivale cittadino.",
+    "answer": "Hugo Sánchez",
+    "variants": [
+      "Sánchez",
+      "Hugo Sánchez Márquez"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: rsssf.org e realmadrid.com (Pichichi 1984-85 con l'Atlético, 1985-86, 1986-87, 1987-88 e 1989-90 con il Real Madrid; infobae.com cita 1+4)",
+    "alternative": [
+      "Quini: altro cinque volte Pichichi, ma spagnolo e con Sporting e Barcellona (iniziale Q)"
+    ]
+  },
+  {
+    "letter": "I",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club svedese che vinse la Coppa UEFA nel 1982, battendo in finale l'Amburgo, e di nuovo nel 1987.",
+    "answer": "IFK Göteborg",
+    "variants": [
+      "Göteborg",
+      "Gothenburg",
+      "IFK Gothenburg"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: uefa.com e dfb.de (finale 1982 IFK Göteborg-Amburgo 1-0 e 3-0 complessivo 4-0; Coppa UEFA vinta anche nel 1987, unico club nordico con due Coppe UEFA)",
+    "alternative": [
+      "Malmö FF: svedese, ma mai vincitore di Coppa UEFA (iniziale M)",
+      "IFK Norrköping: svedese con la stessa sigla, mai vincitore europeo"
+    ]
+  },
+  {
+    "letter": "I",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Torneo estivo UEFA, riconosciuto ufficialmente nel 1995 e abolito dopo l'edizione del 2008, che garantiva ai vincitori un posto in Coppa UEFA.",
+    "answer": "Intertoto",
+    "variants": [
+      "Coppa Intertoto",
+      "Intertoto Cup",
+      "UI Cup"
+    ],
+    "cat": "competizione",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (Intertoto sotto egida UEFA dal 1995, abolita dopo il 2008, vincitori ammessi alla Coppa UEFA)",
+    "alternative": [
+      "Coppa Intercontinentale: sfida tra campioni di Europa e Sud America, non un torneo estivo con posti in Coppa UEFA"
+    ]
+  },
+  {
+    "letter": "I",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale che ai Mondiali del 1970 in Messico pareggiò con la Svezia (1-1) e con l'Italia (0-0).",
+    "answer": "Israele",
+    "variants": [
+      "Israel"
+    ],
+    "cat": "nazionale",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (Gruppo 2 del 1970: Uruguay-Israele 2-0, Svezia-Israele 1-1, Italia-Israele 0-0; unico gol di Spiegler)",
+    "alternative": [
+      "Italia: avversaria nel 0-0, ma la definizione la nomina come altra squadra",
+      "Irlanda, Iran, Iraq, Islanda: assenti dai Mondiali 1970"
+    ]
+  },
+  {
+    "letter": "I",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale asiatica che nel 1938 fu la prima del continente ai Mondiali, con il nome di una colonia dei Paesi Bassi; perse 6-0 con l'Ungheria.",
+    "answer": "Indonesia",
+    "variants": [
+      "Indie Orientali Olandesi",
+      "Indie Olandesi",
+      "Dutch East Indies"
+    ],
+    "cat": "nazionale",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (Dutch East Indies prima squadra asiatica ai Mondiali 1938, sconfitta 0-6 con l'Ungheria il 5 giugno a Reims)",
+    "alternative": [
+      "India, Iran, Iraq: mai ai Mondiali 1938"
+    ]
+  },
+  {
+    "letter": "I",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio di Glasgow dove il 2 gennaio 1971, al termine di un derby tra Rangers e Celtic, una calca su una scalinata d'uscita causò 66 morti.",
+    "answer": "Ibrox",
+    "variants": [
+      "Ibrox Stadium",
+      "Ibrox Park"
+    ],
+    "cat": "stadio",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rangers.co.uk (Ibrox disaster del 2 gennaio 1971, 66 morti, Old Firm)",
+    "alternative": [
+      "Hampden, Celtic Park: altri stadi di Glasgow, non teatro di quella tragedia"
+    ]
+  },
+  {
+    "letter": "I",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore bosniaco che portò la Jugoslavia ai quarti dei Mondiali 1990 e fu poi CT del Giappone dal 2006, fino all'ictus che lo colpì nel 2007.",
+    "answer": "Ivica Osim",
+    "variants": [
+      "Osim",
+      "Ivan Osim"
+    ],
+    "cat": "allenatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e japantimes.co.jp (CT jugoslavo 1986-92, quarti del 1990 persi con l'Argentina ai rigori; CT del Giappone da luglio 2006, ictus il 16 novembre 2007)",
+    "alternative": [
+      "Iordănescu: allenatore romeno, quarti nel 1994, non del Giappone"
+    ]
+  },
+  {
+    "letter": "I",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante sloveno che nel marzo 2020 segnò tutti e quattro i gol dell'Atalanta nel 4-3 a Valencia, negli ottavi di Champions League.",
+    "answer": "Iličić",
+    "variants": [
+      "Josip Ilicic"
+    ],
+    "cat": "giocatore",
+    "epoca": 2020,
+    "ita": false,
+    "verifica": "web: uefa.com e skysports.com (Valencia-Atalanta 3-4 il 10 marzo 2020, quattro gol di Iličić, due su rigore; 8-4 complessivo)",
+    "alternative": [
+      "Ibrahimović: altro I con quaterne in Champions, ma svedese e non contro il Valencia"
+    ]
+  },
+  {
+    "letter": "I",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista giapponese che ai Mondiali 2002 segnò al Belgio (2-2) e alla Russia (1-0); in Inghilterra giocò poi con Fulham e West Bromwich.",
+    "answer": "Inamoto",
+    "variants": [
+      "Junichi Inamoto"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: fourfourtwo.com e japantimes.co.jp (gol a Giappone-Belgio 2-2 il 4 giugno 2002 e a Giappone-Russia 1-0 il 9 giugno; Fulham e West Bromwich in Premier League, en.wikipedia.org)",
+    "alternative": [
+      "Inui o Ito: altri giapponesi con la I, senza quei gol ai Mondiali 2002"
+    ]
+  },
+  {
+    "letter": "I",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Difensore colombiano, capitano della nazionale e per oltre un decennio all'Inter, autore del gol decisivo nella finale di Copa América 2001 contro il Messico.",
+    "answer": "Iván Córdoba",
+    "variants": [
+      "Córdoba",
+      "Iván Ramiro Córdoba"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e inter.it (Colombia-Messico 1-0 nella finale del 29 luglio 2001 a Bogotà con gol di Córdoba; Inter dal 2000 al 2012, capitano della Colombia)",
+    "alternative": [
+      "Zamorano: Iván cileno dell'Inter, attaccante, iniziale Z"
+    ]
+  },
+  {
+    "letter": "I",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante campione del mondo nel 2006, segnò il 2-0 al Ghana all'esordio azzurro; giocò nell'Udinese e poi nella Juventus.",
+    "answer": "Iaquinta",
+    "variants": [
+      "Vincenzo Iaquinta"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e skysports.com (gol del 2-0 a Italia-Ghana al Mondiale 2006; Udinese dal 2000, Juventus dal 2007)",
+    "alternative": [
+      "Inzaghi: campione 2006 ma mai all'Udinese e non segnò al Ghana"
+    ]
+  },
+  {
+    "letter": "I",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore romeno, già alla guida della Steaua Bucarest, che portò la nazionale ai quarti dei Mondiali 1994.",
+    "answer": "Iordănescu",
+    "variants": [
+      "Anghel Iordanescu"
+    ],
+    "cat": "allenatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: romania-insider.com e en.wikipedia.org (CT della Romania ai quarti dei Mondiali 1994, primo match 4-0 alle Far Oer; successore di Jenei alla Steaua nel 1986)",
+    "alternative": [
+      "Jenei: allenatore della Steaua 1986 e CT romeno, ma non nel 1994 (iniziale J)"
+    ]
+  }
+]

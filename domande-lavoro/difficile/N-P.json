@@ -1,0 +1,788 @@
+[
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Ex centrocampista del Tottenham, autore a Parigi nel 1995 del gol da metà campo che decise la finale di Coppa delle Coppe tra Saragozza e Arsenal.",
+    "answer": "Nayim",
+    "variants": [
+      "Mohamed Alí Amar",
+      "Nayim Mohamed Ali Amar"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale CWC 1995 al Parc des Princes, Saragozza-Arsenal 2-1 con gol di Nayim da metà campo nel finale dei supplementari; Nayim ex Tottenham)",
+    "alternative": [
+      "nessun altro giocatore con N legato a quel gol; Seaman (il portiere battuto) inizia con S"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante olandese del Roda JC, entrato dalla panchina pareggiò di testa la finale dei Mondiali 1978 contro l'Argentina.",
+    "answer": "Nanninga",
+    "variants": [
+      "Dick Nanninga",
+      "Dirk Nanninga"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (Nanninga subentrato nella finale 1978 Argentina-Olanda, gol del pareggio di testa; Roda JC dal 1974 al 1982)",
+    "alternative": [
+      "Neeskens (già usato): non segnò in finale",
+      "Nijholt: non segnò"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Terzino destro brasiliano del Cruzeiro che nella finale per il terzo posto dei Mondiali 1978 batté Zoff con un tiro a effetto da lontano.",
+    "answer": "Nelinho",
+    "variants": [
+      "Manoel Resende de Matos Cabral"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fifa.com (gol di Nelinho al 64' in Brasile-Italia 2-1 del 1978, tiro a effetto da fuori area; terzino destro, Cruzeiro dal 1973)",
+    "alternative": [
+      "Neymar: mai ai Mondiali 1978 e non terzino",
+      "Neto: non segnò a Zoff nel 1978"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere camerunese protagonista ai Mondiali 1990 e a lungo all'Espanyol; Buffon ne ammirò le gesta e ne ha dato il nome al figlio.",
+    "answer": "N'Kono",
+    "variants": [
+      "Thomas N'Kono"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (N'Kono, portiere del Camerun a Italia '90 e dell'Espanyol; Buffon ha scelto Thomas come secondo nome del figlio Louis Thomas in suo onore)",
+    "alternative": [
+      "Songo'o (S): portiere camerunese successivo",
+      "nessun altro portiere con N legato a Buffon"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante argentino naturalizzato francese, passato da Lione, Juventus e Torino al Milan, con cui vinse la Coppa Intercontinentale 1969 contro l'Estudiantes.",
+    "answer": "Néstor Combin",
+    "variants": [
+      "Combin"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e acmilan.com (Combin: Lione 1959-64, Juventus 1964-65, Torino 1966-69, Milan 1969-71; Intercontinentale 1969 Milan-Estudiantes)",
+    "alternative": [
+      "Nene (Brasile): non nel Milan del 1969",
+      "Nordahl (già usato): svedese, Milan anni 50"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Difensore detto «il Mariscal», capitano dell'Uruguay campione del mondo nel 1930 e campione olimpico nel 1924 e nel 1928.",
+    "answer": "Nasazzi",
+    "variants": [
+      "José Nasazzi"
+    ],
+    "cat": "giocatore",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e olympedia.org (José Nasazzi, capitano della Celeste nel 1930, ori olimpici 1924 e 1928, soprannome El Mariscal / El Gran Capitán)",
+    "alternative": [
+      "Nasazzi è l'unico capitano uruguaiano con N di quella generazione"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante nato in Francia da genitori ungheresi, capocannoniere della Serie A 1948-49 con l'Inter.",
+    "answer": "Nyers",
+    "variants": [
+      "István Nyers",
+      "Stefano Nyers",
+      "Etienne Nyers"
+    ],
+    "cat": "giocatore",
+    "epoca": 1940,
+    "ita": false,
+    "verifica": "web: inter.it e rsssf.org (Nyers nato in Francia da famiglia ungherese, arrivato all'Inter nel 1948, 26 gol e titolo di capocannoniere 1948-49; en.wikipedia.org 1948-49 Serie A conferma 26 gol)",
+    "alternative": [
+      "Nordahl (già usato): capocannoniere con il Milan, svedese, non nato in Francia"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Primo commissario tecnico della nazionale tedesca, esonerato dopo l'eliminazione alle Olimpiadi di Berlino del 1936 e sostituito da Sepp Herberger.",
+    "answer": "Nerz",
+    "variants": [
+      "Otto Nerz"
+    ],
+    "cat": "allenatore",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e dfb.de (Otto Nerz primo Bundestrainer, eliminato a Berlino 1936 dalla Norvegia, sostituito dal vice Sepp Herberger)",
+    "alternative": [
+      "Nagelsmann (già usato): CT molto più recente"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore del Parma che tra il 1992 e il 1995 vinse Coppa Italia, Coppa delle Coppe e Coppa UEFA.",
+    "answer": "Nevio Scala",
+    "variants": [
+      "Scala"
+    ],
+    "cat": "allenatore",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e uefa.com (Scala al Parma: Coppa Italia 1992, Coppa delle Coppe 1993, Coppa UEFA 1995)",
+    "alternative": [
+      "Ancelotti (A) vinse con il Parma solo dopo; nessun altro allenatore con N vinse quelle tre coppe con il Parma"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Presidente del Barcellona dal 1978 al 2000, sotto la cui guida il club vinse la prima Coppa dei Campioni a Wembley nel 1992.",
+    "answer": "Núñez",
+    "variants": [
+      "Josep Lluís Núñez",
+      "Josep Lluís Núñez i Clemente"
+    ],
+    "cat": "dirigente",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: fcbarcelona.com e en.wikipedia.org (Núñez presidente dal 1978 al 2000, prima Coppa dei Campioni 1992 a Wembley)",
+    "alternative": [
+      "nessun altro presidente del Barcellona con N"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club inglese che nella Coppa UEFA 1993-94 eliminò il Bayern Monaco vincendo 2-1 all'Olympiastadion.",
+    "answer": "Norwich City",
+    "variants": [
+      "Norwich"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fourfourtwo.com (Bayern-Norwich 1-2 il 19 ottobre 1993, secondo turno Coppa UEFA; 1-1 al ritorno)",
+    "alternative": [
+      "Newcastle (già usato) e Nottingham Forest (già usato): non batterono il Bayern a Monaco in quell'edizione",
+      "Notts County: mai in Coppa UEFA"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club inglese che rivendica il titolo di più antico club professionistico del mondo, fondato nel 1862, e fu tra i dodici fondatori della Football League nel 1888.",
+    "answer": "Notts County",
+    "variants": [
+      "Notts",
+      "Nottingham County"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fourfourtwo.com (Notts County fondato nel 1862, tra i 12 soci fondatori della Football League 1888; il primato è rivendicato e contestato)",
+    "alternative": [
+      "Nottingham Forest (già usato): fondato nel 1865",
+      "Stoke City: contesta il primato ma inizia con S"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club di Rosario finalista della Coppa Libertadores nel 1988 e nel 1992: nel 1992 era allenato da Marcelo Bielsa e perse ai rigori contro il San Paolo.",
+    "answer": "Newell's Old Boys",
+    "variants": [
+      "Newell's"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e elgrafico.com.ar (finale Libertadores 1988 persa col Nacional; finale 1992 con Bielsa persa ai rigori con il San Paolo dopo l'1-0 dell'andata)",
+    "alternative": [
+      "Nacional (N): vinse la finale del 1988 contro il Newell's, non perse la finale del 1992",
+      "Rosario Central: inizia con R"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club di Montevideo tre volte vincitore della Coppa Libertadores (1971, 1980, 1988), ognuna seguita dal trionfo in Coppa Intercontinentale.",
+    "answer": "Nacional",
+    "variants": [
+      "Club Nacional de Football"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: espndeportes.espn.com e en.wikipedia.org (Libertadores 1971, 1980, 1988; Intercontinentale 1971 sul Panathinaikos, 1980 sul Nottingham Forest, 1988 sul PSV)",
+    "alternative": [
+      "Atlético Nacional (Medellín): due Libertadores, 1989 e 2016, e non è di Montevideo",
+      "Peñarol (già usato, P): cinque Libertadores"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club francese guidato da Jean-Claude Suaudeau, campione nel 1994-95 dopo un avvio di stagione di 32 partite senza sconfitte.",
+    "answer": "Nantes",
+    "variants": [
+      "FC Nantes",
+      "FC Nantes Atlantique",
+      "Nantes Atlantique"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e ligue1.com (Nantes campione 1994-95 con Suaudeau, 32 partite iniziali senza sconfitte, una sola sconfitta in stagione)",
+    "alternative": [
+      "Nancy, Nîmes: mai campioni di Francia nel 1995"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante russo che ai Mondiali del 1994 segnò cinque gol in una sola partita, contro il Camerun, e vinse la Scarpa d'Oro pur con la squadra eliminata nel girone.",
+    "answer": "Oleg Salenko",
+    "variants": [
+      "Oleh Salenko",
+      "Salenko"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (Russia-Camerun 6-1 del 28 giugno 1994, cinque gol di Salenko; capocannoniere a pari merito con Stoichkov a sei gol)",
+    "alternative": [
+      "Oleg Blokhin (B) e Oleg Protasov (P): non segnarono cinque gol in una partita dei Mondiali"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante saudita dell'Al-Shabab, autore ai Mondiali 1994 di uno slalom solitario contro il Belgio che gli valse il soprannome di «Maradona arabo».",
+    "answer": "Owairan",
+    "variants": [
+      "Al-Owairan",
+      "Saeed Al-Owairan",
+      "Saeed Owairan",
+      "Said Owairan"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (gol di Al-Owairan al Belgio il 29 giugno 1994 a Washington, Al-Shabab, soprannome Maradona degli arabi)",
+    "alternative": [
+      "nessun altro giocatore con O autore di quel gol"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Ala nata in Argentina, passata dall'Independiente alla Juventus, che segnò il pareggio dell'Italia nella finale mondiale del 1934 contro la Cecoslovacchia.",
+    "answer": "Orsi",
+    "variants": [
+      "Raimundo Orsi",
+      "Raimondo Orsi"
+    ],
+    "cat": "giocatore",
+    "epoca": 1930,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e espn.com (Orsi, argentino naturalizzato, Independiente poi Juventus dal 1928; pareggio azzurro nella finale 1934 Italia-Cecoslovacchia 2-1 d.t.s.)",
+    "alternative": [
+      "Oriundo (già usato come termine): è una categoria, non una persona",
+      "Guaita e Monti (G, M): altri oriundi del 1934 ma non segnarono il pareggio"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante croato che vinse la Coppa UEFA 2005 con il CSKA Mosca e giocò con il Bayern Monaco due finali di Champions League.",
+    "answer": "Olić",
+    "variants": [
+      "Ivica Olić"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (Olić al CSKA dal 2003, Coppa UEFA 2004-05; poi Amburgo, Bayern, finali di Champions 2010 e 2012 con il Bayern)",
+    "alternative": [
+      "nessun altro croato con O in quel quadro"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Ex terzino campione del mondo 2006, passato dalla Lazio al Milan nel gennaio 2007 e vincitore della Champions League di quell'anno; da allenatore guidò l'Udinese.",
+    "answer": "Oddo",
+    "variants": [
+      "Massimo Oddo"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e acmilan.com (Oddo alla Lazio 2002-07, al Milan dal gennaio 2007 campione d'Europa ad Atene, rosa campione del mondo 2006, allenatore dell'Udinese dal novembre 2017)",
+    "alternative": [
+      "Oriali (già usato): campione del mondo 1982, non terzino del Milan 2007"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centromediano e capitano dell'Austria terza ai Mondiali del 1954, poi in Italia alla Sampdoria, di cui fu anche allenatore.",
+    "answer": "Ocwirk",
+    "variants": [
+      "Ernst Ocwirk"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (Ocwirk capitano dell'Austria terza al Mondiale 1954, cinque stagioni alla Sampdoria, allenatore blucerchiato 1962-65)",
+    "alternative": [
+      "nessun altro capitano austriaco con O"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista che giocò tutta la carriera nel Colonia, vinse il primo campionato di Bundesliga nel 1964 e il Mondiale del 1974 con la Germania Ovest.",
+    "answer": "Overath",
+    "variants": [
+      "Wolfgang Overath"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e dfb.de (Overath al Colonia 1962-77, campione di Bundesliga 1964, campione del mondo 1974, 81 presenze in nazionale)",
+    "alternative": [
+      "Overmars (già usato): olandese"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Ex centrocampista di Anderlecht e Colonia, capitano della Danimarca ai Mondiali 1986 e poi suo commissario tecnico dal 2000, anche ai Mondiali 2002.",
+    "answer": "Olsen",
+    "variants": [
+      "Morten Olsen"
+    ],
+    "cat": "allenatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (Morten Olsen: Anderlecht e Colonia, capitano nel 1986, CT della Danimarca dal 2000, Mondiali 2002)",
+    "alternative": [
+      "Egil Olsen (CT della Norvegia) e Lars Olsen (difensore, Euro 92): esclusi da Anderlecht, Colonia e dalla panchina danese dal 2000"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Ex giocatore del Napoli negli anni '60, guidò poi da allenatore la squadra di Maradona al primo scudetto, nel 1987, e alla Coppa Italia dello stesso anno.",
+    "answer": "Ottavio Bianchi",
+    "variants": [
+      "Bianchi"
+    ],
+    "cat": "allenatore",
+    "epoca": 1980,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e fifa.com (Bianchi giocatore del Napoli 1966-71, allenatore del Napoli campione d'Italia 1986-87 e vincitore della Coppa Italia 1987)",
+    "alternative": [
+      "Oriali (già usato): scudetto con l'Inter, non con il Napoli"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Arbitro norvegese del ritorno della semifinale di Champions League 2009 tra Chelsea e Barcellona, molto contestato dai londinesi per i rigori negati.",
+    "answer": "Ovrebo",
+    "variants": [
+      "Øvrebø",
+      "Tom Henning Øvrebø",
+      "Tom Henning Ovrebo",
+      "Tom Ovrebo"
+    ],
+    "cat": "arbitro",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e skysports.com (Øvrebø arbitro di Chelsea-Barcellona 1-1 del 6 maggio 2009, passaggio del Barcellona per i gol in trasferta, rigori reclamati dal Chelsea)",
+    "alternative": [
+      "Orsato (già usato): italiano e di altre epoche"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club di Pamplona che nella stagione 2006-07 raggiunse per la prima volta una semifinale europea, in Coppa UEFA, dopo aver eliminato il Bayer Leverkusen, e fu fermato dal Siviglia.",
+    "answer": "Osasuna",
+    "variants": [
+      "CA Osasuna",
+      "Club Atlético Osasuna"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Osasuna semifinalista Coppa UEFA 2006-07, Bayer Leverkusen eliminato 4-0 complessivo, Siviglia 2-1 in semifinale)",
+    "alternative": [
+      "Oviedo (altro club spagnolo con O): non ha mai giocato una semifinale europea"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club di Asunción che nel 1979 vinse la Coppa Libertadores e poi la Coppa Intercontinentale contro il Malmö.",
+    "answer": "Olimpia",
+    "variants": [
+      "Club Olimpia"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (Olimpia campione di Libertadores 1979 su Boca Juniors; Intercontinentale 1979-80 sul Malmö, 3-1 complessivo)",
+    "alternative": [
+      "Olimpia Tegucigalpa (Honduras): mai vinse Libertadores o Intercontinentale",
+      "Olimpique/Olympiacos (già usati): club di altre nazioni"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club inglese dell'area di Manchester, membro fondatore della Premier League nel 1992 e retrocesso nel 1994, il cui campo di casa è Boundary Park.",
+    "answer": "Oldham Athletic",
+    "variants": [
+      "Oldham"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e espn.com (Oldham tra i fondatori della Premier League 1992-93, 19° e salvo; retrocesso nel 1993-94; Boundary Park dal 1907)",
+    "alternative": [
+      "nessun altro club con O tra i fondatori della Premier League"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club svedese allenato dall'inglese Graham Potter, vincitore della Coppa di Svezia 2017, che nell'Europa League 2017-18 incontrò l'Arsenal ai sedicesimi di finale.",
+    "answer": "Östersund",
+    "variants": [
+      "Östersunds FK",
+      "Östersunds"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com e si.com (Östersunds FK con Graham Potter in panchina, Coppa di Svezia 2017 4-1 al Norrköping, Europa League 2017-18 contro l'Arsenal ai sedicesimi)",
+    "alternative": [
+      "Örebro (altro club svedese con O): mai vinse la Coppa di Svezia in quell'epoca, né guidato da Potter"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club asturiano che nel 2012, a rischio fallimento, fu salvato da un aumento di capitale in cui Carlos Slim investì due milioni di euro, diventandone azionista di maggioranza.",
+    "answer": "Oviedo",
+    "variants": [
+      "Real Oviedo"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: foxsports.com e eurosport.com (Slim investe 2 milioni nell'aumento di capitale del Real Oviedo, 2012; espn.com: Grupo Carso 71,15% dopo l'aumento)",
+    "alternative": [
+      "Osasuna (già nel lotto): club di Pamplona, mai salvato da Slim"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club greco che nel 1971 perse a Wembley la finale di Coppa dei Campioni contro l'Ajax, con Ferenc Puskás in panchina.",
+    "answer": "Panathinaikos",
+    "variants": [
+      "Panathinaikos Atene",
+      "Panathinaikos FC",
+      "Panatinaikos"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale Coppa dei Campioni 1971, Ajax-Panathinaikos 2-0 a Wembley; allenatore Puskás)",
+    "alternative": [
+      "Partizan (nel lotto): perse la finale del 1966 contro il Real Madrid, non contro l'Ajax",
+      "PAOK, Olympiacos: mai in finale di Coppa dei Campioni"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club di Belgrado che nel 1966 perse a Bruxelles la finale di Coppa dei Campioni contro il Real Madrid, per 2-1.",
+    "answer": "Partizan",
+    "variants": [
+      "FK Partizan",
+      "Partizan Beograd"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale 11 maggio 1966 all'Heysel, Real Madrid-Partizan 2-1, gol di Vasović)",
+    "alternative": [
+      "Panathinaikos (nel lotto): finale 1971 contro l'Ajax",
+      "Porto, PSV (già usati): non in quella finale"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio scozzese, casa di un club che nel 1983, con Alex Ferguson in panchina, vinse a Göteborg la Coppa delle Coppe battendo il Real Madrid.",
+    "answer": "Pittodrie",
+    "variants": [
+      "Pittodrie Stadium"
+    ],
+    "cat": "stadio",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Aberdeen-Real Madrid 2-1 d.t.s. a Göteborg, 11 maggio 1983, Ferguson allenatore; Pittodrie campo dell'Aberdeen)",
+    "alternative": [
+      "Parkhead (stadio del Celtic) e Parc des Princes (già usato): non legati al successo europeo del 1983"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista inglese che con una girata al volo nei supplementari eliminò il Belgio agli ottavi dei Mondiali 1990; giocò in Italia con Bari, Juventus e Sampdoria, poi vinse il double con l'Arsenal.",
+    "answer": "Platt",
+    "variants": [
+      "David Platt"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (Platt, volée al 119' in Inghilterra-Belgio 1-0, ottavi 1990; Aston Villa, Bari 1991, Juventus, Sampdoria, Arsenal con double)",
+    "alternative": [
+      "Pearce, Parker: altri inglesi con P ma senza quel gol e quel percorso italiano"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista croato, primo giocatore ad aver segnato ai Mondiali con due nazionali diverse (Jugoslavia nel 1990, Croazia nel 1998); vinse la Coppa dei Campioni 1991 con la Stella Rossa.",
+    "answer": "Prosinecki",
+    "variants": [
+      "Robert Prosinecki"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: guinnessworldrecords.com e fifa.com (primo giocatore a segnare in una fase finale dei Mondiali per due nazioni diverse: Jugoslavia-Emirati 1990, Croazia-Giamaica 1998; en.wikipedia.org: Coppa dei Campioni 1991 con la Stella Rossa)",
+    "alternative": [
+      "Pancev: Stella Rossa 1991 ma macedone e mai al Mondiale con due nazionali"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore brasiliano campione del mondo con il Brasile nel 1994, che ha guidato ai Mondiali anche Kuwait, Emirati Arabi Uniti, Arabia Saudita e Sudafrica.",
+    "answer": "Parreira",
+    "variants": [
+      "Carlos Alberto Parreira"
+    ],
+    "cat": "allenatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fifa.com (Parreira ai Mondiali con Kuwait 1982, Emirati 1990, Brasile 1994 e 2006, Arabia Saudita 1998, Sudafrica 2010)",
+    "alternative": [
+      "Pereira, Pellegrini: allenatori con P ma non campioni del mondo nel 1994"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Italo-argentino, ex ala del Napoli e poi allenatore, vinse lo scudetto 1968-69 con la Fiorentina.",
+    "answer": "Pesaola",
+    "variants": [
+      "Bruno Pesaola"
+    ],
+    "cat": "allenatore",
+    "epoca": 1960,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e sky.it (Pesaola giocatore del Napoli, allenatore del Napoli 1962-68 e della Fiorentina campione 1968-69)",
+    "alternative": [
+      "Pozzo, Pugliese: altri allenatori italiani con P ma senza scudetto con la Fiorentina"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club piemontese che vinse sette scudetti tra il 1908 e il 1922, detto dei «Leoni».",
+    "answer": "Pro Vercelli",
+    "variants": [
+      "FC Pro Vercelli",
+      "Pro Vercelli 1892"
+    ],
+    "cat": "club",
+    "epoca": 1910,
+    "ita": true,
+    "verifica": "web: goal.com e en.wikipedia.org (sette scudetti: 1908, 1909, 1910-11, 1911-12, 1912-13, 1920-21, 1921-22; soprannome Leoni)",
+    "alternative": [
+      "Pisa, Padova: mai campioni d'Italia",
+      "Pro Patria: mai campione"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club umbro che nel campionato 1978-79 concluse la Serie A senza sconfitte, ma solo al secondo posto dietro il Milan.",
+    "answer": "Perugia",
+    "variants": [
+      "AC Perugia",
+      "Perugia Calcio",
+      "Perugia dei miracoli"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e rsssf.org (Perugia 1978-79 imbattuto, 11 vittorie e 19 pareggi, secondo dietro il Milan, allenatore Castagner)",
+    "alternative": [
+      "Parma, Padova, Palermo: mai imbattuti in una stagione di Serie A"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale sudamericana vincitrice della Copa América nel 1939 e nel 1975.",
+    "answer": "Perù",
+    "variants": [],
+    "cat": "nazionale",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e andina.pe (Copa América vinta dal Perù nel 1939 e nel 1975)",
+    "alternative": [
+      "Paraguay: vinse la Copa América nel 1953 e nel 1979, non nel 1939 e 1975",
+      "Polonia (già usata): non sudamericana"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Arbitro portoghese che nel 2012 diresse sia la finale di Champions League tra Bayern Monaco e Chelsea sia la finale degli Europei tra Spagna e Italia.",
+    "answer": "Proença",
+    "variants": [
+      "Pedro Proença"
+    ],
+    "cat": "arbitro",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Proença arbitro della finale Champions 19 maggio 2012 Bayern-Chelsea e della finale Euro 2012 Spagna-Italia 4-0)",
+    "alternative": [
+      "Poll (già usato): inglese, non arbitrò quelle finali"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Famiglia di costruttori proprietaria della Fiorentina negli anni '80, che nel 1990 vendette Roberto Baggio alla Juventus scatenando proteste in tutta Firenze.",
+    "answer": "Pontello",
+    "variants": [
+      "Flavio Pontello",
+      "Ranieri Pontello"
+    ],
+    "cat": "dirigente",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e ilpost.it (famiglia Pontello alla guida della Fiorentina dal 1980; Baggio ceduto alla Juventus nel maggio 1990 con tumulti a Firenze; Cecchi Gori rileva il club nel 1990)",
+    "alternative": [
+      "Cecchi Gori (C): rilevò la Fiorentina subito dopo la vendita"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere belga eletto miglior portiere dei Mondiali 1994, campione di Coppa delle Coppe con il Malines nel 1988 e poi al Benfica.",
+    "answer": "Preud'homme",
+    "variants": [
+      "Michel Preud'homme"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e iffhs.com (primo Premio Yashin ai Mondiali 1994; Malines Coppa delle Coppe 1988; Benfica dal 1994)",
+    "alternative": [
+      "Pfaff (portiere belga del Bayern): non premiato nel 1994",
+      "Pagliuca, Peruzzi: italiani"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Ala portoghese vincitrice della Coppa dei Campioni 1987 con il Porto, poi all'Atletico Madrid e, tra gli altri, a Benfica, Marsiglia, Reggiana, Milan e West Ham.",
+    "answer": "Paulo Futre",
+    "variants": [
+      "Futre"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e soccerway.com (Futre al Porto 1984-87, Coppa dei Campioni 1987 contro il Bayern; Atletico Madrid, Benfica, Marsiglia, Reggiana, Milan, West Ham)",
+    "alternative": [
+      "nessun altro portoghese con quel percorso"
+    ]
+  }
+]

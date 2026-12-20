@@ -1,0 +1,674 @@
+[
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club ucraino che nel 2015 perse a Varsavia la finale di Europa League contro il Siviglia (3-2).",
+    "answer": "Dnipro",
+    "variants": [
+      "Dnipro Dnipropetrovsk",
+      "Dnepr",
+      "Dnepr Dnepropetrovsk",
+      "Dnipropetrovsk"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale di Europa League 27 maggio 2015 al Narodowy di Varsavia: Siviglia-Dnipro 3-2, gol di Kalinić e Rotan per il Dnipro)",
+    "alternative": [
+      "Dynamo Kyiv (già in gioco): non giocò quella finale",
+      "Dundee United: finalista ma nel 1987 e contro il Göteborg"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club scozzese che nel 1987 perse la finale di Coppa UEFA contro l'IFK Göteborg (1-0 in Svezia, 1-1 in casa), dopo aver eliminato il Barcellona.",
+    "answer": "Dundee United",
+    "variants": [
+      "Dundee Utd",
+      "Dundee United FC"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1987 UEFA Cup final: Göteborg 2-1 complessivo, 1-0 all'andata, 1-1 a Tannadice con gol di Clark per lo United) e uefa.com (Göteborg bis in Coppa UEFA 1986-87; United fuori Barcellona, Gladbach e Craiova nel percorso)",
+    "alternative": [
+      "Dundee FC: non fu il finalista del 1987",
+      "Dnipro: finalista di Europa League nel 2015, non di Coppa UEFA nel 1987"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club georgiano, allora sovietico, che nel 1981 vinse a Düsseldorf la finale di Coppa delle Coppe per 2-1 sul Carl Zeiss Jena.",
+    "answer": "Dinamo Tbilisi",
+    "variants": [
+      "Dynamo Tbilisi",
+      "Dinamo Tiflis",
+      "Dinamo Tiblisi",
+      "FC Dinamo Tbilisi"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: datencenter.dfb.de e en.wikipedia.org (finale Coppa delle Coppe 13 maggio 1981, Rheinstadion di Düsseldorf: Dinamo Tbilisi-Carl Zeiss Jena 2-1, gol di Gutsaev e Daraselia; primo titolo del club nella competizione), rsssf.org (scheda Carl Zeiss Jena 1980-81)",
+    "alternative": [
+      "Dinamo Zagabria: la sua coppa europea fu del 1967, contro il Leeds",
+      "Dinamo Kiev (già in gioco): non fu la vincitrice della finale 1981 contro il Carl Zeiss Jena"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club croato che nel 1967 vinse una coppa europea battendo in finale il Leeds United (2-0 in casa, 0-0 a Elland Road) e che quattro anni prima ne aveva perso la finale contro il Valencia.",
+    "answer": "Dinamo Zagabria",
+    "variants": [
+      "Dinamo Zagreb",
+      "Dynamo Zagreb",
+      "GNK Dinamo Zagreb",
+      "NK Dinamo Zagreb"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1967 Inter-Cities Fairs Cup final: Dinamo Zagreb-Leeds 2-0 il 30 agosto 1967, Leeds-Dinamo 0-0 il 6 settembre; finale 1963 persa col Valencia) e datencenter.dfb.de e gnkdinamo.hr (scheda finale 1966-67 Leeds-Dinamo)",
+    "alternative": [
+      "Dinamo Tbilisi: la sua coppa europea è del 1981 (Coppa delle Coppe)",
+      "Dinamo Kiev (già in gioco): nessuna finale con il Leeds nel 1967",
+      "Dnipro: club ucraino, non croato"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere rumeno detto «l'eroe di Siviglia»: nel 1986 parò quattro rigori su quattro nella finale di Coppa dei Campioni contro il Barcellona.",
+    "answer": "Duckadam",
+    "variants": [
+      "Helmuth Duckadam",
+      "Helmut Duckadam",
+      "Ducadam",
+      "Helmut Ducadam"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale Coppa dei Campioni 7 maggio 1986 al Sánchez Pizjuán: 0-0 dopo i supplementari, Steaua vince 2-0 ai rigori, Duckadam para tutti e quattro i rigori del Barcellona; riportato anche dal Guinness)",
+    "alternative": [
+      "Nessun altro portiere con la D è accreditato di quattro rigori parati in una finale di Coppa dei Campioni"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante jugoslavo che a Firenze, a pochi minuti dalla fine, segnò il gol che eliminò l'Inghilterra nella semifinale dell'Europeo 1968.",
+    "answer": "Džajić",
+    "variants": [
+      "Dragan Džajić",
+      "Dzajich"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com e datencenter.dfb.de (semifinale Europeo 5 giugno 1968, Stadio Comunale di Firenze: Jugoslavia-Inghilterra 1-0, gol di Džajić; fonti divergono tra 86' e 87', per questo la definizione dice solo «a pochi minuti dalla fine»)",
+    "alternative": [
+      "Unica rete della partita (1-0): non esistono altri marcatori jugoslavi con la D in quella semifinale"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Presidente della Roma dal 1979 alla morte nel 1991, con cui il club vinse lo scudetto 1983 e perse ai rigori la finale di Coppa dei Campioni 1984 disputata in casa.",
+    "answer": "Dino Viola",
+    "variants": [
+      "Viola"
+    ],
+    "cat": "dirigente",
+    "epoca": 1980,
+    "ita": true,
+    "verifica": "web: asroma.com e tuttosport.com (presidenza Viola 1979 - 19 gennaio 1991, scudetto 1982-83 chiuso l'8 maggio 1983 a Genova) e en.wikipedia.org (finale Coppa dei Campioni 30 maggio 1984 all'Olimpico: Liverpool batte la Roma 4-2 ai rigori dopo i supplementari)",
+    "alternative": [
+      "Dino Zoff (già in gioco): portiere e poi dirigente, mai presidente della Roma",
+      "Nessun altro presidente romanista con la D nel periodo 1979-1991"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista nato a Roma e soprannominato «Picchio», scudetto con la Fiorentina nel 1969; all'Europeo 1968, vinto dall'Italia, giocò la ripetizione della finale.",
+    "answer": "De Sisti",
+    "variants": [
+      "Giancarlo De Sisti"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e acffiorentina.com (scudetto 1968-69 della Fiorentina con De Sisti; cresciuto nella Roma, tornato nel 1974) e figc.it (in campo nella ripetizione della finale vinta 2-0 sulla Jugoslavia; evitato «soltanto»: il numero di presenze al torneo diverge tra fonti (2 o 3)); soprannome «Picchio» da lanazione.it e ilfoglio.it",
+    "alternative": [
+      "Domenghini e altri campioni 1968 con la D: nessuno con scudetto 1969 alla Fiorentina e soprannome «Picchio»"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore bulgaro che nel 1994 guidò la sua nazionale alla semifinale dei Mondiali, dopo il 2-1 ai quarti sulla Germania, vincitrice nel 1990.",
+    "answer": "Dimitar Penev",
+    "variants": [
+      "Penev",
+      "Dimitar Penew"
+    ],
+    "cat": "allenatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: datencenter.dfb.de e 11v11.com (quarti di finale 10 luglio 1994 al Giants Stadium: Bulgaria-Germania 2-1, gol di Stoichkov e Letchkov) e uefa.com (Penev CT della Bulgaria semifinalista 1994, sconfitta 2-1 dall'Italia)",
+    "alternative": [
+      "Nessun altro CT con la D ha portato una nazionale in semifinale mondiale battendo la Germania ai quarti nel 1994"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore tedesco che guidò il Bayern Monaco alle Coppe dei Campioni 1975 e 1976, dopo aver lavorato con la nazionale giapponese negli anni Sessanta.",
+    "answer": "Dettmar Cramer",
+    "variants": [
+      "Cramer"
+    ],
+    "cat": "allenatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e datencenter.dfb.de (Cramer al Bayern dal 16 gennaio 1975 a 1977, Coppe dei Campioni 1975 e 1976; poi Eintracht Francoforte e Al-Ittihad) e jfa.jp (assunto nel 1960 per preparare il Giappone alle Olimpiadi di Tokyo 1964; ruolo di consulente anche nel 1968)",
+    "alternative": [
+      "Udo Lattek (già in gioco): allenò il Bayern in altre stagioni, non quelle delle Coppe dei Campioni 1975 e 1976"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Arbitro svizzero della finale dei Mondiali 1966 a Wembley, che convalidò il terzo gol inglese dopo aver consultato il guardalinee sovietico.",
+    "answer": "Dienst",
+    "variants": [
+      "Gottfried Dienst"
+    ],
+    "cat": "arbitro",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e swissinfo.ch (Dienst arbitro della finale Inghilterra-Germania Ovest 4-2 del 30 luglio 1966, consulta il guardalinee Bahramov per il gol di Hurst) e datencenter.dfb.de",
+    "alternative": [
+      "Nessun altro arbitro con la D è associato alla finale 1966",
+      "Codesal e Clattenburg (già in gioco): altri arbitri, nessun legame con il 1966"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Dirigente francese, segretario generale della federazione del suo Paese e primo segretario generale della UEFA, morto prima del primo torneo europeo per nazionali: la coppa porta il suo nome.",
+    "answer": "Delaunay",
+    "variants": [
+      "Henri Delaunay"
+    ],
+    "cat": "dirigente",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: uefa.com (Henri Delaunay, primo segretario generale UEFA, proposta dell'Europeo per nazionali; la coppa gli fu intitolata su proposta di Ebbe Schwartz; primo torneo nel 1960, che non vide) e en.wikipedia.org (segretario generale della FFF dal 1919)",
+    "alternative": [
+      "Pierre Delaunay: figlio, anch'egli dirigente UEFA, ma il trofeo è intitolato a Henri",
+      "Jules Rimet (non D): omonimo ruolo per il Mondiale"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio dello Shakhtar a Donetsk, inaugurato nel 2009, che nel 2012 ospitò la semifinale dell'Europeo tra Spagna e Portogallo.",
+    "answer": "Donbass Arena",
+    "variants": [
+      "Donbas Arena",
+      "Donbass",
+      "Donbas"
+    ],
+    "cat": "stadio",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e datencenter.dfb.de (Portogallo-Spagna 0-0, 4-2 ai rigori, 27 giugno 2012 alla Donbass Arena) e uefa.com (stadio pronto nel 2009, sede di Euro 2012 a Donetsk)",
+    "alternative": [
+      "Delle Alpi e De Kuip (già in gioco): senza legame con l'Europeo 2012",
+      "Nessun altro stadio con la D ospitò una semifinale di Euro 2012 (l'altra fu a Varsavia)"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Terzino sinistro nato in Australia e nazionale inglese, campione d'Inghilterra nel 1992 con il Leeds e poi, dal 1997, al Torino.",
+    "answer": "Dorigo",
+    "variants": [
+      "Tony Dorigo",
+      "Anthony Dorigo"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e leedsunited.com (arrivato dal Chelsea nel 1991, titolo 1991-92 con il Leeds; Torino in Serie B dal luglio 1997; nato in Australia, 15 presenze con l'Inghilterra; evitato il luogo di nascita perché le fonti divergono tra Melbourne e Adelaide)",
+    "alternative": [
+      "Altri terzini sinistri con la D: nessuno con Leeds 1992, Torino e maglia inglese"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante brasiliano di Stoccarda e Bayern Monaco (con cui vinse la Champions League 2001), passato anche dai Grasshoppers e dal Lione.",
+    "answer": "Élber",
+    "variants": [
+      "Giovane Élber"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fcbayern.com (Grasshoppers 1990-94, Stoccarda 1994-97, Bayern 1997-2003, Champions League 2001 a Milano, poi Lione dal 2003) e rsssf.org (scheda giocatore)",
+    "alternative": [
+      "Edmundo: altro brasiliano con la E, ma carriera tra Brasile, Italia e Giappone",
+      "Éder (già in gioco): altra persona"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante danese, scudetto 1985 con il Verona (arrivato dal Lokeren), semifinalista all'Europeo 1984 dove sbagliò un rigore nella semifinale persa ai rigori.",
+    "answer": "Elkjær",
+    "variants": [
+      "Elkjaer",
+      "Preben Elkjær",
+      "Preben Elkjaer",
+      "Elkjær Larsen",
+      "Elkjaer Larsen",
+      "Preben Elkjær Larsen",
+      "Preben Elkjaer Larsen"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Lokeren 1978-84, Verona dal 1984, scudetto 1984-85 sotto Bagnoli; Euro 1984: 2 gol in 4 partite, rigore sbagliato nella semifinale persa ai rigori) e snl.no (scheda Preben Elkjær Larsen)",
+    "alternative": [
+      "Eriksen (già in gioco): danese ma di un'altra epoca (nessuno scudetto nel 1985)",
+      "Edwards, Essien ecc.: nessuna carriera in Veneto"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista del Milan che nel 1989, a Tokyo, segnò su punizione nei supplementari il gol della Coppa Intercontinentale contro l'Atlético Nacional.",
+    "answer": "Evani",
+    "variants": [
+      "Alberigo Evani",
+      "Alberico Evani"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": true,
+    "verifica": "web: acmilan.com e en.wikipedia.org (Intercontinentale 17 dicembre 1989 allo stadio Nazionale di Tokyo: Milan-Atlético Nacional 1-0 dopo i supplementari, gol di Evani su punizione, uomo partita) e glieroidelcalcio.com (cronaca)",
+    "alternative": [
+      "Eranio: altro centrocampista milanista con la E, ma arrivò al Milan solo nel 1992"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante brasiliano soprannominato «O Animal»: campione del Brasile con il Palmeiras nel 1993 e 1994, in Italia giocò con Fiorentina e Napoli.",
+    "answer": "Edmundo",
+    "variants": [
+      "Edmundo Alves de Souza Neto"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e planetfootball.com (Palmeiras 1993-95, due Brasileirão 1993 e 1994; Fiorentina 1998-99; prestito al Napoli nel 2001, retrocesso) e calciomercato.com (carriera italiana)",
+    "alternative": [
+      "Élber: altro brasiliano con la E, ma in Germania e Francia, non a Firenze e Napoli"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista genovese, otto stagioni nel Genoa dal 1984, poi Milan (1992-97) e Derby County, con 20 presenze in Nazionale.",
+    "answer": "Eranio",
+    "variants": [
+      "Stefano Eranio"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e worldfootball.net (nato a Genova il 29 dicembre 1966; Genoa dal 1984, Milan dal 1992 al 1997, poi Derby County, chiude al Pro Sesto) e eurodbfoot.com (20 presenze e 3 gol con l'Italia, 1990-97)",
+    "alternative": [
+      "Evani: altro milanista con la E, ma non giocò a Derby né al Genoa"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore norvegese che portò la sua nazionale ai Mondiali 1994 e 1998 e nel 1998 batté il Brasile 2-1 a Marsiglia.",
+    "answer": "Egil Olsen",
+    "variants": [
+      "Drillo",
+      "Egil Drillo Olsen"
+    ],
+    "cat": "allenatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e snl.no (CT della Norvegia dal 1990 al 1998, Mondiali 1994 e 1998) e flashscore.com/uefa.com (Norvegia-Brasile 2-1 al Vélodrome nel 1998, gol di Rekdal, per passare il girone)",
+    "alternative": [
+      "Eriksson (già in gioco): svedese, mai CT della Norvegia",
+      "Emery: allenatore spagnolo, nessun legame con la Norvegia"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale la cui partita casalinga con la Scozia, valida per le qualificazioni ai Mondiali 1998 e giocata nel 1996, fu fermata dopo pochi secondi perché i padroni di casa non scesero in campo; fu rigiocata a Monaco (0-0).",
+    "answer": "Estonia",
+    "variants": [
+      "Eesti"
+    ],
+    "cat": "nazionale",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (voce One team in Tallinn) e fourfourtwo.com (Scozia-Estonia 1996 al Kadriorg: l'Estonia non si presentò, partita finita dopo pochi secondi, FIFA ordinò di rigiocarla in campo neutro; Monaco, 0-0) e rsssf.org (risultati 1996). Evitati il motivo del rifiuto e la durata esatta (fonti divergono)",
+    "alternative": [
+      "Ecuador, Egitto, Emirati (già in gioco o altre E): mai coinvolte in una partita con la Scozia fermata dopo pochi secondi"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale centroamericana travolta 10-1 dall'Ungheria ai Mondiali 1982, la sua sconfitta più pesante, con una tripletta del subentrato László Kiss.",
+    "answer": "El Salvador",
+    "variants": [
+      "Salvador",
+      "Rep. El Salvador"
+    ],
+    "cat": "nazionale",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e 11v11.com (Ungheria-El Salvador 10-1, 15 giugno 1982 a Elche, tripletta di Kiss subentrato, unico gol salvadoregno di Ramírez Zapata) e foxsports.com/fourfourtwo.com (la più pesante sconfitta della storia di El Salvador)",
+    "alternative": [
+      "Ecuador (già in gioco): mai sconfitto 10-1 ai Mondiali",
+      "Egitto: idem"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Torneo continentale per nazionali ospitato dall'Italia, in cui una semifinale fu decisa dal lancio di una moneta e la finale dovette essere ripetuta (1-1, poi 2-0 sulla Jugoslavia).",
+    "answer": "Europeo 1968",
+    "variants": [
+      "Euro 1968",
+      "Euro 68",
+      "Europei 1968",
+      "Campionato europeo 1968",
+      "Europeo 68",
+      "Europeo del 1968"
+    ],
+    "cat": "competizione",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com (semifinale Italia-URSS a Napoli 0-0 decisa dalla moneta lanciata da Facchetti: unico caso nelle partite ufficiali europee; finale 1-1 e ripetizione a Roma il 10 giugno 1968, 2-0 con Riva e Anastasi) e en.wikipedia.org (UEFA Euro 1968 final tournament)",
+    "alternative": [
+      "Euro 1980: ospitato dall'Italia ma senza semifinali e senza moneta",
+      "Euro 1992/1996/2000: nessuna finale ripetuta"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club nigeriano di Aba, primo del suo Paese a vincere la Champions League africana (2003, contro l'Ismaily), poi bissata nel 2004.",
+    "answer": "Enyimba",
+    "variants": [
+      "Enyimba International",
+      "Enyimba FC",
+      "Enyimba International FC"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (2003 CAF Champions League final: Enyimba-Ismaily 2-1 complessivo, primo titolo nigeriano) e allafrica.com/goal.com (titolo bis nel 2004; evitato l'avversario 2004 perché le fonti divergono)",
+    "alternative": [
+      "Espérance e Étoile du Sahel: club tunisini con la E, non nigeriani",
+      "Al Ahly (già in gioco): egiziano"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club basco di una cittadina di circa 30.000 abitanti, promosso per la prima volta nella sua storia nella Liga nel 2014.",
+    "answer": "Eibar",
+    "variants": [
+      "SD Eibar",
+      "Sociedad Deportiva Eibar"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: laliga.com e en.wikipedia.org (promozione in Liga certificata il 25 maggio 2014 con l'1-0 all'Alavés; prima volta nella storia del club) e uefa.com (la più piccola città, circa 27.000 abitanti, ad avere una squadra nella Liga moderna)",
+    "alternative": [
+      "Elche: club valenciano, non basco",
+      "Espanyol (già in gioco): catalano"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club nordafricano proclamato campione d'Africa nel 2019 dopo che i marocchini rivali rifiutarono di rientrare in campo nella gara di ritorno della finale per una polemica sulla VAR.",
+    "answer": "Espérance",
+    "variants": [
+      "Espérance de Tunis",
+      "Espérance Sportive de Tunis",
+      "ES Tunis",
+      "EST",
+      "Esperance Tunis"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e africanews.com (finale 2019: 1-1 a Rabat, ritorno a Radès interrotto dopo il gol annullato a El Karti; titolo assegnato all'Espérance il 7 agosto 2019) e tas-cas.org (il TAS respinse il ricorso del Wydad il 18 settembre 2020)",
+    "alternative": [
+      "Étoile du Sahel: altro club tunisino, ma non coinvolto nella finale 2019",
+      "Enyimba: nigeriano"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club ungherese che nel 1965 vinse a Torino per 1-0 sulla Juventus una finale europea e nel 1975 perse la finale di Coppa delle Coppe contro la Dinamo Kiev.",
+    "answer": "Ferencváros",
+    "variants": [
+      "Ferencvárosi TC",
+      "Fradi",
+      "FTC"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e juventus.com (finale di Coppa delle Fiere 23 giugno 1965 al Comunale di Torino: Juventus-Ferencváros 0-1, gol di Fenyvesi; arbitro Dienst) e en.wikipedia.org/Ferencvárosi TC (finale di Coppa delle Coppe 1975 persa contro la Dynamo Kyiv)",
+    "alternative": [
+      "Fenerbahçe: turco, mai vincitore a Torino sulla Juventus",
+      "Feyenoord e Fiorentina (già in gioco): non ungheresi"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club tedesco che nel 1979 perse a Basilea la finale di Coppa delle Coppe 3-4 ai supplementari contro il Barcellona, dopo il 2-2 dell'intervallo.",
+    "answer": "Fortuna Düsseldorf",
+    "variants": [
+      "Fortuna",
+      "F95",
+      "Fortuna 95"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale Coppa delle Coppe 16 maggio 1979 al St. Jakob di Basilea: Barcellona-Fortuna 4-3 dopo i supplementari, Seel doppietta per la Fortuna) e espn.com (cronaca)",
+    "alternative": [
+      "Feyenoord e Fiorentina (già in gioco): non giocarono quella finale",
+      "Freiburg: club tedesco ma senza finali europee in quegli anni"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista del Bayern Monaco soprannominato «Bulle», autore di un gol in tre finali europee: Coppa delle Coppe 1967 e Coppa dei Campioni 1975 e 1976.",
+    "answer": "Franz Roth",
+    "variants": [
+      "Roth"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: fcbayern.com e en.wikipedia.org (gol ai supplementari contro i Rangers nel 1967, gol d'apertura contro il Leeds nel 1975, 1-0 al Saint-Étienne nel 1976 a Hampden Park) e uefa.com (1966-67 e 1975-76)",
+    "alternative": [
+      "Franz Beckenbauer: stesso nome, ma non segnò in quelle tre finali",
+      "Gerd Müller: segnò in finali, ma non nel 1967 né nel 1976"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale che nel 1990 ottenne la sua prima vittoria ufficiale battendo 1-0 l'Austria, in una partita casalinga giocata a Landskrona, in Svezia, per mancanza di campi in erba.",
+    "answer": "Far Oer",
+    "variants": [
+      "Faroe",
+      "Faroe Islands",
+      "Isole Far Oer",
+      "Isole Faroe",
+      "Fær Øer",
+      "Isole Fær Øer",
+      "Faeroe",
+      "Færøerne"
+    ],
+    "cat": "nazionale",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e 11v11.com (Far Oer-Austria 1-0, 12 settembre 1990, qualificazioni Euro 1992 a Landskrona; gol di Torkil Nielsen; Far Oer nella UEFA dall'aprile 1990, nessun campo in erba in patria) e irishtimes.com",
+    "alternative": [
+      "Finlandia e Francia: nazionali con la F già affiliate e senza partite casalinghe giocate in Svezia"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Arbitro svedese che nel marzo 2005 lasciò l'attività dopo le minacce ricevute in seguito a Barcellona-Chelsea di Champions League.",
+    "answer": "Frisk",
+    "variants": [
+      "Anders Frisk"
+    ],
+    "cat": "arbitro",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (ritiro annunciato il 12 marzo 2005 dopo le minacce alla famiglia seguite a Barcellona-Chelsea di Champions League) e wsc.co.uk/irishtimes.com (cronaca del ritiro)",
+    "alternative": [
+      "Fandel: arbitro tedesco, nessun ritiro per minacce"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore turco che nel 2000 vinse la Coppa UEFA con il Galatasaray, poi guidò Fiorentina e Milan (esonerato dopo nove partite di campionato) e nel 2008 la Turchia in semifinale all'Europeo.",
+    "answer": "Fatih Terim",
+    "variants": [
+      "Terim"
+    ],
+    "cat": "allenatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Galatasaray: Coppa UEFA 2000, primo club turco a vincere un trofeo europeo di rilievo; Fiorentina 2000-01; Milan 2001 esonerato dopo nove giornate e sostituito da Ancelotti; Turchia semifinalista a Euro 2008)",
+    "alternative": [
+      "Fabio Capello (già in gioco come Capello): italiano, non turco",
+      "Franco Scoglio e simili: nessun legame con Galatasaray"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante olandese di Xerxes, Inter, Torino e Valencia, che dal 1959 al 1998 detenne il primato di gol con la nazionale.",
+    "answer": "Faas Wilkes",
+    "variants": [
+      "Wilkes",
+      "Servaas Wilkes"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e inter.it (Xerxes 1941-49, Inter 1949-52, Torino 1952-53, Valencia 1953-56; record di reti con l'Olanda dal 1959 al 1998) e valenciacf.com (Valencia 1953-56; non giocò la Copa del Rey 1954, non citata)",
+    "alternative": [
+      "Fontaine e Forlán (già in gioco): altri attaccanti, non olandesi"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Competizione europea per club, antenata della Coppa UEFA, di cui nel 1967 il Leeds perse la finale contro la Dinamo Zagabria.",
+    "answer": "Fairs Cup",
+    "variants": [
+      "Inter-Cities Fairs Cup",
+      "Coppa delle Fiere",
+      "Coppa Fiere",
+      "Fairs"
+    ],
+    "cat": "competizione",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (1967 Inter-Cities Fairs Cup final: Dinamo Zagabria-Leeds 2-0 e 0-0, 2-0 complessivo; edizione 1964-65 con finale Juventus-Ferencváros 0-1) e datencenter.dfb.de (finale 1966-67)",
+    "alternative": [
+      "FA Cup (già in gioco): coppa nazionale inglese, non europea",
+      "Coppa delle Coppe: altra competizione europea, ma inizia con la C"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Arbitro tedesco che nel 2007 diresse ad Atene la finale di Champions League tra Milan e Liverpool, dopo aver arbitrato quella di Coppa UEFA 2006.",
+    "answer": "Fandel",
+    "variants": [
+      "Herbert Fandel"
+    ],
+    "cat": "arbitro",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Fandel nominato il 21 maggio 2007 per Milan-Liverpool 2-1 del 23 maggio ad Atene; già arbitro della finale di Coppa UEFA 2006; unica finale di Champions League per lui)",
+    "alternative": [
+      "Frisk: arbitro svedese, mai in quella finale",
+      "Collina (già in gioco): italiano, non arbitrò la finale 2007"
+    ]
+  }
+]

@@ -1,0 +1,705 @@
+[
+  {
+    "letter": "Q",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club normanno di terza serie che nel 2012 arrivò fino alla finale di Coppa di Francia, persa 1-0 contro il Lione allo Stade de France.",
+    "answer": "Quevilly",
+    "variants": [
+      "US Quevilly",
+      "Quevilly-Rouen",
+      "US Quevilly-Rouen",
+      "Quevilly Rouen Métropole"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (finale Coppa di Francia 28 aprile 2012: Lione-Quevilly 1-0, gol di Lisandro López; Quevilly militava nel National, terza divisione)",
+    "alternative": [
+      "Queen of the South (già usato qui): scozzese",
+      "Quilmes (già usato): argentino"
+    ]
+  },
+  {
+    "letter": "Q",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club di Dumfries che nel 2008, militando in seconda divisione, giocò la prima finale di Scottish Cup della sua storia, persa 3-2 contro i Rangers a Hampden Park.",
+    "answer": "Queen of the South",
+    "variants": [
+      "Queen of South",
+      "QOTS",
+      "Queens of the South"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e scottishfa.co.uk (finale 24 maggio 2008 a Hampden: Rangers-Queen of the South 3-2, prima finale di Scottish Cup per il club di Dumfries, allora in First Division)",
+    "alternative": [
+      "Queen's Park (già usato): club di Glasgow con finali di Scottish Cup già nell'Ottocento",
+      "Queens Park Rangers (già usato): inglese"
+    ]
+  },
+  {
+    "letter": "Q",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Stadio nazionale di Tirana, inaugurato nel 1946 e demolito nel 2016 per lasciare il posto all'Arena Kombëtare.",
+    "answer": "Qemal Stafa",
+    "variants": [
+      "Qemal Stafa Stadium",
+      "Stadiumi Qemal Stafa",
+      "Stadiumi Kombëtar Qemal Stafa",
+      "Stafa"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e stadiumdb.com (Stadiumi Kombëtar Qemal Stafa, inaugurato il 7 ottobre 1946, chiuso nel maggio 2016 e demolito a giugno 2016; al suo posto l'Arena Kombëtare, aperta nel novembre 2019)",
+    "alternative": [
+      "Qatar (già usato): è una nazionale, non uno stadio"
+    ]
+  },
+  {
+    "letter": "Q",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club della città colombiana di Armenia che nel 1956 vinse l'unico campionato nazionale della sua storia.",
+    "answer": "Quindío",
+    "variants": [
+      "Deportes Quindío",
+      "Atlético Quindío"
+    ],
+    "cat": "club",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e winsports.co (Deportes Quindío, di Armenia (Colombia), fondato nel 1951, campione colombiano 1956, unico titolo di prima divisione della sua storia)",
+    "alternative": [
+      "Quilmes (già usato): argentino",
+      "Quito (già usato): città, non club",
+      "Querétaro (già usato): messicano"
+    ]
+  },
+  {
+    "letter": "Q",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club kuwaitiano che perse le finali di Coppa AFC del 2010 e del 2013 e la vinse nel 2014, battendo ai rigori l'Erbil iracheno.",
+    "answer": "Qadsia",
+    "variants": [
+      "Al Qadsia",
+      "Qadsia SC",
+      "Al Qadisiya"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: the-afc.com e en.wikipedia.org (Coppa AFC 2014: Qadsia-Erbil 0-0 dopo i supplementari, 4-2 ai rigori a Dubai; finali perse nel 2010 con l'Al-Ittihad e nel 2013 con il Kuwait SC)",
+    "alternative": [
+      "Qatar (già usato): nazionale",
+      "Qarabağ (già usato): azero, mai finalista in Coppa AFC"
+    ]
+  },
+  {
+    "letter": "Q",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore spagnolo che nel 2010 guidò l'Atlético Madrid alla vittoria in Europa League, 2-1 al Fulham ad Amburgo, dopo aver iniziato da tecnico al Getafe nel 2004.",
+    "answer": "Quique Sánchez Flores",
+    "variants": [
+      "Quique Flores",
+      "Sánchez Flores",
+      "Enrique Sánchez Flores"
+    ],
+    "cat": "allenatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com e atleticodemadrid.com (finale Europa League 12 maggio 2010 ad Amburgo, Atlético-Fulham 2-1 dopo i supplementari, allenatore Quique Sánchez Flores; primo incarico da tecnico al Getafe nel 2004)",
+    "alternative": [
+      "Quique Setién (già usato): allenò Betis e Barcellona, mai l'Atlético Madrid",
+      "Quini (già usato): ex attaccante del Barcellona"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club russo che nel 1995 eliminò il Manchester United al primo turno di Coppa UEFA: 0-0 in casa e 2-2 a Old Trafford, con qualificazione per i gol in trasferta.",
+    "answer": "Rotor Volgograd",
+    "variants": [
+      "Rotor",
+      "FK Rotor",
+      "FC Rotor Volgograd",
+      "Rotor Volgograd FC"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fbref.com (Coppa UEFA 1995-96, primo turno: Rotor-Manchester United 0-0 l'11 settembre, Manchester United-Rotor 2-2 il 26 settembre con gol di Scholes e Schmeichel; Rotor qualificato per i gol fuori casa)",
+    "alternative": [
+      "Rubin Kazan (già usato): mai eliminò lo United",
+      "Rostov (in questo lotto): club russo ma sfidò lo United solo nel 2017 e perse"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Stadio gallese dove nel 1877 si giocò Galles-Scozia (0-2), riconosciuto dal Guinness come il più antico campo da calcio internazionale ancora in uso.",
+    "answer": "Racecourse Ground",
+    "variants": [
+      "Racecourse",
+      "The Racecourse",
+      "Wrexham Racecourse",
+      "Racecourse Ground Wrexham",
+      "Stok Racecourse"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: guinnessworldrecords.com e en.wikipedia.org (primo incontro internazionale al Racecourse il 5 marzo 1877, Galles-Scozia 0-2; Guinness: più antico stadio internazionale ancora in uso)",
+    "alternative": [
+      "Rasunda (già usato): svedese",
+      "Rose Bowl (già usato): americano"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Arbitro uzbeko che diresse la partita inaugurale del Mondiale 2010 e una semifinale di quell'edizione, stabilendo con 11 gare in tre Mondiali il primato di presenze di un arbitro.",
+    "answer": "Ravshan Irmatov",
+    "variants": [
+      "Irmatov",
+      "Irmatow",
+      "Ravshan Irmatow"
+    ],
+    "cat": "arbitro",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (2010: Sudafrica-Messico e semifinale Uruguay-Olanda; 5 gare nel 2010, 4 nel 2014, 2 nel 2018, totale 11, record; confermato anche da guinnessworldrecords.com)",
+    "alternative": [
+      "Rizzoli (già usato): arbitro italiano di una finale 2014",
+      "Rosetti (già usato): arbitro italiano della finale Euro 2008"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Stadio galiziano dove nell'aprile 2004 il Deportivo batté 4-0 il Milan nel ritorno dei quarti di Champions League, ribaltando l'1-4 dell'andata.",
+    "answer": "Riazor",
+    "variants": [
+      "Estadio Riazor",
+      "Estadio de Riazor",
+      "Estadio ABANCA-Riazor",
+      "Abanca Riazor"
+    ],
+    "cat": "stadio",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (quarti di finale Champions 2003-04: Milan-Deportivo 4-1 il 23 marzo a San Siro, Deportivo-Milan 4-0 il 7 aprile a Riazor; stadio costruito nel 1944 a La Coruña)",
+    "alternative": [
+      "Ramón Sánchez-Pizjuán (già usato): stadio del Siviglia, non della Galizia",
+      "Råsunda (già usato): svedese"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Capitano argentino espulso nel quarto di finale del Mondiale 1966 contro l'Inghilterra a Wembley: a lungo si rifiutò di lasciare il campo.",
+    "answer": "Rattín",
+    "variants": [
+      "Antonio Rattín",
+      "Antonio Ubaldo Rattín"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e si.com (quarto di finale Inghilterra-Argentina 1-0 il 23 luglio 1966; Rattín espulso dall'arbitro tedesco Kreitlein, rifiutò di uscire per diversi minuti)",
+    "alternative": [
+      "Rojas (già usato): cileno",
+      "Rummenigge (già usato): non fu espulso a Wembley 1966"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante brasiliano che chiuse la carriera come miglior marcatore nella storia del Vasco da Gama e del campionato brasiliano di prima divisione; il suo soprannome richiama un esplosivo.",
+    "answer": "Roberto Dinamite",
+    "variants": [
+      "Dinamite",
+      "Roberto Dinamite Oliveira",
+      "Carlos Roberto de Oliveira"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e guinnessworldrecords.com (miglior marcatore di sempre del Vasco e del Brasileirão di prima divisione; il numero esatto di gol varia tra le fonti e per questo non è nella definizione)",
+    "alternative": [
+      "Romário: giocò nel Vasco ma è secondo nella classifica marcatori del Brasileirão, non il primo",
+      "Rivaldo, Ronaldo: nessuno dei due legato al Vasco"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Portiere brasiliano che con il São Paulo segnò più di cento gol in carriera, soprattutto su punizione e su rigore.",
+    "answer": "Rogério Ceni",
+    "variants": [
+      "Ceni"
+    ],
+    "cat": "record",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e guinnessworldrecords.com (portiere con più gol in carriera, tutti col São Paulo; Guinness 129 gol ufficiali, altre fonti 131: la definizione dice solo «più di cento»)",
+    "alternative": [
+      "Rampulla (in questo lotto): portiere con un solo gol in Serie A",
+      "Rojas (già usato): portiere cileno, non goleador"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore colombiano che portò l'Honduras ai Mondiali del 2010 e l'Ecuador a quelli del 2014, e nel 2016 vinse la Copa Libertadores con l'Atlético Nacional.",
+    "answer": "Rueda",
+    "variants": [
+      "Reinaldo Rueda"
+    ],
+    "cat": "allenatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fifa.com (Honduras al Mondiale 2010, Ecuador al Mondiale 2014; Copa Libertadores 2016 vinta dall'Atlético Nacional sull'Independiente del Valle, 1-1 a Quito e 1-0 a Medellín, allenatore Reinaldo Rueda)",
+    "alternative": [
+      "Rehhagel (già usato): tedesco",
+      "Rojas (già usato): non allenò Honduras e Ecuador"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore di origine austriaca che al Servette e al Grasshoppers ideò il «chiavistello», schema antenato del catenaccio, e guidò la Svizzera in tre Mondiali (1938, 1954, 1962).",
+    "answer": "Rappan",
+    "variants": [
+      "Karl Rappan"
+    ],
+    "cat": "allenatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e besoccer.com (Karl Rappan, giocatore-allenatore del Servette dal 1931 e poi del Grasshoppers dal 1935; inventore del verrou; ct svizzero ai Mondiali 1938, 1954 e 1962)",
+    "alternative": [
+      "Rocco (già usato): italiano, catenaccio di Padova e Milan",
+      "Rehhagel (già usato): tedesco"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Portiere che il 23 febbraio 1992, con la Cremonese, pareggiò di testa a Bergamo contro l'Atalanta: fu il primo portiere a segnare su azione in Serie A.",
+    "answer": "Rampulla",
+    "variants": [
+      "Michelangelo Rampulla"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e fantacalcio.it (Atalanta-Cremonese 1-1 il 23 febbraio 1992, gol di testa del portiere al 90', primo gol su azione di un portiere in Serie A)",
+    "alternative": [
+      "Rogério Ceni (in questo lotto): portiere goleador ma brasiliano e mai in Serie A",
+      "Rocco (già usato): allenatore, non portiere"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club spagnolo che nel 1995 vinse la Coppa delle Coppe battendo 2-1 ai supplementari l'Arsenal a Parigi, grazie a un pallonetto da lontanissimo di Nayim in extremis.",
+    "answer": "Real Saragozza",
+    "variants": [
+      "Real Zaragoza",
+      "Saragozza",
+      "Zaragoza",
+      "Real Zaragoza SAD"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale Coppa delle Coppe 10 maggio 1995 al Parc des Princes: Real Zaragoza-Arsenal 2-1 dopo i supplementari, gol decisivo di Nayim nei secondi finali; distanza esatta variabile secondo le fonti, non in definizione)",
+    "alternative": [
+      "Rapid Vienna (già usato): finalista perdente nel 1985",
+      "Real Madrid, Real Sociedad: mai vincitori della Coppa delle Coppe"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nazionale europea la cui formazione per il Mondiale 1930 in Uruguay fu scelta di persona dal sovrano, che pretese dai datori di lavoro i congedi retribuiti dei convocati.",
+    "answer": "Romania",
+    "variants": [
+      "Roumanie",
+      "Rumania"
+    ],
+    "cat": "nazionale",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: fifa.com e historicalkits.co.uk (Mondiale 1930: re Carlo II scelse personalmente i giocatori e impose congedi retribuiti ai datori di lavoro)",
+    "alternative": [
+      "Russia (già usato): nazionale assente dal Mondiale 1930",
+      "Ruanda: mai al Mondiale"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore tedesco che per il Guinness guidò 55 squadre in 32 paesi, tra cui nazionali come Cile, Australia e Cina.",
+    "answer": "Rudi Gutendorf",
+    "variants": [
+      "Gutendorf",
+      "Rudolf Gutendorf"
+    ],
+    "cat": "allenatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (necrologio UEFA e voce Wikipedia: record Guinness di 55 squadre in 32 paesi; nazionali di Cile 1972-73, Australia 1978-79, Cina; numero dei continenti non nominato perché discordante)",
+    "alternative": [
+      "Rehhagel (già usato): tedesco ma in sole squadre di club",
+      "Ranieri (già usato): italiano"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club polacco che il 7 maggio 2023 vinse il primo titolo nazionale della sua storia.",
+    "answer": "Raków Częstochowa",
+    "variants": [
+      "Raków",
+      "RKS Raków"
+    ],
+    "cat": "club",
+    "epoca": 2020,
+    "ita": false,
+    "verifica": "web: pzpn.pl e en.wikipedia.org (Raków campione di Polonia il 7 maggio 2023, primo titolo della storia)",
+    "alternative": [
+      "Ruch Chorzów: 14 titoli, non il primo nel 2023",
+      "Rapid Vienna (già usato): austriaco"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club russo che nell'agosto 2016 eliminò l'Ajax nei playoff (5-2 il totale) approdando alla fase a gironi di Champions League, e nel 2017 uscì agli ottavi di Europa League contro il Manchester United.",
+    "answer": "Rostov",
+    "variants": [
+      "FK Rostov",
+      "FC Rostov",
+      "Rostov-on-Don",
+      "Rostov sul Don"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (playoff Champions 2016: Ajax-Rostov 1-1 e Rostov-Ajax 4-1, 5-2 totale, esordio ai gironi; ottavi Europa League 2016-17: Rostov-Manchester United 1-1, United-Rostov 1-0)",
+    "alternative": [
+      "Rotor Volgograd (in questo lotto): sfidò lo United nel 1995, non l'Ajax",
+      "Rubin Kazan (già usato): mai eliminò l'Ajax nei playoff"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club cecoslovacco che il 21 maggio 1969 vinse la Coppa delle Coppe battendo 3-2 il Barcellona a Basilea.",
+    "answer": "Slovan Bratislava",
+    "variants": [
+      "Slovan",
+      "ŠK Slovan Bratislava",
+      "Slovan Bratislava CHZJD"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale Coppa delle Coppe 1968-69 a Basilea, Slovan-Barcellona 3-2; unico titolo europeo di un club slovacco)",
+    "alternative": [
+      "Slovan Liberec: club ceco, mai vincitore europeo",
+      "Spartak Trnava (in questo lotto): semifinalista di Coppa Campioni, non vincitore"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club slovacco semifinalista di Coppa dei Campioni nel 1968-69: dopo il 3-0 dell'andata ad Amsterdam vinse 2-0 il ritorno contro l'Ajax, ma fu eliminato.",
+    "answer": "Spartak Trnava",
+    "variants": [
+      "Trnava",
+      "FC Spartak Trnava",
+      "TJ Spartak Trnava"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: rsssf.org e uefa.com (Coppa Campioni 1968-69, semifinale: Ajax-Spartak Trnava 3-0 il 13 aprile, Spartak Trnava-Ajax 2-0 il 24 aprile, due gol di Kuna)",
+    "alternative": [
+      "Spartak Mosca: mai semifinalista contro l'Ajax nel 1969",
+      "Sparta Praga: ceco",
+      "Slovan Bratislava (in questo lotto): vinse la Coppa delle Coppe"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club della Transnistria che il 28 settembre 2021 vinse 2-1 al Bernabéu contro il Real Madrid, nel suo esordio nella fase a gironi di Champions League.",
+    "answer": "Sheriff Tiraspol",
+    "variants": [
+      "Sheriff",
+      "FC Sheriff",
+      "Sheriff Tiraspolul",
+      "FC Sheriff Tiraspol"
+    ],
+    "cat": "club",
+    "epoca": 2020,
+    "ita": false,
+    "verifica": "web: espn.com e irishtimes.com (Champions League 2021-22, girone D: Real Madrid-Sheriff 1-2 il 28 settembre 2021, gol decisivo di Thill; primo club moldavo ai gironi)",
+    "alternative": [
+      "Shakhtar Donetsk (già usato): ucraino, mai vinse al Bernabéu in questa forma",
+      "Slovan Bratislava (in questo lotto): slovacco"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nazionale oceaniana che l'11 aprile 2001, nelle qualificazioni al Mondiale 2002, perse 31-0 contro l'Australia: il punteggio più largo tra nazionali maggiori.",
+    "answer": "Samoa Americana",
+    "variants": [
+      "American Samoa",
+      "Samoa Americane"
+    ],
+    "cat": "nazionale",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (Australia-Samoa Americana 31-0 a Coffs Harbour, 11 aprile 2001, 13 gol di Archie Thompson)",
+    "alternative": [
+      "Samoa (indipendente): batté la Samoa Americana 8-0 nelle stesse qualificazioni, ma non perse 31-0",
+      "San Marino (in questo lotto): nessun 31-0"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nazionale che il 17 novembre 1993, nelle qualificazioni al Mondiale, passò in vantaggio a Bologna contro l'Inghilterra dopo meno di dieci secondi, perdendo poi 7-1.",
+    "answer": "San Marino",
+    "variants": [
+      "Rep. di San Marino",
+      "Serenissima"
+    ],
+    "cat": "nazionale",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e fourfourtwo.com (San Marino-Inghilterra 1-7 il 17 novembre 1993 a Bologna, gol di Davide Gualtieri dopo circa 8 secondi; durata esatta variabile tra le fonti, non in definizione)",
+    "alternative": [
+      "Slovenia (già usato): mai affrontò l'Inghilterra in quel modo",
+      "Sudafrica: mai sfidò l'Inghilterra nel 1993"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nazionale che al Mondiale 2006 non subì nemmeno un gol in quattro partite, ma uscì agli ottavi di finale ai rigori contro l'Ucraina senza segnarne nemmeno uno.",
+    "answer": "Svizzera",
+    "variants": [
+      "Switzerland",
+      "Suisse",
+      "Schweiz"
+    ],
+    "cat": "nazionale",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: fifa.com e foxnews.com (ottavi 2006 a Colonia, Svizzera-Ucraina 0-0 dopo i supplementari, rigori 3-0 per l'Ucraina; Svizzera senza gol subiti nel torneo, prima squadra eliminata ai Mondiali così)",
+    "alternative": [
+      "Svezia (già usato): subì gol nel 2006",
+      "Slovenia (già usato): assente nel 2006"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante del Bologna che nella finale del Mondiale 1934 segnò al 5' dei supplementari il gol del 2-1 sulla Cecoslovacchia.",
+    "answer": "Schiavio",
+    "variants": [
+      "Angelo Schiavio"
+    ],
+    "cat": "giocatore",
+    "epoca": 1930,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e fifa.com (finale Mondiale 1934, Italia-Cecoslovacchia 2-1 d.t.s., gol decisivo di Schiavio su cross di Guaita al 95')",
+    "alternative": [
+      "Sivori (già usato): argentino-italiano degli anni '50-'60",
+      "Schiaffino (già usato): uruguaiano, vinse il 1950"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante argentino capocannoniere del primo Mondiale (1930) con 8 gol, poi commissario tecnico dell'Argentina in sei vittorie sudamericane.",
+    "answer": "Stábile",
+    "variants": [
+      "Guillermo Stábile"
+    ],
+    "cat": "giocatore",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fifa.com (capocannoniere del Mondiale 1930 con 8 reti in 4 gare; allenatore dell'Argentina 1939-1960 con sei Campionati sudamericani vinti)",
+    "alternative": [
+      "Šuker (già usato): capocannoniere nel 1998",
+      "Sivori (già usato): argentino ma non capocannoniere mondiale"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Cognome di una famiglia di fratelli calciatori distinti da numeri romani: il quarto, portiere di Modena, Juventus e Lazio, fu l'unico a vestire la maglia azzurra.",
+    "answer": "Sentimenti",
+    "variants": [
+      "Sentimenti IV",
+      "Sentimenti 4"
+    ],
+    "cat": "giocatore",
+    "epoca": 1940,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e juventus.com (Lucidio Sentimenti, Sentimenti IV, portiere di Modena, Juventus e Lazio, unico dei fratelli nella Nazionale italiana; il numero dei fratelli varia tra le fonti, non in definizione)",
+    "alternative": [
+      "Sacchi (già usato): allenatore, nessun fratello numerato",
+      "Schiavio (in questo lotto): attaccante, non portiere"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante uruguaiano detto «el Mago», due volte campione olimpico (1924 e 1928), che giocò anche per Barcellona e Inter.",
+    "answer": "Scarone",
+    "variants": [
+      "Héctor Scarone"
+    ],
+    "cat": "giocatore",
+    "epoca": 1920,
+    "ita": false,
+    "verifica": "web: inter.it e en.wikipedia.org (Héctor Scarone, oro olimpico 1924 e 1928, campione del mondo 1930 con l'Uruguay; Barcellona e Inter nel 1931-32)",
+    "alternative": [
+      "Schiaffino (già usato): uruguaiano del 1950",
+      "Santamaría: difensore"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore ungherese della «squadra d'oro» degli anni Cinquanta: oro olimpico a Helsinki 1952, 6-3 all'Inghilterra a Wembley nel 1953, finale mondiale 1954 persa con la Germania Ovest.",
+    "answer": "Sebes",
+    "variants": [
+      "Gusztáv Sebes",
+      "Gustav Sebes"
+    ],
+    "cat": "allenatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: olympics.com e uefa.com (Hungary 1950-56: oro a Helsinki 1952, 6-3 a Wembley il 25 novembre 1953, finale Mondiale 1954 persa 3-2 a Berna; ct Gusztáv Sebes)",
+    "alternative": [
+      "Sárosi: giocatore ungherese degli anni Trenta",
+      "Schön, Sacchi: non guidarono l'Ungheria"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Difensore nato a Montevideo che giocò i Mondiali del 1954 con l'Uruguay e quelli del 1962 con la Spagna, e fu poi commissario tecnico spagnolo al Mondiale del 1982.",
+    "answer": "Santamaría",
+    "variants": [
+      "José Santamaría",
+      "José Emilio Santamaría"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (Uruguay 1952-57, Spagna 1958-62, Real Madrid dal 1957 al 1966, Mondiale 1954 e 1962 da giocatore, ct spagnolo al Mondiale 1982)",
+    "alternative": [
+      "Schiaffino e Sivori (già usati): giocarono per Uruguay/Argentina e Italia, non per la Spagna",
+      "Sanchis: spagnolo, mai in Nazionale uruguaiana"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Centravanti del Wunderteam austriaco degli anni Trenta, soprannominato «der Papierene» (l'uomo di carta), bandiera dell'Austria Vienna.",
+    "answer": "Sindelar",
+    "variants": [
+      "Matthias Sindelar",
+      "Mathias Sindelar"
+    ],
+    "cat": "giocatore",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fourfourtwo.com (Matthias Sindelar, «Der Papierene», capitano del Wunderteam austriaco, Austria Vienna; morto a Vienna nel gennaio 1939)",
+    "alternative": [
+      "Sárosi: ungherese",
+      "Sivori (già usato): argentino"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club lettone che vinse 14 campionati nazionali consecutivi, dal 1991 al 2004.",
+    "answer": "Skonto",
+    "variants": [
+      "Skonto Riga",
+      "FK Skonto",
+      "BK Skonto"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e rsssf.org (Skonto campione di Lettonia ininterrottamente dal 1991 al 2004, 14 titoli; Baltic Times parla di record mondiale, UEFA di record europeo: la definizione non usa «record»)",
+    "alternative": [
+      "Sheriff Tiraspol (in questo lotto): moldavo",
+      "Standard Liegi, Steaua (già usati): non lettoni"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Stadio di Bilbao soprannominato «La Catedral», inaugurato nel 1913 e demolito nel 2013, ristrutturato per il Mondiale 1982, di cui ospitò tre partite.",
+    "answer": "San Mamés",
+    "variants": [
+      "Estadio San Mamés"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e stadiumdb.com (Estadio San Mamés di Bilbao, aperto nell'agosto 1913, ultima partita ufficiale il 26 maggio 2013, demolito a giugno 2013, rinnovato per tre partite del Mondiale 1982)",
+    "alternative": [
+      "Sarrià (già usato): Barcellona/Espanyol",
+      "Soccer City (già usato): Johannesburg"
+    ]
+  }
+]

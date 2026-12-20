@@ -1,0 +1,905 @@
+[
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Dirigente francese che nel 1983, alla morte di Artemio Franchi, assunse la guida della UEFA, che mantenne fino al 1990, anche ai tempi della tragedia dell'Heysel.",
+    "answer": "Jacques Georges",
+    "variants": [
+      "Georges",
+      "Jacques George",
+      "George"
+    ],
+    "cat": "dirigente",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: uefa.com (scheda «Jacques Georges» e elenco dei presidenti UEFA: in carica dal 12 agosto 1983 al 19 aprile 1990) e en.wikipedia.org (Jacques Georges, presidente UEFA dopo Franchi, in carica nel periodo dell'Heysel; le fonti divergono solo sulla data formale di inizio, 1983 ad interim o 1984)",
+    "alternative": [
+      "Lennart Johansson: presidente UEFA dal 1990, quindi dopo, e il cognome non inizia con J",
+      "Artemio Franchi: il predecessore, morto nell'agosto 1983"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club lussemburghese che ha vinto 28 campionati nazionali, più di ogni altro club del Paese; il primo titolo arrivò nel 1920-21.",
+    "answer": "Jeunesse Esch",
+    "variants": [
+      "Jeunesse d'Esch",
+      "Jeunesse Esch-sur-Alzette",
+      "Jeunesse d'Esch-sur-Alzette",
+      "Jeunesse"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: rsssf.org (Luxembourg - List of Champions: 28 titoli Jeunesse d'Esch, davanti ai 16 del F91 Dudelange) e en.wikipedia.org (Jeunesse Esch: fondato nel 1907, primo titolo 1920-21, record di 28 campionati)",
+    "alternative": [
+      "F91 Dudelange: 16 titoli, secondo nell'albo e inizia con F",
+      "Jeunesse Hautcharage/Jeunesse Canach: altri club con «Jeunesse» ma mai campioni",
+      "Racing FC Union Lussemburgo: in una lettura che somma i club predecessori arriverebbe a 28 titoli, ma come club unico non detiene il record"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Portiere nordirlandese, a lungo al Tottenham, che chiuse in nazionale con 119 presenze, record mondiale all'epoca, giocando la 119ª ai Mondiali 1986 contro il Brasile nel giorno del suo 41° compleanno.",
+    "answer": "Jennings",
+    "variants": [
+      "Pat Jennings",
+      "Patrick Jennings"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: tottenhamhotspur.com (Pat Jennings: 119 presenze con l'Irlanda del Nord, ultima partita a Messico 1986 il giorno del 41° compleanno) e rsssf.org (Pat Jennings - Century of International Appearances: 119ª presenza contro il Brasile il 12 giugno 1986)",
+    "alternative": [
+      "Jongbloed: portiere olandese, usato come risposta in un'altra domanda e non legato al Tottenham",
+      "Jairzinho, Jair: brasiliani, non portieri nordirlandesi"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore slovacco che nel 1990 portò la Cecoslovacchia ai quarti dei Mondiali e fu il primo tecnico di fuori da Gran Bretagna e Irlanda a guidare un club della massima serie inglese, l'Aston Villa.",
+    "answer": "Jozef Vengloš",
+    "variants": [
+      "Vengloš",
+      "Josef Venglos"
+    ],
+    "cat": "allenatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com (Slovakia's coaching great Jozef Venglos passes away: Cecoslovacchia ai Mondiali 1990) e pressandjournal.co.uk (Jozef Venglos, primo manager non britannico a guidare in First Division inglese, Aston Villa 1990); en.wikipedia.org (quarti di finale a Italia 1990)",
+    "alternative": [
+      "Jupp Derwall, Jock Stein, Joe Fagan: altri allenatori con J, già usati come risposta e non legati a Cecoslovacchia/Aston Villa",
+      "Jozef Vengloš è l'unico J ad aver guidato Cecoslovacchia e Aston Villa"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante polacco, capocannoniere con 7 gol del torneo olimpico di Barcellona 1992, concluso dalla sua nazionale con l'argento dopo la finale persa contro la Spagna.",
+    "answer": "Juskowiak",
+    "variants": [
+      "Andrzej Juskowiak",
+      "Jusko"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Andrzej Juskowiak: capocannoniere di Barcellona 1992 con 7 gol, argento con la Polonia; pagina Football at the 1992 Summer Olympics) e olympedia.org (risultati del torneo olimpico 1992)",
+    "alternative": [
+      "Josip Skoblar, Jovetic: attaccanti con J già usati e non legati alle Olimpiadi 1992",
+      "Jordão e altri J portoghesi/brasiliani: non polacchi"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore inglese, maestro della scuola danubiana: guidò l'MTK Budapest, affiancò l'Austria all'Olimpiade 1936 e dal novembre di quell'anno fu manager dell'Aston Villa, che riportò in massima serie nel 1938.",
+    "answer": "Jimmy Hogan",
+    "variants": [
+      "Hogan",
+      "James Hogan"
+    ],
+    "cat": "allenatore",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Jimmy Hogan: MTK Budapest, Austria alle Olimpiadi di Berlino 1936, manager dell'Aston Villa da novembre 1936) e nemzetisport.hu (omaggio a Hogan, tecnico inglese dell'MTK maestro del calcio ungherese); en.wikipedia.org (1937-38 Aston Villa season: campioni della Second Division e promossi)",
+    "alternative": [
+      "Jack Reynolds: altro tecnico inglese all'estero (Ajax), ma non guidò MTK né Aston Villa",
+      "Jock Stein, Joe Fagan: J già usati, tecnici scozzese e inglese di club britannici"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Centravanti brasiliano, unico connazionale ad aver vinto due volte la Scarpa d'oro europea: nel 1999 con il Porto (36 gol) e nel 2002 con lo Sporting Lisbona (42 gol).",
+    "answer": "Jardel",
+    "variants": [
+      "Mário Jardel"
+    ],
+    "cat": "giocatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: uefa.com (Golden Shoe: Jardel set for crown, 42 gol nel 2001-02) e rsssf.org (Golden Boot Awards: Jardel 1999 Porto 36 gol e 2002 Sporting 42 gol); en.wikipedia.org (unico brasiliano due volte vincitore)",
+    "alternative": [
+      "Jair, Jairzinho: ali brasiliane già usate, non vinsero la Scarpa d'oro",
+      "Jorginho: brasiliano ma non attaccante e senza Scarpa d'oro"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nazionale caraibica che ai Mondiali 1998 ottenne a Lione la prima vittoria in una fase finale, 2-1 al Giappone, con due gol di Theodore Whitmore.",
+    "answer": "Jamaica",
+    "variants": [
+      "Giamaica",
+      "Reggae Boyz"
+    ],
+    "cat": "nazionale",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: fifa.com e datencenter.dfb.de (Giappone-Giamaica 2-1, 26 giugno 1998, Gerland, Whitmore a segno due volte) e rsssf.org (Jamaica at the World Cup: prima vittoria in una fase finale)",
+    "alternative": [
+      "Giappone (Japan): l'avversario sconfitto in quella partita",
+      "Jordan: nazionale già usata e mai in una fase finale dei Mondiali"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore dell'Unione Sovietica che vinse la prima edizione del campionato europeo per nazionali, nel 1960 a Parigi, dopo aver già guidato la squadra all'oro olimpico del 1956.",
+    "answer": "Kachalin",
+    "variants": [
+      "Gavriil Kachalin",
+      "Gavril Kachalin",
+      "Khachalin",
+      "Gavriil Khachalin",
+      "Katchalin",
+      "Gavriil Katchalin",
+      "Gavril Katchalin"
+    ],
+    "cat": "allenatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com (Snap shot: the players who won the inaugural EURO; USSR-Jugoslavia 2-1 dopo i supplementari a Parigi, allenatore Kachalin) e en.wikipedia.org (Gavriil Kachalin: oro olimpico a Melbourne 1956 e titolo europeo 1960)",
+    "alternative": [
+      "Kubala, Kovács, Klopp: altri K ma non allenatori dell'Unione Sovietica",
+      "Lobanovskij: tecnico sovietico ma L e legato al 1988"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore romeno di origine ungherese che nel 1971 raccolse l'eredità di Rinus Michels all'Ajax e vinse due Coppe dei Campioni consecutive, 1972 e 1973, prima di guidare la Francia.",
+    "answer": "Kovács",
+    "variants": [
+      "Stefan Kovács",
+      "István Kovács"
+    ],
+    "cat": "allenatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: uefa.com (The greatest teams of all time: Ajax 1971-73, finali 1972 con l'Inter e 1973 con la Juventus) e en.wikipedia.org (Ștefan Kovács: allenatore dell'Ajax dal 1971, poi della Francia e della Romania)",
+    "alternative": [
+      "Kubala: ungherese ma non allenatore dell'Ajax",
+      "Klopp, Keegan: K di altri contesti"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante giapponese, primo calciatore dell'Asia orientale in Serie A: nel 1994-95 con il Genoa segnò un solo gol, alla Sampdoria, e la squadra retrocesse.",
+    "answer": "Kazuyoshi Miura",
+    "variants": [
+      "Kazu Miura",
+      "Miura",
+      "Kazu"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org (Kazuyoshi Miura: primo giocatore dell'Asia orientale in Serie A, Genoa 1994-95, 21 presenze e un gol alla Sampdoria il 4 dicembre 1994, retrocessione) e goal.com (Kazu Miura, il bomber del Sol Levante che fu meteora)",
+    "alternative": [
+      "Nakata, Nakamura, Honda: giapponesi poi in Serie A, ma con iniziale diversa e arrivati dopo",
+      "Kubo: giapponese più recente, mai in Serie A"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante austriaco, Scarpa d'oro europea 1978 con il Rapid Vienna (41 gol) e protagonista del 3-2 dell'Austria sulla Germania Ovest a Córdoba ai Mondiali di quell'anno.",
+    "answer": "Krankl",
+    "variants": [
+      "Hans Krankl",
+      "Johann Krankl"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: rsssf.org (Golden Boot: 1977-78 Hans Krankl, Rapid Wien, 41 gol) e inside.fifa.com (Krankl sul 3-2 dell'Austria alla Germania Ovest a Córdoba, 21 giugno 1978)",
+    "alternative": [
+      "Kocsis: ungherese, già usato; Kubala, Kopa: altri K non austriaci",
+      "Keegan: Scarpa d'oro non vinta"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club delle Isole Fær Øer che nel 2023-24 giocò la fase a gironi della Conference League, dove pareggiò 0-0 con il Lille.",
+    "answer": "KÍ Klaksvík",
+    "variants": [
+      "Klaksvik",
+      "KÍ",
+      "Klaksvíkar Ítróttarfelag"
+    ],
+    "cat": "club",
+    "epoca": 2020,
+    "ita": false,
+    "verifica": "web: uefa.com (KÍ Klaksvík: meet the Faroese pioneers; girone con Lille, Slovan Bratislava e Olimpija Lubiana, 0-0 con il Lille il 5 ottobre) e soccerway.com (KI Klaksvik become first Faroese team to play in group stages of a European competition)",
+    "alternative": [
+      "Kilmarnock: club scozzese già usato e mai a un girone UEFA in quelle stagioni",
+      "Kairat: club kazako, di altro Paese"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club tedesco che nella Coppa UEFA 1993-94 travolse il Valencia 7-0 in casa e arrivò in semifinale, dove il Casino Salisburgo lo eliminò per la regola dei gol fuori casa.",
+    "answer": "Karlsruher SC",
+    "variants": [
+      "Karlsruhe",
+      "KSC",
+      "Karlsruher",
+      "Karlsruher Sport-Club"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: rsssf.org (The UEFA Cup 1993/94 - Karlsruher SC: 7-0 al Valencia il 2 novembre 1993, semifinale con il Casino Salisburgo 0-0 e 1-1) e datencenter.dfb.de (Coppa UEFA 1993-94, secondo turno Karlsruher SC-Valencia 7-0)",
+    "alternative": [
+      "Kaiserslautern, Köln: club tedeschi già usati, mai in semifinale UEFA 1994",
+      "Eintracht Francoforte: eliminato ai quarti dal Salisburgo, non è K"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Centrocampista norvegese che su rigore firmò il 2-1 sul Brasile a Marsiglia ai Mondiali 1998, risultato che qualificò la Norvegia agli ottavi.",
+    "answer": "Kjetil Rekdal",
+    "variants": [
+      "Rekdal"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Kjetil Rekdal: rigore decisivo nel 2-1 al Brasile, Marsiglia, 23 giugno 1998) e espn.com (Brazil v Norway, Group A: Bebeto, Flo e Rekdal su rigore); fonti divergono sui minuti, non usati",
+    "alternative": [
+      "Tore André Flo: segnò il pareggio, ma il cognome inizia con F",
+      "Kvarme, Kahn: K di altri contesti"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante ungherese entrato dalla panchina nel 10-1 all'El Salvador ai Mondiali 1982: il primo subentrato a segnare una tripletta in una partita di un Mondiale.",
+    "answer": "Kiss",
+    "variants": [
+      "László Kiss"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: guinnessworldrecords.com (fastest hat-trick in a FIFA World Cup match: László Kiss, Ungheria-El Salvador 10-1, 15 giugno 1982) e en.wikipedia.org (Hungary v El Salvador 1982, primo subentrato con una tripletta); minuti dei gol divergono tra le fonti e non sono usati",
+    "alternative": [
+      "Kocsis: altro ungherese con tripletta/mondiali, ma 1954 e già usato",
+      "Kubala, Kopa: K non ungheresi o non in quella partita"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Terzino destro tedesco dell'Amburgo, famoso per i cross «a banana» serviti a Horst Hrubesch e per i rigori trasformati, campione d'Europa con la Germania Ovest nel 1980.",
+    "answer": "Kaltz",
+    "variants": [
+      "Manfred Kaltz",
+      "Manni Kaltz"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: dfb.de (Der König der Bananenflanke, Europameister Kaltz wird 70) e en.wikipedia.org (Manfred Kaltz: rigorista, cross a banana per Hrubesch, Europeo 1980, campionati e Coppa dei Campioni con l'HSV)",
+    "alternative": [
+      "Körbel: difensore tedesco già usato, dell'Eintracht Francoforte",
+      "Kahn, Klose: tedeschi K già usati, non terzini"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante tedesco del Borussia Dortmund, capocannoniere con 14 gol della Coppa delle Coppe 1965-66, vinta dal club in finale sul Liverpool a Glasgow.",
+    "answer": "Lothar Emmerich",
+    "variants": [
+      "Emmerich"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1965-66 European Cup Winners' Cup: capocannoniere Lothar Emmerich, Borussia Dortmund, 14 gol; finale a Hampden Park con il Liverpool) e uefa.com e bvb.de (Emmerich, ex stella del Dortmund, e storia della Coppa delle Coppe 1966)",
+    "alternative": [
+      "Lubański, Lato, Lewandowski: attaccanti L polacchi, mai capocannonieri della Coppa delle Coppe 1966 e Lato è già usato",
+      "Libuda: ala del Dortmund 1966, ma non il capocannoniere"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore svedese che guidò quattro nazionali: la Svezia (2000-2009), la Nigeria ai Mondiali 2010, l'Islanda fino ai quarti dell'Europeo 2016 e la Norvegia.",
+    "answer": "Lagerbäck",
+    "variants": [
+      "Lars Lagerbäck",
+      "Lasse Lagerbäck"
+    ],
+    "cat": "allenatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com (Lagerbäck to take the helm with Iceland; Norway turn to ex-Iceland boss Lagerbäck) e en.wikipedia.org (Lars Lagerbäck: Svezia 2000-2009, Nigeria 2010, Islanda 2012-2016, Norvegia dal 2017)",
+    "alternative": [
+      "Lippi, Löw, Lobanovskij: allenatori L famosi ma di altre nazionali e già usati o non svedesi",
+      "Lemerre: francese"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Portiere tedesco girovago, considerato il primo calciatore professionista ad aver giocato in tutte e sei le confederazioni FIFA, tanto da entrare nel Guinness dei primati.",
+    "answer": "Lutz Pfannenstiel",
+    "variants": [
+      "Pfannenstiel"
+    ],
+    "cat": "giocatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Lutz Pfannenstiel: primo calciatore ad aver giocato in tutte e sei le confederazioni) e oceaniafootball.com (Guinness World Records per una carriera in ogni confederazione, 25 club in 13 Paesi secondo thesefootballtimes.co); le fonti divergono sul club che completò il giro (Atlético Ibirama o Aichinger), dato non usato",
+    "alternative": [
+      "Lehmann, Lama, Lloris: portieri L ma mai noti per la carriera in sei confederazioni",
+      "André Krul: portiere olandese che in seguito ha eguagliato il primato, ma cognome diverso"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club ecuadoriano che nel 2008 fu il primo del suo Paese a vincere la Copa Libertadores: batté il Fluminense ai rigori in finale, con tre tiri dal dischetto parati dal portiere Cevallos.",
+    "answer": "LDU Quito",
+    "variants": [
+      "LDU",
+      "Liga de Quito",
+      "Liga Deportiva Universitaria",
+      "Liga Deportiva Universitaria de Quito",
+      "LDU de Quito"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (2008 Copa Libertadores finals: LDU Quito primo club ecuadoriano campione, rigori 3-1 sul Fluminense) e espn.com (Fluminense v LDU, finale 2008, Cevallos para tre rigori)",
+    "alternative": [
+      "Lanús: club argentino vincitore della Sudamericana, non della Libertadores",
+      "Libertad: club paraguaiano mai vincitore della Libertadores"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club polacco che il 4 novembre 2010, nel girone di Europa League, batté 3-1 in casa il Manchester City, dopo il 3-3 a Torino con la Juventus alla prima giornata.",
+    "answer": "Lech Poznań",
+    "variants": [
+      "Lech",
+      "KKS Lech Poznań",
+      "Kolejorz"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com (Bakero inspires Lech to City scalp, 4 novembre 2010) e skysports.com (Lech Poznan vs Manchester City, Europa League Group A; Juventus 3-3 Lech alla prima giornata)",
+    "alternative": [
+      "Legia Varsavia, Lechia Danzica: altri club polacchi con la L, ma non batterono il City in quel girone",
+      "Lille, Lazio: L ma di altri Paesi"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club bulgaro che dal 2012 aprì una serie di campionati consecutivi arrivata a dieci nel 2021 e che nel 2014 esordì nella fase a gironi della Champions League sul campo del Liverpool.",
+    "answer": "Ludogorets",
+    "variants": [
+      "Ludogorets Razgrad",
+      "PFC Ludogorets Razgrad",
+      "Ludogorec"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (PFC Ludogorets Razgrad: dieci titoli consecutivi 2012-2021, debutto in Champions League a Liverpool il 16 settembre 2014) e ludogorets.com (history: serie di titoli consecutivi)",
+    "alternative": [
+      "Levski Sofia: club bulgaro L, ma non vinse titoli consecutivi dal 2012",
+      "Lokomotiv Plovdiv: mai in un girone di Champions League"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nome con cui è ricordata la formazione del Celtic che nel 1967 batté l'Inter nella finale di Coppa dei Campioni: tutti i giocatori erano nati nel raggio di circa 30 miglia da Glasgow.",
+    "answer": "Lisbon Lions",
+    "variants": [
+      "The Lisbon Lions",
+      "Leoni di Lisbona"
+    ],
+    "cat": "curiosita",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com (Lisbon Lions still roaring: undici giocatori nati entro 30 miglia da Celtic Park) e irishtimes.com (What became of Celtic's Lisbon Lions: tutti nati nel raggio di 30 miglia da Glasgow); en.wikipedia.org (Lisbon Lions)",
+    "alternative": [
+      "Lions di altro tipo (Lions of Vienna ecc.): non legati al Celtic",
+      "Leeds, Liverpool: club con la L ma non vincitori nel 1967"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nazionale che nel 1982 organizzò la Coppa d'Africa e perse la finale di Tripoli contro il Ghana, ai rigori dopo l'1-1 ai supplementari.",
+    "answer": "Libia",
+    "variants": [
+      "Libya"
+    ],
+    "cat": "nazionale",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: rsssf.org (African Nations Cup 1982: finale Ghana-Libia 1-1 dts, 7-6 ai rigori, 19 marzo 1982, Tripoli) e en.wikipedia.org (1982 African Cup of Nations final); aljazeera.com (la finale 1982 fu il miglior risultato libico prima del CHAN 2014)",
+    "alternative": [
+      "Liberia, Lesotho: nazionali africane L, ma mai finaliste della Coppa d'Africa",
+      "Ghana: vincitore, iniziale G"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore francese che vinse l'Europeo 2000 con la Francia, la Confederations Cup 2001 e, nel 2004, la Coppa d'Africa alla guida della Tunisia.",
+    "answer": "Lemerre",
+    "variants": [
+      "Roger Lemerre"
+    ],
+    "cat": "allenatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com (Lemerre takes Tunisia role; France turn to Santini) e en.wikipedia.org (Roger Lemerre: Euro 2000, Confederations Cup 2001, Coppa d'Africa 2004 con la Tunisia); iffhs.com (miglior allenatore di nazionale 2000)",
+    "alternative": [
+      "Lippi: Mondiali 2006 con l'Italia, non allenatore di Francia o Tunisia",
+      "Löw, Lagerbäck: tedesco e svedese"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Arbitro siracusano che diresse le finali di Coppa dei Campioni 1968 e 1970 e la finale olimpica di Roma 1960 tra Jugoslavia e Danimarca.",
+    "answer": "Lo Bello",
+    "variants": [
+      "Concetto Lo Bello"
+    ],
+    "cat": "arbitro",
+    "epoca": 1960,
+    "ita": true,
+    "verifica": "web: olympedia.org (Concetto Lo Bello: due finali di Coppa dei Campioni, la prima Manchester United-Benfica 1968 a Wembley) e en.wikipedia.org (1970 European Cup final, arbitro Concetto Lo Bello; finale olimpica 1960 Jugoslavia-Danimarca)",
+    "alternative": [
+      "Leafe: arbitro inglese (Reg Leafe) con altre finali, non siracusano",
+      "Loraux: arbitro belga, non italiano"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club belga che vinse il campionato nel 1996-97, il suo quarto titolo, e nel 1999 la coppa nazionale battendo 3-1 lo Standard Liegi.",
+    "answer": "Lierse",
+    "variants": [
+      "Lierse SK",
+      "SK Lierse",
+      "Lierse Kempenzonen"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Lierse SK: quattro titoli, ultimo 1996-97; 1999 Belgian Cup final Lierse-Standard 3-1) e the-sports.org (titoli 1931/32, 1941/42, 1959/60, 1996/97)",
+    "alternative": [
+      "Lokeren: club belga L, ma coppe 2012 e 2014 e nessun titolo",
+      "Lommel: club belga L senza titoli"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Stadio nazionale dell'Islanda, a Reykjavík, dove il 18 agosto 2004 la squadra di casa batté 2-0 l'Italia in amichevole, con gol di Gudjohnsen e Einarsson.",
+    "answer": "Laugardalsvöllur",
+    "variants": [
+      "Laugardalsvöllur Stadium",
+      "Laugardalur"
+    ],
+    "cat": "stadio",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: rsssf.org (International matches of Iceland 2004: Islanda-Italia 2-0, 18 agosto 2004) e national-football-teams.com (Iceland-Italy 2-0, Laugardalsvöllur, gol di Eiður Smári Guðjohnsen e Gylfi Einarsson) ; en.wikipedia.org (Laugardalsvöllur, stadio nazionale islandese)",
+    "alternative": [
+      "Lerkendal: stadio norvegese, non islandese",
+      "Lansdowne Road: già usato, in Irlanda"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club argentino che vinse la Copa Sudamericana 2013 battendo in finale la Ponte Preta e nel 2017 giocò la sua prima finale di Libertadores, persa con il Grêmio.",
+    "answer": "Lanús",
+    "variants": [
+      "Club Atlético Lanús",
+      "CA Lanús"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (2013 Copa Sudamericana finals: Lanús-Ponte Preta, 2-0 in casa, 3-1 complessivo; 2017 Copa Libertadores finals: Grêmio batte Lanús 3-1 complessivo) e espn.com (Lanús v Ponte Preta, finale 2013)",
+    "alternative": [
+      "LDU Quito: ecuadoriano, vinse la Libertadores 2008, non la Sudamericana 2013",
+      "Libertad, Liverpool (Uruguay): L ma mai finalisti nel 2017"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nazionale che l'8 ottobre 1961 batté 4-2 il Portogallo in un'eliminatoria dei Mondiali, nella partita d'esordio in maglia lusitana di Eusébio.",
+    "answer": "Lussemburgo",
+    "variants": [
+      "Luxembourg"
+    ],
+    "cat": "nazionale",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: 11v11.com (Luxembourg v Portugal, 8 ottobre 1961, 4-2, qualificazioni ai Mondiali 1962) e flashscore.com (Portugal só perdeu no Luxemburgo na estreia do rei Eusébio); worldfootball.net (WC Qualifiers Europe 1960/1961, Lussemburgo)",
+    "alternative": [
+      "Lettonia, Lituania, Liechtenstein: nazionali L, ma non batterono il Portogallo in quella partita (il Liechtenstein non ha mai battuto il Portogallo)"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Competizione inglese la cui prima edizione, nel 1960-61, fu decisa da una finale in due partite: l'Aston Villa batté il Rotherham 3-2 complessivo, dopo aver perso 2-0 all'andata.",
+    "answer": "League Cup",
+    "variants": [
+      "Football League Cup",
+      "Coppa di Lega",
+      "EFL Cup",
+      "Carling Cup",
+      "Carabao Cup",
+      "Milk Cup"
+    ],
+    "cat": "competizione",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1961 Football League Cup final: andata 22 agosto 1961 a Millmoor, Rotherham-Villa 2-0; ritorno 5 settembre a Villa Park, Villa-Rotherham 3-0 dts) e rsssf.org (England - League Cup Finals 1961-2001); fchd.info (League Cup 1960-61)",
+    "alternative": [
+      "Libertadores: competizione già usata e sudamericana",
+      "FA Cup: altra coppa inglese ma con iniziale F e nata nel 1871"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club della Repubblica Democratica del Congo che nel 2010 fu il primo di fuori Europa e Sud America a giocare la finale del Mondiale per club: eliminò l'Internacional in semifinale (2-0) e perse 3-0 con l'Inter.",
+    "answer": "Mazembe",
+    "variants": [
+      "TP Mazembe",
+      "Tout Puissant Mazembe",
+      "Tout Puissant Mazembe Englebert",
+      "TP Englebert"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: fifa.com (TP Mazembe's moment of glory: Mazembe-Internacional 2-0 il 14 dicembre 2010, finale persa 0-3 con l'Inter il 18 dicembre) e foxsports.com (African champion TP Mazembe makes Club WCup final); en.wikipedia.org (2010 FIFA Club World Cup final)",
+    "alternative": [
+      "Mamelodi Sundowns, Moghreb: club africani M, mai in una finale del Mondiale per club",
+      "Monterrey: club messicano, finalista nel 2019 ma altro Paese e primo non europeo/sudamericano fu il Mazembe"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Torneo a inviti con sei nazionali giocato a Montevideo tra il 1980 e il 1981 per i cinquant'anni del primo Mondiale; l'Uruguay vinse la finale 2-1 sul Brasile.",
+    "answer": "Mundialito",
+    "variants": [
+      "Mundialito 1980",
+      "Copa de Oro",
+      "Copa de Oro de Campeones Mundiales",
+      "World Champions' Gold Cup",
+      "Gold Cup"
+    ],
+    "cat": "competizione",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1980 World Champions' Gold Cup: Montevideo, 30 dicembre 1980-10 gennaio 1981, gironi con Olanda, Italia, Uruguay e Argentina, Brasile, Germania Ovest; finale Uruguay-Brasile 2-1) e rsssf.org (Mundialito 1980, Montevideo)",
+    "alternative": [
+      "Mitropa Cup: competizione M tra club e anni Venti",
+      "Mondiale per club: altra competizione M, ma per club e di tutt'altro formato"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Competizione per club dell'area danubiana e dintorni, nata nel 1927 e antenata delle coppe europee; la prima edizione fu vinta dallo Sparta Praga sul Rapid Vienna.",
+    "answer": "Mitropa Cup",
+    "variants": [
+      "Coppa Mitropa",
+      "Mitropa"
+    ],
+    "cat": "competizione",
+    "epoca": 1920,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1927 Mitropa Cup: inaugurale, 14 agosto-13 novembre 1927, vincitore Sparta Praga, finale con il Rapid Vienna) e rsssf.org (Mitropa Cup: albo d'oro); le fonti divergono sull'aggregato (7-4 o 7-3), dato non usato",
+    "alternative": [
+      "Mundialito: competizione M ma per nazionali, anni Ottanta",
+      "Mitropa 1930: vinto dal Rapid, non la prima edizione"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Centrocampista inglese del Tottenham, primo calciatore della nazionale inglese espulso in una partita ufficiale: semifinale dell'Europeo 1968 a Firenze contro la Jugoslavia.",
+    "answer": "Mullery",
+    "variants": [
+      "Alan Mullery"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Alan Mullery: primo giocatore inglese espulso in una partita internazionale a pieno titolo, Jugoslavia-Inghilterra 1-0 a Firenze il 5 giugno 1968) e uefa.com (Yugoslavia beat world champions England to reach EURO 1968 final; Mullery espulso)",
+    "alternative": [
+      "Moore, Matthews, Milburn: inglesi M noti, mai espulsi in quella semifinale",
+      "Charlton: inglese del 1968 ma C"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Arbitro tedesco, tre volte miglior arbitro dell'anno secondo l'IFFHS tra il 2004 e il 2008, e direttore della finale dell'Europeo 2004 tra Portogallo e Grecia.",
+    "answer": "Merk",
+    "variants": [
+      "Markus Merk"
+    ],
+    "cat": "arbitro",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: iffhs.com (Markus Merk, World's Best Referee 2004, 2005, 2008; arbitro della finale Portogallo-Grecia 2004, primo tedesco a dirigere una finale internazionale dopo Glöckner 1970) e en.wikipedia.org (Markus Merk)",
+    "alternative": [
+      "Meier (Urs): arbitro svizzero, diresse altre partite dell'Europeo 2004 ma non la finale",
+      "Mejuto González e altri arbitri M: non finalisti dell'Europeo 2004"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore colombiano che nel 1989 portò l'Atlético Nacional alla prima Copa Libertadores vinta da un club del suo Paese e guidò la Colombia ai Mondiali 1990 e 1994.",
+    "answer": "Maturana",
+    "variants": [
+      "Francisco Maturana",
+      "Pacho Maturana"
+    ],
+    "cat": "allenatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Francisco Maturana: Atlético Nacional campione di Libertadores 1989, Colombia al Mondiale 1990 e 1994) e colombiareports.com (Colombia's 1990 World Cup: Nacional batte l'Olimpia nel 1989, qualificazione dopo 28 anni)",
+    "alternative": [
+      "Menotti, Milutinović: allenatori M ma non colombiani",
+      "Gómez (Hernán Darío): allenò la Colombia nel 1998, inizia con G"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Capitano del Real Madrid nella prima finale di Coppa dei Campioni, nel 1956, poi allenatore dello stesso club con due Coppe dei Campioni vinte, nel 1960 e nel 1966.",
+    "answer": "Muñoz",
+    "variants": [
+      "Miguel Muñoz",
+      "Mozún"
+    ],
+    "cat": "allenatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: realmadrid.com (Miguel Muñoz: primo capitano del Real Madrid a sollevare la Coppa dei Campioni, 13 giugno 1956, e allenatore vincitore nel 1960 e nel 1966) e uefa.com (Who has won as player and coach: Muñoz da giocatore 1956-58, da allenatore 1960 e 1966)",
+    "alternative": [
+      "Michels, Mourinho, Mazzola: M ma mai capitani del Real",
+      "Di Stéfano: altra leggenda del Real, ma D"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore jugoslavo della Stella Rossa tra il 1966 e il 1974, poi del Real Madrid dal 1974 al 1977 (due titoli e una Coppa del Re), e ct della Jugoslavia ai Mondiali 1974 e 1982.",
+    "answer": "Miljanić",
+    "variants": [
+      "Miljan Miljanić"
+    ],
+    "cat": "allenatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Miljan Miljanić: Stella Rossa 1966-74, Real Madrid 1974-77, ct della Jugoslavia 1974 e 1982) e foxsports.com (Former Real Madrid coach Miljan Miljanic dies: due campionati di fila e una Coppa del Re); le fonti divergono sulle date esatte di assunzione, non usate",
+    "alternative": [
+      "Milutinović: già usato, allenatore di altre nazionali e mai del Real",
+      "Miljanić non va confuso con Miloš Miljanić, altra persona senza legami con il calcio"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club sloveno che nel 1999-2000 giocò il suo primo girone di Champions League, esordendo con una vittoria per 1-0 a Kiev contro la Dinamo.",
+    "answer": "Maribor",
+    "variants": [
+      "NK Maribor",
+      "Maribor Teatanic",
+      "Maribor Branik"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: fbref.com e rsssf.org (Champions League 1999-2000, Gruppo A: Dynamo Kyiv-Maribor 0-1 il 14 settembre 1999) e uefa.com (Maribor's group stage memories; en.wikipedia.org NK Maribor in European football: primo club sloveno a un girone)",
+    "alternative": [
+      "Mura, Olimpija Lubiana: club sloveni mai a un girone di Champions nel 1999",
+      "Molde: debuttò nella fase a gironi in quella stessa stagione ma è norvegese e non vinse a Kiev"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club ungherese che nel 1964 fu il primo del suo Paese a giocare una finale europea: pareggiò 3-3 con lo Sporting Lisbona in Coppa delle Coppe e perse la ripetizione 1-0 ad Anversa, dopo aver eliminato il Celtic in semifinale.",
+    "answer": "MTK Budapest",
+    "variants": [
+      "MTK",
+      "MTK Hungária",
+      "Budapest MTK"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com (1963/64: Sporting at the second attempt, finale 3-3 a Bruxelles il 13 maggio 1964 e ripetizione 1-0 ad Anversa) e en.wikipedia.org (1963-64 European Cup Winners' Cup: MTK elimina il Celtic 3-0, 4-0 in semifinale, primo club ungherese in una finale europea)",
+    "alternative": [
+      "Ferencváros: finalista di Coppa delle Fiere 1965, un anno dopo, e F",
+      "Honvéd, Magyar? Újpest: altri club ungheresi mai in finale europea nel 1964"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Stadio di Manchester che il City lasciò nel 2003; vi si registrò nel 1934 il record di 84.569 spettatori per una partita casalinga di un club inglese, contro lo Stoke in FA Cup.",
+    "answer": "Maine Road",
+    "variants": [
+      "Maine"
+    ],
+    "cat": "stadio",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: mancity.com (1934: 84.569 spettatori, sesto turno di FA Cup City-Stoke 1-0, 3 marzo 1934; ultima partita nel 2003 contro il Southampton) e en.wikipedia.org (Maine Road: record di presenze)",
+    "alternative": [
+      "Molineux, Meadow Lane: stadi inglesi M ma di Wolves e Notts County",
+      "Old Trafford: altro stadio di Manchester, iniziale O"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore del Torino che alzò una sedia al cielo, per protesta contro un rigore non concesso, nella finale di Coppa UEFA 1992 persa con l'Ajax per i gol fuori casa; l'anno dopo vinse la Coppa Italia.",
+    "answer": "Mondonico",
+    "variants": [
+      "Emiliano Mondonico"
+    ],
+    "cat": "allenatore",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: sport.sky.it (Torino 25 anni dopo la finale UEFA con l'Ajax: Mondonico e la sedia) e en.wikipedia.org (Emiliano Mondonico: finale UEFA 1992 Torino-Ajax 2-2 e 0-0, Ajax per i gol fuori casa; Coppa Italia 1993 contro la Roma)",
+    "alternative": [
+      "Mazzone, Mancini, Marchesi: allenatori italiani M senza la sedia in quella finale",
+      "Morbello: non allenatore"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Dirigente pugliese, presidente della Lega Calcio dal 1982 al 1987 e poi della Federcalcio italiana fino al 1996.",
+    "answer": "Matarrese",
+    "variants": [
+      "Antonio Matarrese"
+    ],
+    "cat": "dirigente",
+    "epoca": 1980,
+    "ita": true,
+    "verifica": "web: coni.it (FIGC: presidenti, Antonio Matarrese 1987-1996) e legaseriea.it (Lega History: Matarrese presidente della Lega Calcio dal 10 marzo 1982)",
+    "alternative": [
+      "Vincenzo Matarrese: fratello di Antonio, presidente del Bari dal 1983 al 2011, ma mai della Federcalcio",
+      "Mantovani, Moratti: dirigenti M ma mai presidenti FIGC"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Stadio inglese dove nel dicembre 1954 la squadra di casa batté 3-2 l'Honvéd in una partita in notturna, definita dalla stampa «campione del mondo», tra gli episodi che portarono alla nascita della Coppa dei Campioni.",
+    "answer": "Molineux",
+    "variants": [
+      "Molineux Stadium"
+    ],
+    "cat": "stadio",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: wolves.co.uk (Honved '54: the night European football was born at Molineux) e en.wikipedia.org (Wolverhampton Wanderers v Budapest Honvéd, 13 dicembre 1954, 3-2); si.com (60th anniversary: Wolves-Honvéd e Gabriel Hanot)",
+    "alternative": [
+      "Maine Road: stadio di Manchester con altro episodio storico",
+      "Meadow Lane: stadio di Nottingham, non legato a quella partita"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Stadio di Zagabria dove il 13 maggio 1990 degenerarono gli scontri prima di Dinamo-Stella Rossa, con il celebre calcio di Zvonimir Boban a un poliziotto.",
+    "answer": "Maksimir",
+    "variants": [],
+    "cat": "stadio",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Dinamo-Red Star riot: 13 maggio 1990 allo stadio Maksimir, Boban e l'agente) e gnkdinamo.hr (GNK Dinamo commemorates May 13, 1990)",
+    "alternative": [
+      "Marakana: stadio della Stella Rossa a Belgrado, non teatro degli scontri",
+      "Maracanã: già usato"
+    ]
+  }
+]

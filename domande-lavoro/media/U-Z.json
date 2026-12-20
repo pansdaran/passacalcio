@@ -1,0 +1,780 @@
+[
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Con il 2-1 al Brasile al Maracanã, nella partita decisiva del girone finale del 1950, questa nazionale sudamericana si prese il suo secondo Mondiale.",
+    "answer": "Uruguay",
+    "variants": [
+      "La Celeste",
+      "Celeste"
+    ],
+    "cat": "nazionale",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: espn.com e datencenter.dfb.de (16/7/1950 al Maracanã, Uruguay-Brasile 2-1, gol di Schiaffino e Ghiggia dopo il vantaggio di Friaça; gara decisiva del girone finale; i minuti dei gol variano di uno tra le fonti e non sono usati)",
+    "alternative": [
+      "Ungheria: finalista persa nel 1954, mai campione del mondo (già nel gioco)",
+      "Unione Sovietica: mai in finale mondiale",
+      "Ucraina: mai campione del mondo"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Squadra vincitrice nel 1960, a Parigi, della prima edizione del Campionato europeo: 2-1 ai supplementari sulla Jugoslavia, con un colpo di testa di Ponedelnik.",
+    "answer": "Unione Sovietica",
+    "variants": [
+      "URSS",
+      "CCCP",
+      "USSR",
+      "Soviet Union"
+    ],
+    "cat": "nazionale",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (10/7/1960 al Parc des Princes, URSS-Jugoslavia 2-1 dopo i supplementari, gol decisivo di testa di Ponedelnik; prima edizione dell'Europeo)",
+    "alternative": [
+      "Ungheria: non giocò la fase finale del 1960 (già nel gioco)",
+      "Uruguay: nazionale sudamericana, non partecipa all'Europeo"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Esordiente assoluta ai Mondiali nel 2006, questa nazionale dell'Europa orientale si fermò ai quarti di finale, battuta 3-0 dall'Italia ad Amburgo.",
+    "answer": "Ucraina",
+    "variants": [
+      "Ukraine"
+    ],
+    "cat": "nazionale",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: npr.org e datencenter.dfb.de (30/6/2006 ad Amburgo, Italia-Ucraina 3-0: Zambrotta e doppietta di Toni; Ucraina all'esordio ai Mondiali, quarti di finale)",
+    "alternative": [
+      "Uruguay: non partecipò al Mondiale 2006",
+      "Unione Sovietica: non esisteva più nel 2006",
+      "Ungheria: assente dal Mondiale 2006 (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Bandiera dell'Amburgo, questo centravanti tedesco rifiutò l'Inter nel 1961 e disputò quattro Mondiali con la Germania Ovest (1958, 1962, 1966 e 1970).",
+    "answer": "Uwe Seeler",
+    "variants": [
+      "Seeler"
+    ],
+    "cat": "giocatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: uefa.com e bundesliga.com (Seeler bandiera dell'Amburgo; offerta dell'Inter rifiutata nel 1961; quattro Mondiali con la Germania Ovest nel 1958, 1962, 1966 e 1970; le fonti divergono sull'anno di inizio all'Amburgo, 1953 o 1954, e una partita con il Cork Celtic nel 1978 complica la formula «una sola maglia»: non usate)",
+    "alternative": [
+      "Uli Hoeneß: tedesco ma del Bayern, non bandiera dell'Amburgo (risposta già presa sotto la H)",
+      "Udo Lattek: allenatore, non centravanti"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Tre coppe europee con tre club: Coppa dei Campioni con il Bayern (1974), Coppa UEFA con il Borussia Mönchengladbach (1979) e Coppa delle Coppe con il Barcellona (1982), nel palmarès di questo allenatore tedesco.",
+    "answer": "Udo Lattek",
+    "variants": [
+      "Lattek"
+    ],
+    "cat": "allenatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Coppa dei Campioni 1973-74 con il Bayern, Coppa UEFA 1978-79 con il Mönchengladbach, Coppa delle Coppe 1981-82 con il Barcellona: tre coppe con tre club; le fonti divergono sul fatto che sia stato il primo o uno dei tre, non usato)",
+    "alternative": [
+      "Unai Emery: tre Europa League di fila, ma non le altre due coppe (già nel lotto)",
+      "Uli Hoeneß: dirigente del Bayern, non allenatore di quelle squadre (risposta già presa sotto la H)"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Quarto in Serie A nel 2010-11 e terzo nel 2011-12, con Antonio Di Natale capocannoniere del campionato nel 2009-10 e nel 2010-11: è un club friulano.",
+    "answer": "Udinese",
+    "variants": [
+      "Udinese Calcio",
+      "Zebrette"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": true,
+    "verifica": "web: uefa.com e en.wikipedia.org (2010-11: quarto posto e preliminari di Champions League; 2011-12: terzo posto; Di Natale capocannoniere con 29 gol nel 2009-10 e 28 nel 2010-11; Zico all'Udinese dal 1983 al 1985, non citato)",
+    "alternative": [
+      "Union Berlin: club tedesco, non friulano (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Il suo fischio annullò un gol di Sol Campbell nei quarti dell'Europeo 2004 tra Inghilterra e Portogallo: arbitro svizzero, finì sotto protezione della polizia per le minacce ricevute.",
+    "answer": "Urs Meier",
+    "variants": [
+      "Meier"
+    ],
+    "cat": "arbitro",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: fourfourtwo.com e irishexaminer.com (quarti dell'Europeo 2004 Inghilterra-Portogallo: Meier annulla il colpo di testa di Campbell per fallo sul portiere; minacce di morte e protezione della polizia; minuto del gol e numero dei messaggi variano tra le fonti e non sono usati)",
+    "alternative": [
+      "Ubaldo Aquino: arbitro paraguaiano, non svizzero",
+      "Collina: arbitro italiano (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Il Bayern Monaco pagò per lui la clausola rescissoria da 42,5 milioni di euro nel 2021: questo difensore francese arrivava dal Lipsia, con cui aveva raggiunto le semifinali di Champions League.",
+    "answer": "Upamecano",
+    "variants": [
+      "Dayot Upamecano"
+    ],
+    "cat": "giocatore",
+    "epoca": 2020,
+    "ita": false,
+    "verifica": "web: espn.com e bundesliga.com (Bayern conferma nel febbraio 2021 l'acquisto dal Lipsia dal 1/7/2021, clausola rescissoria di 42,5 milioni; semifinale di Champions League con il Lipsia; la parte sul Mondiale 2022 non è stata confermata e non è usata)",
+    "alternative": [
+      "Umtiti: difensore francese ma del Lione e del Barcellona (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Fratello minore dell'Avvocato, divenne presidente della Juventus poco più che ventenne, negli anni '50, e dal 1959 al 1961 guidò anche la FIGC.",
+    "answer": "Umberto Agnelli",
+    "variants": [
+      "Agnelli"
+    ],
+    "cat": "dirigente",
+    "epoca": 1950,
+    "ita": true,
+    "verifica": "web: juventus.com e figc.it (Umberto Agnelli nato il 1/11/1934, presidente della Juventus dal 1955-56 al 1962 e, secondo la Juventus, il più giovane della storia del club; presidente della FIGC dal 10/8/1959 al 7/8/1961; le date di inizio e fine mandato alla Juventus variano tra le fonti e non sono usate)",
+    "alternative": [
+      "Andrea Agnelli: presidente della Juventus dal 2010, nipote, non della FIGC",
+      "Umberto Lenzini: presidente della Lazio (scudetto 1974), non Agnelli"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Stadio che fu la casa di un club dell'East End londinese dal 1904 al 2016, chiuso con un 3-2 al Manchester United.",
+    "answer": "Upton Park",
+    "variants": [
+      "Boleyn Ground",
+      "The Boleyn Ground"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: whufc.com e skysports.com (West Ham a Upton Park, il Boleyn Ground, dal 1904-05 al 10/5/2016, ultima partita West Ham-Manchester United 3-2; trasferimento al London Stadium)",
+    "alternative": [
+      "Ullevi: stadio di Göteborg, non londinese",
+      "Wembley: stadio nazionale inglese, non l'impianto di un club dell'East End"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Fondato a Basilea nel 1954, questo organismo del calcio europeo elesse presidente Michel Platini il 26 gennaio 2007 a Düsseldorf, con 27 voti contro i 23 di Lennart Johansson.",
+    "answer": "UEFA",
+    "variants": [],
+    "cat": "dirigente",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e irishtimes.com (UEFA inaugurata il 15/6/1954 a Basilea; congresso di Düsseldorf del 26/1/2007: Platini 27 voti, Johansson 23, due schede nulle)",
+    "alternative": [
+      "Uruguay, Unione Sovietica e Ucraina: nazionali, non organismi (già nel lotto)"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Centrocampista tedesco che a Siviglia, nella semifinale del Mondiale 1982 con la Francia, sbagliò il terzo rigore della Germania Ovest, parato da Ettori: la serie finì comunque 5-4 per i tedeschi.",
+    "answer": "Uli Stielike",
+    "variants": [
+      "Stielike",
+      "Ulrich Stielike"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e irishtimes.com (semifinale 8/7/1982 a Siviglia, Germania Ovest-Francia 3-3 d.t.s. e 5-4 ai rigori: Stielike sbaglia il terzo rigore tedesco, parato da Ettori; Schumacher para poi Six e Bossis)",
+    "alternative": [
+      "Uwe Seeler: tedesco ma di un'altra generazione, senza quel rigore (già nel lotto)",
+      "Urs Meier: arbitro svizzero (già nel lotto)"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Centravanti dell'Olanda campione d'Europa nel 1988: nella finale di Monaco di Baviera segnò una celebre volée su cross di Mühren, battendo il portiere sovietico Dasaev.",
+    "answer": "Van Basten",
+    "variants": [
+      "Marco Van Basten",
+      "Basten"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: uefa.com e irishtimes.com (25/6/1988 all'Olympiastadion di Monaco, Olanda-URSS 2-0: volée di Van Basten al 54' su cross di Mühren, portiere Dasaev)",
+    "alternative": [
+      "Van Gaal: allenatore, non centravanti (già nel lotto)",
+      "Vieri e Vialli: attaccanti italiani, non protagonisti di quella finale"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Allenatore olandese: vinse la Champions League 1995 con l'Ajax e, ai quarti del Mondiale 2014 contro la Costa Rica, cambiò il portiere al termine dei supplementari in vista dei rigori.",
+    "answer": "Van Gaal",
+    "variants": [
+      "Louis Van Gaal",
+      "Gaal"
+    ],
+    "cat": "allenatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: skysports.com e uefa.com (24/5/1995 a Vienna, Ajax-Milan 1-0 con gol di Kluivert, allenatore Van Gaal; 5/7/2014 Olanda-Costa Rica 0-0 e 4-3 ai rigori, Krul subentra a Cillessen nell'ultimo minuto dei supplementari e para i rigori di Ruiz e Umaña; una fonte dà 4-2, scartata)",
+    "alternative": [
+      "Van Basten: fu CT dell'Olanda dal 2004 al 2008, non nel 2014 (già nel lotto)",
+      "Vogts: tedesco, non olandese (già nel lotto)"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Due finali di Champions League consecutive, entrambe perse: nel 2000 per 3-0 contro il Real Madrid, in una finale tra due squadre spagnole, e nel 2001 ai rigori contro il Bayern Monaco.",
+    "answer": "Valencia",
+    "variants": [
+      "Valencia CF",
+      "Valencia Club de Fútbol"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale 2000 Real Madrid-Valencia 3-0, prima finale tra due squadre dello stesso Paese; finale 23/5/2001 a San Siro Bayern-Valencia 1-1 d.t.s. e 5-4 ai rigori)",
+    "alternative": [
+      "Villarreal: club spagnolo ma mai finalista di Champions League",
+      "Vélez Sarsfield: argentino (già nel lotto)"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Il 1° dicembre 1994 a Tokyo questo club argentino di Buenos Aires vinse la Coppa Intercontinentale battendo 2-0 il Milan.",
+    "answer": "Vélez Sarsfield",
+    "variants": [
+      "Velez",
+      "Club Atlético Vélez Sarsfield"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e rsssf.org (1/12/1994 allo stadio Nazionale di Tokyo, Vélez-Milan 2-0: rigore di Trotta al 50' e gol di Asad al 57'; Vélez campione di Copa Libertadores 1994)",
+    "alternative": [
+      "Valencia: spagnolo, mai in Coppa Intercontinentale contro il Milan (già nel lotto)",
+      "Vasco da Gama: brasiliano, non affrontò il Milan in Coppa Intercontinentale"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "CT dell'Italia dal 1966 al 1974: campione d'Europa nel 1968 e finalista al Mondiale 1970, quello della «staffetta» tra due fantasisti, uno dell'Inter e uno del Milan.",
+    "answer": "Valcareggi",
+    "variants": [
+      "Ferruccio Valcareggi"
+    ],
+    "cat": "allenatore",
+    "epoca": 1960,
+    "ita": true,
+    "verifica": "web: uefa.com e en.wikipedia.org (CT dell'Italia 1966-74; Europeo 1968 vinto con la ripetizione 2-0 alla Jugoslavia a Roma; finale mondiale 1970 persa 4-1 con il Brasile; staffetta Mazzola-Rivera)",
+    "alternative": [
+      "Vicini: CT azzurro 1986-91, semifinalista all'Europeo 1988 e terzo ai Mondiali 1990, ma mai campione d'Europa",
+      "Vogts: CT della Germania (già nel lotto)"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Difensore tedesco incaricato di marcare Cruijff nella finale del Mondiale 1974; da commissario tecnico guidò poi la Germania al titolo europeo del 1996.",
+    "answer": "Vogts",
+    "variants": [
+      "Berti Vogts",
+      "Hans-Hubert Vogts"
+    ],
+    "cat": "giocatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: bundesliga.com e datencenter.dfb.de (7/7/1974 finale Germania Ovest-Olanda 2-1 con Vogts incaricato di marcare Cruijff; CT della Germania campione d'Europa nel 1996)",
+    "alternative": [
+      "Völler: tedesco, finalista da CT al Mondiale 2002 ma mai campione d'Europa",
+      "Valcareggi: CT italiano campione d'Europa nel 1968 (già nel lotto)"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Due gol alla Svezia nel 1958 e uno alla Cecoslovacchia nel 1962: questo attaccante brasiliano segnò in due finali mondiali consecutive.",
+    "answer": "Vavá",
+    "variants": [
+      "Edvaldo Izidio Neto"
+    ],
+    "cat": "giocatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (finale 1958 Brasile-Svezia 5-2 con doppietta di Vavá; finale 1962 Brasile-Cecoslovacchia 3-1 con gol di Vavá al 78')",
+    "alternative": [
+      "Vialli e Vieri: attaccanti italiani, nessuna finale mondiale a segno",
+      "Van Basten: olandese, non giocò finali mondiali (già nel lotto)"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Con il Porto vinse nel 2011 campionato, coppa nazionale ed Europa League, battendo 1-0 il Braga in finale a Dublino: questo allenatore portoghese aveva 33 anni.",
+    "answer": "Villas-Boas",
+    "variants": [
+      "André Villas-Boas",
+      "AVB"
+    ],
+    "cat": "allenatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: guinnessworldrecords.com e en.wikipedia.org (Porto 2010-11: campionato, coppa del Portogallo ed Europa League; finale 18/5/2011 a Dublino Porto-Braga 1-0; 33 anni e 213 giorni)",
+    "alternative": [
+      "Van Gaal: olandese (già nel lotto)",
+      "Vicini e Valcareggi: allenatori italiani (Valcareggi già nel lotto)"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Stadio sulle rive del Manzanares, a Madrid: fu la casa dell'Atletico dal 1966 al 2017 e prendeva il nome da un presidente del club.",
+    "answer": "Vicente Calderón",
+    "variants": [
+      "Estadio Vicente Calderón",
+      "Calderón"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: vavel.com e en.wikipedia.org (stadio sul Manzanares, casa dell'Atlético dal 1966 al 2017, intitolato al presidente Vicente Calderón; l'anno della rinomina, 1971 o 1972, è discordante e non è usato)",
+    "alternative": [
+      "Vallecas: stadio del Rayo, non sul Manzanares",
+      "Vélodrome: stadio di Marsiglia, non Madrid"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Simbolo sonoro del Mondiale 2010 in Sudafrica, questa tromba di plastica dal suono monotono fu contestata da giocatori e televisioni per il rumore, ma la FIFA non la vietò.",
+    "answer": "Vuvuzela",
+    "variants": [
+      "Vuvuzelas"
+    ],
+    "cat": "curiosita",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: smithsonianmag.com e aljazeera.com (tromba di plastica simbolo del Mondiale 2010; critiche di giocatori, tra cui Xabi Alonso, e broadcaster; FIFA e organizzatori rifiutarono di vietarla)",
+    "alternative": [
+      "VAR: sistema video introdotto nel 2018, non uno strumento da tifoso"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Detto «la Brujita», questo centrocampista argentino vinse lo scudetto con la Lazio nel 2000 e fu il miglior giocatore della Copa Libertadores 2009, conquistata con l'Estudiantes.",
+    "answer": "Verón",
+    "variants": [
+      "Juan Sebastián Verón"
+    ],
+    "cat": "giocatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e goal.com (scudetto 1999-2000 con la Lazio; Libertadores 2009 con l'Estudiantes e Verón indicato come miglior giocatore del torneo; soprannome «La Brujita»)",
+    "alternative": [
+      "Vidal: cileno della Juventus (non nel gioco)",
+      "Valdano: argentino campione del mondo 1986, già nel gioco"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Arrivato al Leicester dalla Conference, tra agosto e novembre 2015 segnò in undici partite consecutive di Premier League, stabilendo all'epoca un record del campionato: attaccante inglese.",
+    "answer": "Vardy",
+    "variants": [
+      "Jamie Vardy"
+    ],
+    "cat": "record",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: premierleague.com e guinnessworldrecords.com (11 gare consecutive a segno dal 29/8 al 28/11/2015, superato il precedente limite di 10 di Van Nistelrooy del 2003; Vardy ex Fleetwood Town in Conference)",
+    "alternative": [
+      "Van Nistelrooy: detentore del limite precedente di dieci gare (2003), ma non segnò in undici",
+      "Van Persie: olandese, nessuna serie del genere"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Attaccante: scudetto con la Sampdoria nel 1991, capitano della Juventus campione d'Europa nel 1996 e poi allenatore-giocatore del Chelsea.",
+    "answer": "Vialli",
+    "variants": [
+      "Gianluca Vialli"
+    ],
+    "cat": "giocatore",
+    "epoca": null,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e uefa.com (Serie A 1990-91 con la Sampdoria; capitano della Juventus nella finale di Champions League 1996; Chelsea come allenatore-giocatore dal 1998 al 2000)",
+    "alternative": [
+      "Vierchowod: difensore di Sampdoria e Juventus, ma non capitano né tecnico del Chelsea",
+      "Vieri: attaccante italiano, mai campione d'Italia o d'Europa con quelle squadre"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Nel 1966 fornì all'Inghilterra campione del mondo il capitano e due marcatori: tutti e quattro i gol della finale furono segnati da giocatori di questo club londinese.",
+    "answer": "West Ham",
+    "variants": [
+      "West Ham United",
+      "West Ham FC",
+      "Hammers",
+      "The Hammers"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: thefa.com e en.wikipedia.org (30/7/1966 a Wembley, Inghilterra-Germania Ovest 4-2 d.t.s.: tripletta di Hurst e gol di Peters, capitano Moore, tutti del West Ham; i minuti dei gol variano tra le fonti e non sono usati)",
+    "alternative": [
+      "Wimbledon: club londinese ma senza giocatori nell'Inghilterra del 1966 (già nel lotto)",
+      "Wolverhampton: fornì Wright negli anni '50, non nel 1966"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Stadio di Berna, teatro nel 1954 del «Miracolo di Berna»: la finale mondiale in cui la Germania Ovest rimontò la grande Ungheria vincendo 3-2.",
+    "answer": "Wankdorf",
+    "variants": [
+      "Wankdorf Stadium",
+      "Stade de Suisse"
+    ],
+    "cat": "stadio",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fifa.com (4/7/1954 al Wankdorf di Berna, finale Germania Ovest-Ungheria 3-2, ungheresi in vantaggio 2-0 dopo dieci minuti; poi ribattezzato Stade de Suisse)",
+    "alternative": [
+      "Wembley: stadio londinese, finale 1966 (non nel lotto)",
+      "Wörthersee: stadio dell'Europeo 2008 a Klagenfurt, senza finali mondiali"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Primo africano a vincere il Pallone d'Oro (1995), questo attaccante liberiano giocò nel Milan e fu presidente del suo Paese dal 2018 al 2024.",
+    "answer": "Weah",
+    "variants": [
+      "George Weah"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e 90min.com (Pallone d'Oro 1995, primo africano; 25° presidente della Liberia dal 22/1/2018 al 22/1/2024; al Milan dal 1995)",
+    "alternative": [
+      "Wiltord e Wijnaldum: calciatori con la W, ma francese e olandese, già nel gioco",
+      "Weah Timothy: il figlio, calciatore statunitense, non Pallone d'Oro"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Per 22 anni, dal 1996 al 2018, sedette sulla panchina dell'Arsenal vincendo tre campionati inglesi e sette FA Cup: allenatore francese.",
+    "answer": "Wenger",
+    "variants": [
+      "Arsène Wenger"
+    ],
+    "cat": "allenatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: premierleague.com e nbcsports.com (Arsenal dal 1996 al 2018, 22 stagioni; tre titoli di Premier League e sette FA Cup)",
+    "alternative": [
+      "Wilkinson: Howard Wilkinson vinse un solo titolo inglese, con il Leeds nel 1991-92",
+      "Wilmots: belga, non allenò l'Arsenal"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Nel 1988 questo club londinese vinse la FA Cup, battendo 1-0 il Liverpool a Wembley: gol di Sanchez e rigore di Aldridge parato dal portiere Beasant.",
+    "answer": "Wimbledon",
+    "variants": [
+      "Wimbledon FC",
+      "Crazy Gang"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rte.ie (14/5/1988 a Wembley, Wimbledon-Liverpool 1-0, gol di Lawrie Sanchez; Beasant para il rigore di Aldridge; la formula «primo rigore parato in una finale di FA Cup» è discussa tra le fonti e non è usata)",
+    "alternative": [
+      "West Ham: club londinese ma mai vincitore di quella FA Cup (già nel lotto)",
+      "Watford e Wigan: nessuna vittoria sul Liverpool in finale nel 1988"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Legato alla Volkswagen, questo club della Bassa Sassonia vinse nel 2008-09 il suo primo titolo tedesco con Magath in panchina e la coppia Grafite-Dzeko in attacco.",
+    "answer": "Wolfsburg",
+    "variants": [
+      "VfL Wolfsburg",
+      "Lupi"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: bundesliga.com e en.wikipedia.org (Bundesliga 2008-09 vinta dal Wolfsburg di Felix Magath, primo titolo; Grafite 28 gol e Dzeko 26)",
+    "alternative": [
+      "Werder Brema: già campione nel 2003-04 e non nel 2008-09 (già nel gioco)",
+      "West Ham e Wimbledon: club inglesi (già nel lotto)"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Ala inglese che nella semifinale del Mondiale 1990 a Torino calciò sopra la traversa il quinto rigore della serie contro la Germania Ovest.",
+    "answer": "Waddle",
+    "variants": [
+      "Chris Waddle",
+      "Christopher Waddle"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: skysports.com e 11v11.com (4/7/1990 a Torino, Germania Ovest-Inghilterra 1-1 d.t.s., 4-3 ai rigori; Waddle quinto rigorista inglese, tiro sopra la traversa)",
+    "alternative": [
+      "Weah e Wright: giocatori con la W, ma di altri Paesi ed epoche (Weah già nel lotto)",
+      "Pearce: anche lui sbagliò un rigore ma inizia con la P"
+    ]
+  },
+  {
+    "letter": "X",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Eletto miglior giocatore dell'Europeo 2008, fu il perno del centrocampo del Barcellona e della Spagna che vinse il Mondiale 2010 e l'Europeo 2012.",
+    "answer": "Xavi",
+    "variants": [
+      "Xavi Hernández"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Xavi Player of the Tournament all'Europeo 2008 e nella squadra del torneo 2008 e 2012; Spagna campione del mondo 2010 e d'Europa 2012; la quarta Champions League del 2015 non è stata confermata e non è usata)",
+    "alternative": [
+      "Xavi Simons: trequartista olandese, non spagnolo (già nel gioco)",
+      "Xabi Alonso: anche lui campione 2008-2010-2012 con la Spagna, ma non miglior giocatore dell'Europeo 2008 (già nel lotto)",
+      "Xhaka: svizzero (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "X",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Nella finale di Champions League 2005 a Istanbul ribatté in rete il proprio rigore parato da Dida, firmando il 3-3: centrocampista basco.",
+    "answer": "Xabi Alonso",
+    "variants": [
+      "Alonso",
+      "Xabier Alonso"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e liverpoolfc.com (finale 2005 Milan-Liverpool 3-3 d.t.s. e 3-2 per il Liverpool ai rigori; rigore di Alonso parato da Dida e ribattuto in rete; Liverpool sotto 0-3 all'intervallo; il gol da metà campo con il Luton citato nelle ricerche non è stato confermato e non è usato)",
+    "alternative": [
+      "Xavi: spagnolo ma del Barcellona (già nel lotto)",
+      "Xhaka e Xherdan Shaqiri: svizzeri, nessuna finale di Champions League nel 2005"
+    ]
+  },
+  {
+    "letter": "X",
+    "type": "inizia",
+    "level": "media",
+    "definition": "All'82' degli ottavi dell'Europeo 2016 a Saint-Étienne pareggiò con la Polonia con una spettacolare rovesciata: ala svizzera.",
+    "answer": "Xherdan Shaqiri",
+    "variants": [
+      "Shaqiri"
+    ],
+    "cat": "giocatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com e fourfourtwo.com (25/6/2016 a Saint-Étienne, Svizzera-Polonia 1-1 d.t.s., Polonia ai rigori; pareggio di Shaqiri all'82' in rovesciata dopo il gol di Błaszczykowski; rigore sbagliato da Xhaka; l'etichetta «gol del torneo» è ufficiosa e non è usata)",
+    "alternative": [
+      "Xhaka: compagno di squadra che sbagliò il rigore decisivo, ma non segnò in rovesciata (già nel gioco)",
+      "Xavi Simons: olandese (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "Y",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Per quattro anni di fila, dal 2011 al 2014, fu eletto calciatore africano dell'anno: centrocampista ivoriano, passato dal Barcellona al Manchester City.",
+    "answer": "Yaya Touré",
+    "variants": [
+      "Yaya",
+      "Gnégnéri Yaya Touré"
+    ],
+    "cat": "giocatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: fourfourtwo.com e aljazeera.com (CAF African Footballer of the Year 2011, 2012, 2013 e 2014, quarto titolo di fila annunciato l'8/1/2015 a Lagos; Barcellona 2007-2010, poi Manchester City dal 2010)",
+    "alternative": [
+      "Yorke: attaccante di Trinidad e Tobago (già nel gioco)",
+      "Yashin: portiere sovietico (già nel gioco)",
+      "Youri Djorkaeff: francese (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "Y",
+    "type": "inizia",
+    "level": "media",
+    "definition": "A 16 anni segnò nella semifinale dell'Europeo 2024 contro la Francia e il giorno dopo aver compiuto 17 anni vinse la finale: ala spagnola.",
+    "answer": "Yamal",
+    "variants": [
+      "Lamine Yamal"
+    ],
+    "cat": "giocatore",
+    "epoca": 2020,
+    "ita": false,
+    "verifica": "web: uefa.com e fcbarcelona.com (9/7/2024 Spagna-Francia 2-1 con gol di Yamal a 16 anni e 362 giorni, il più giovane marcatore della storia dell'Europeo; nato il 13/7/2007, finale vinta il 14/7/2024; i giorni variano di uno tra le fonti e non sono usati)",
+    "alternative": [
+      "Yorke e Yashin: giocatori con la Y di altre epoche (già nel gioco)",
+      "Yaya Touré: ivoriano (già nel lotto)"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Imbattuto con la Nazionale per oltre mille minuti, fino al gol di Sanon ai Mondiali del 1974, alzò la Coppa del Mondo nel 1982 da capitano, a 40 anni: portiere dell'Italia.",
+    "answer": "Zoff",
+    "variants": [
+      "Dino Zoff"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": true,
+    "verifica": "web: uefa.com e en.wikipedia.org (capitano dell'Italia campione del mondo 1982 a 40 anni, 4 mesi e 13 giorni; imbattuto in Nazionale per 1.142 minuti tra il 1972 e il 1974 fino al gol di Sanon, Haiti 1974; alcune fonti danno 1.143 minuti, cifra non usata)",
+    "alternative": [
+      "Zenga: portiere italiano degli anni '80 e '90, mai campione del mondo",
+      "Zamora: portiere spagnolo degli anni '20 e '30"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Soprannominato «Galinho», fantasista brasiliano, bandiera del Flamengo e protagonista del Brasile del 1982, nel 1983 sbarcò in Italia, in una squadra del Friuli.",
+    "answer": "Zico",
+    "variants": [
+      "Arthur Antunes Coimbra",
+      "Arthur Zico"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fourfourtwo.com (Flamengo, poi Udinese dal giugno 1983 a metà 1985; Brasile del Mondiale 1982; soprannome «Galinho»; il rigore sbagliato con la Francia nel 1986 compare in una sola fonte e non è usato)",
+    "alternative": [
+      "Zagallo: brasiliano ma allenatore e giocatore del 1958 e 1962 (già nel gioco)",
+      "Zidane: fantasista francese, mai al Flamengo"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Nel 2012 questa nazionale africana vinse la sua prima Coppa d'Africa ai rigori, 8-7 sulla Costa d'Avorio, a Libreville, vicino al luogo dove nel 1993 era precipitato l'aereo della squadra.",
+    "answer": "Zambia",
+    "variants": [
+      "Chipolopolo"
+    ],
+    "cat": "nazionale",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: aljazeera.com e en.wikipedia.org (12/2/2012 a Libreville, Zambia-Costa d'Avorio 0-0 e 8-7 ai rigori, primo titolo, allenatore Hervé Renard; stadio a pochi chilometri dal luogo del disastro aereo del 1993; il nome dell'impianto varia tra le fonti e non è usato)",
+    "alternative": [
+      "Zaire: nazionale africana ma vinse la Coppa d'Africa nel 1968 e nel 1974",
+      "Zimbabwe: mai vincitore della Coppa d'Africa"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Fautore di un 4-3-3 molto offensivo, questo allenatore ceco portò in Serie A il Foggia (1990-91) e il Pescara (2011-12), vincendo con gli abruzzesi la Serie B.",
+    "answer": "Zeman",
+    "variants": [
+      "Zdeněk Zeman"
+    ],
+    "cat": "allenatore",
+    "epoca": null,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e fantacalcio.it (promozioni in Serie A con il Foggia nel 1990-91 e con il Pescara nel 2011-12, titolo di Serie B nell'ultima giornata; 4-3-3 marchio di fabbrica)",
+    "alternative": [
+      "Zenga e Zoff: ex portieri, non allenatori del Foggia (Zoff già nel lotto)",
+      "Zamparini: presidente del Palermo, non allenatore"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "media",
+    "definition": "A Napoli giocò con Maradona e a Londra, nel 1997, i giornalisti inglesi lo elessero miglior giocatore dell'anno; i tifosi del Chelsea lo chiamavano «Magic Box»: attaccante italiano.",
+    "answer": "Zola",
+    "variants": [
+      "Gianfranco Zola"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e skysports.com (Napoli campione d'Italia con Maradona nel 1990; Parma 1993-96, Chelsea 1996-2003; FWA Footballer of the Year 1997; soprannome «Magic Box» dei tifosi del Chelsea)",
+    "alternative": [
+      "Zoff e Zeman: italiani con la Z ma portiere e allenatore (già nel lotto)",
+      "Zambrotta: difensore, mai al Chelsea"
+    ]
+  }
+]

@@ -1,0 +1,1133 @@
+[
+ {
+  "letter": "R",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Bomber azzurro degli anni '70, detto «Rombo di Tuono».",
+  "answer": "Riva",
+  "variants": [
+   "Gigi Riva",
+   "Luigi Riva"
+  ],
+  "cat": "giocatore",
+  "epoca": 1970,
+  "ita": true,
+  "verifica": "noto"
+ },
+ {
+  "letter": "H",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Difensore e capitano spagnolo, bandiera del Real Madrid tra gli anni '90 e 2000.",
+  "answer": "Hierro",
+  "variants": [
+   "Fernando Hierro"
+  ],
+  "cat": "giocatore",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "J",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Centrocampista italo-brasiliano, campione d'Europa con l'Italia nel 2021.",
+  "answer": "Jorginho",
+  "variants": [],
+  "cat": "giocatore",
+  "epoca": 2020,
+  "ita": true,
+  "verifica": "noto"
+ },
+ {
+  "letter": "R",
+  "type": "inizia",
+  "level": "media",
+  "definition": "«Golden boy» del Milan, Pallone d'Oro 1969.",
+  "answer": "Rivera",
+  "variants": [
+   "Gianni Rivera"
+  ],
+  "cat": "giocatore",
+  "epoca": 1960,
+  "ita": true,
+  "verifica": "noto"
+ },
+ {
+  "letter": "X",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Centrocampista svizzero, ex Arsenal e Bayer Leverkusen.",
+  "answer": "Xhaka",
+  "variants": [
+   "Granit Xhaka"
+  ],
+  "cat": "giocatore",
+  "epoca": 2020,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "Y",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Portiere svizzero passato da Basilea, Borussia Mönchengladbach e Bayern Monaco all'Inter.",
+  "answer": "Yann Sommer",
+  "variants": [
+   "Sommer"
+  ],
+  "cat": "giocatore",
+  "epoca": 2020,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "A",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Nazionale europea di cui è stato capitano David Alaba.",
+  "answer": "Austria",
+  "variants": [],
+  "cat": "nazionale",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "A",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Club olandese campione nazionale nel 1981 e nel 2009; nel 1981 perse la finale di Coppa UEFA contro l'Ipswich.",
+  "answer": "AZ Alkmaar",
+  "variants": [
+   "AZ"
+  ],
+  "cat": "club",
+  "epoca": 1980,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org (AZ campione 1981 e 2009; finale UEFA 1981 persa con l'Ipswich)"
+ },
+ {
+  "letter": "A",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Club inglese di Birmingham, vincitore della Coppa dei Campioni nel 1982.",
+  "answer": "Aston Villa",
+  "variants": [
+   "Aston Villa FC"
+  ],
+  "cat": "club",
+  "epoca": 1980,
+  "ita": false,
+  "verifica": "web: uefa.com e en.wikipedia.org (Coppa dei Campioni 1982: finale a Rotterdam, 1-0 sul Bayern, gol di Withe)"
+ },
+ {
+  "letter": "B",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club giallonero della Ruhr, famoso per il «Muro Giallo» del suo stadio.",
+  "answer": "Borussia Dortmund",
+  "variants": [
+   "BVB"
+  ],
+  "cat": "club",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "B",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Attaccante olandese dell'Arsenal, famoso per la paura di volare.",
+  "answer": "Bergkamp",
+  "variants": [
+   "Dennis Bergkamp"
+  ],
+  "cat": "giocatore",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "C",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Attaccante francese del Manchester United, noto per il colletto alzato e per un celebre calcio a un tifoso.",
+  "answer": "Cantona",
+  "variants": [
+   "Eric Cantona"
+  ],
+  "cat": "giocatore",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "D",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Club ucraino, primo club sovietico a vincere un importante trofeo europeo (Coppa delle Coppe 1975), bis nel 1986.",
+  "answer": "Dynamo Kyiv",
+  "variants": [
+   "Dinamo Kiev",
+   "Dynamo Kiev",
+   "Dinamo Kyiv"
+  ],
+  "cat": "club",
+  "epoca": 1970,
+  "ita": false,
+  "verifica": "web: uefa.com e dynamo.kiev.ua (Coppa delle Coppe 1975, primo club sovietico a vincere un trofeo europeo importante; bis 1986)"
+ },
+ {
+  "letter": "D",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Centrocampista portoghese di origine brasiliana, vincitore della Champions con Porto (2004) e Barcellona (2006).",
+  "answer": "Deco",
+  "variants": [],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "E",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Portoghese del Benfica detto «la Pantera Nera», Pallone d'Oro 1965.",
+  "answer": "Eusebio",
+  "variants": [
+   "Eusebio da Silva Ferreira"
+  ],
+  "cat": "giocatore",
+  "epoca": 1960,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "E",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Centrocampista ghanese del Chelsea, ex Lione, potente recuperapalloni.",
+  "answer": "Essien",
+  "variants": [
+   "Michael Essien"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "E",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Centrocampista tedesco, capitano del Bayern Monaco vincitore della Champions League 2001.",
+  "answer": "Effenberg",
+  "variants": [
+   "Stefan Effenberg"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "web: uefa.com e en.wikipedia.org (capitano del Bayern nella finale 2000-01 a Milano, vinta ai rigori sul Valencia)"
+ },
+ {
+  "letter": "F",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Ala portoghese che nel 2000 passò dal Barcellona al Real Madrid scatenando le proteste dei tifosi.",
+  "answer": "Figo",
+  "variants": [
+   "Luis Figo"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "G",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Ala gallese che ha vinto 13 campionati inglesi con il Manchester United.",
+  "answer": "Giggs",
+  "variants": [
+   "Ryan Giggs"
+  ],
+  "cat": "record",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "H",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Ala belga del Chelsea, fratello di Thorgan e Kylian.",
+  "answer": "Hazard",
+  "variants": [
+   "Eden Hazard"
+  ],
+  "cat": "giocatore",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "H",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Attaccante argentino che nel 2015-16 segnò 36 gol in una sola stagione di Serie A con il Napoli, record poi eguagliato da Immobile.",
+  "answer": "Higuain",
+  "variants": [
+   "Gonzalo Higuain"
+  ],
+  "cat": "record",
+  "epoca": 2010,
+  "ita": true,
+  "verifica": "web: guinnessworldrecords.com e goal.com (36 gol nel 2015-16; eguagliato da Immobile nel 2019-20)"
+ },
+ {
+  "letter": "H",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Club tedesco che nel 1983 vinse la Coppa dei Campioni battendo 1-0 la Juventus ad Atene.",
+  "answer": "Hamburger SV",
+  "variants": [
+   "Hamburger",
+   "Hamburg",
+   "Amburgo",
+   "HSV"
+  ],
+  "cat": "club",
+  "epoca": 1980,
+  "ita": false,
+  "verifica": "web: uefa.com e datencenter.dfb.de (finale 1983 ad Atene, Amburgo-Juventus 1-0, gol di Magath)"
+ },
+ {
+  "letter": "H",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Fantasista rumeno detto «il Maradona dei Carpazi».",
+  "answer": "Hagi",
+  "variants": [
+   "Gheorghe Hagi"
+  ],
+  "cat": "giocatore",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "I",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Nazionale nordica che eliminò l'Inghilterra a Euro 2016.",
+  "answer": "Islanda",
+  "variants": [
+   "Iceland"
+  ],
+  "cat": "nazionale",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "I",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Club inglese che vinse la Coppa UEFA nel 1981 con Bobby Robson in panchina.",
+  "answer": "Ipswich Town",
+  "variants": [
+   "Ipswich"
+  ],
+  "cat": "club",
+  "epoca": 1980,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org e thefa.com (Coppa UEFA 1980-81 vinta contro l'AZ 67; allenatore Bobby Robson)"
+ },
+ {
+  "letter": "I",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Difensore serbo del Chelsea, vincitore della Champions League 2012.",
+  "answer": "Ivanovic",
+  "variants": [
+   "Branislav Ivanovic"
+  ],
+  "cat": "giocatore",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "web: sportsmole.co.uk e skysports.com (nella rosa del Chelsea campione 2012; squalificato per la finale, dato non usato nella definizione)"
+ },
+ {
+  "letter": "J",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Nazionale balcanica scomparsa, semifinalista ai Mondiali del 1930 e del 1962.",
+  "answer": "Jugoslavia",
+  "variants": [
+   "Yugoslavia"
+  ],
+  "cat": "nazionale",
+  "epoca": 1960,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org (semifinali 1930 e 1962)"
+ },
+ {
+  "letter": "J",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Trofeo originale della Coppa del Mondo, assegnato definitivamente al Brasile dopo il terzo titolo, nel 1970.",
+  "answer": "Jules Rimet",
+  "variants": [
+   "Coppa Jules Rimet"
+  ],
+  "cat": "competizione",
+  "epoca": 1970,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "J",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Attaccante montenegrino, ex Fiorentina, Manchester City e Inter.",
+  "answer": "Jovetic",
+  "variants": [
+   "Stevan Jovetic"
+  ],
+  "cat": "giocatore",
+  "epoca": 2010,
+  "ita": true,
+  "verifica": "noto"
+ },
+ {
+  "letter": "J",
+  "type": "inizia",
+  "level": "molto-difficile",
+  "definition": "Ala brasiliana che segnò in tutte le partite del Mondiale 1970.",
+  "answer": "Jairzinho",
+  "variants": [],
+  "cat": "record",
+  "epoca": 1970,
+  "ita": false,
+  "verifica": "web: fifa.com e espn.com (a segno in tutte le partite del Brasile a Messico 1970; la cifra dei gol è contestata, non usata)"
+ },
+ {
+  "letter": "K",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Portiere tedesco del Bayern, miglior giocatore del Mondiale 2002.",
+  "answer": "Kahn",
+  "variants": [
+   "Oliver Kahn"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "L",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club francese del Rodano che vinse sette campionati consecutivi dal 2002 al 2008.",
+  "answer": "Lione",
+  "variants": [
+   "Lyon",
+   "Olympique Lione"
+  ],
+  "cat": "club",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "web: ligue1.com e uefa.com (sette titoli di fila 2002-2008)"
+ },
+ {
+  "letter": "L",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Fantasista danese, ex Juventus, Barcellona e Real Madrid.",
+  "answer": "Laudrup",
+  "variants": [
+   "Michael Laudrup"
+  ],
+  "cat": "giocatore",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "M",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Allenatore olandese considerato l'ideatore del «calcio totale».",
+  "answer": "Michels",
+  "variants": [
+   "Rinus Michels"
+  ],
+  "cat": "allenatore",
+  "epoca": 1970,
+  "ita": false,
+  "verifica": "web: fifa.com e uefa.com (ideatore del calcio totale all'Ajax, c.t. dell'Olanda nel 1974)"
+ },
+ {
+  "letter": "M",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Ala inglese, primo Pallone d'Oro della storia nel 1956.",
+  "answer": "Matthews",
+  "variants": [
+   "Stanley Matthews"
+  ],
+  "cat": "giocatore",
+  "epoca": 1950,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org e guinnessworldrecords.com (primo Pallone d'Oro, 1956)"
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club inglese che vinse due Coppe dei Campioni consecutive, nel 1979 e nel 1980, con Brian Clough.",
+  "answer": "Nottingham Forest",
+  "variants": [
+   "Nottingham",
+   "Forest"
+  ],
+  "cat": "club",
+  "epoca": 1970,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "N",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Allenatore tedesco, a soli 28 anni guidava già l'Hoffenheim in Bundesliga.",
+  "answer": "Nagelsmann",
+  "variants": [
+   "Julian Nagelsmann"
+  ],
+  "cat": "allenatore",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "web: guinnessworldrecords.com e bundesliga.com (28 anni e 203 giorni, 11/2/2016)"
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Ala olandese velocissima, ex Ajax, Arsenal e Barcellona.",
+  "answer": "Overmars",
+  "variants": [
+   "Marc Overmars"
+  ],
+  "cat": "giocatore",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "O",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Fantasista nigeriano del PSG e del Bolton, celebre per i dribbling.",
+  "answer": "Okocha",
+  "variants": [
+   "Jay-Jay Okocha"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Stella dell'«Ungheria d'oro» e poi del Real Madrid, soprannominato «Maggiore galoppante» (in Italia anche «il Colonnello»).",
+  "answer": "Puskas",
+  "variants": [
+   "Ferenc Puskas"
+  ],
+  "cat": "giocatore",
+  "epoca": 1950,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org, goal.com e footbola.it (soprannomi «Galloping Major»/«Maggiore galoppante» e «il Colonnello»)"
+ },
+ {
+  "letter": "P",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Club di Montevideo dalla maglia giallonera, vincitore di tre Coppe Intercontinentali.",
+  "answer": "Penarol",
+  "variants": [
+   "CA Penarol"
+  ],
+  "cat": "club",
+  "epoca": 1960,
+  "ita": false,
+  "verifica": "web: rsssf.org e en.wikipedia.org (Intercontinentale 1961, 1966, 1982)"
+ },
+ {
+  "letter": "Q",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Capitale sudamericana a oltre 2.700 metri di altitudine, dove giocare in trasferta è un'impresa per il fiato.",
+  "answer": "Quito",
+  "variants": [],
+  "cat": "curiosita",
+  "epoca": null,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org (Estadio Olímpico Atahualpa a 2.782 m; la città è a circa 2.850 m)"
+ },
+ {
+  "letter": "Q",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club londinese di Loftus Road dalla maglia a righe blu e bianche.",
+  "answer": "Queens Park Rangers",
+  "variants": [
+   "QPR"
+  ],
+  "cat": "club",
+  "epoca": null,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "Q",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Ala portoghese del Porto, celebre per il tiro di esterno piede chiamato «trivela».",
+  "answer": "Quaresma",
+  "variants": [
+   "Ricardo Quaresma"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "Q",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Allenatore portoghese, due volte vice di Alex Ferguson al Manchester United tra il 2002 e il 2008 (in mezzo il Real Madrid), poi c.t. del Portogallo.",
+  "answer": "Queiroz",
+  "variants": [
+   "Carlos Queiroz"
+  ],
+  "cat": "allenatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org e uefa.com (vice di Ferguson 2002-03 e 2004-08, in mezzo il Real Madrid; poi c.t. del Portogallo)"
+ },
+ {
+  "letter": "S",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club andaluso dominatore dell'Europa League, rivale del Betis.",
+  "answer": "Siviglia",
+  "variants": [
+   "Sevilla"
+  ],
+  "cat": "club",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "S",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Centrocampista inglese dai capelli rossi, bandiera del Manchester United.",
+  "answer": "Scholes",
+  "variants": [
+   "Paul Scholes"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "T",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Nazionale terza classificata al Mondiale 2002.",
+  "answer": "Turchia",
+  "variants": [
+   "Turkey"
+  ],
+  "cat": "nazionale",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "T",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Attaccante francese, autore del golden goal nella finale dell'Europeo 2000.",
+  "answer": "Trezeguet",
+  "variants": [
+   "David Trezeguet"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "T",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Centrocampista francese del «quadrato magico» campione d'Europa nel 1984.",
+  "answer": "Tigana",
+  "variants": [
+   "Jean Tigana"
+  ],
+  "cat": "giocatore",
+  "epoca": 1980,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "U",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Nazionale dei «Magici Magiari», sconfitta nella finale del Mondiale 1954 dalla Germania Ovest.",
+  "answer": "Ungheria",
+  "variants": [],
+  "cat": "nazionale",
+  "epoca": 1950,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "U",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Difensore francese del Barcellona, campione del mondo 2018.",
+  "answer": "Umtiti",
+  "variants": [
+   "Samuel Umtiti"
+  ],
+  "cat": "giocatore",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "U",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Club tedesco dalla maglia rossa, in Champions League per la prima volta nel 2023-24, con stadio all'Alte Försterei.",
+  "answer": "Union Berlin",
+  "variants": [
+   "Union Berlino",
+   "1 FC Union Berlin"
+  ],
+  "cat": "club",
+  "epoca": 2020,
+  "ita": false,
+  "verifica": "web: fc-union-berlin.de (prima Champions League 2023-24; maglia rossa in casa)"
+ },
+ {
+  "letter": "V",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Centrocampista francese, capitano dell'Arsenal degli «Invincibili».",
+  "answer": "Vieira",
+  "variants": [
+   "Patrick Vieira"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "V",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Difensore serbo del Manchester United, in coppia con Ferdinand.",
+  "answer": "Vidic",
+  "variants": [
+   "Nemanja Vidic"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "V",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Argentino campione del mondo 1986, poi allenatore e dirigente del Real Madrid.",
+  "answer": "Valdano",
+  "variants": [
+   "Jorge Valdano"
+  ],
+  "cat": "giocatore",
+  "epoca": 1980,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org e realmadrid.com (campione del mondo 1986; allenatore del Real 1994-95, direttore sportivo 2000-05, direttore generale 2009-11)"
+ },
+ {
+  "letter": "W",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club tedesco bianco e verde con sede sul fiume Weser.",
+  "answer": "Werder Brema",
+  "variants": [
+   "Werder Bremen",
+   "Werder"
+  ],
+  "cat": "club",
+  "epoca": null,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "W",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Attaccante francese che pareggiò al 94' la finale dell'Europeo 2000 contro l'Italia.",
+  "answer": "Wiltord",
+  "variants": [
+   "Sylvain Wiltord"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "web: uefa.com e rte.ie (pareggio al 90'+4 nella finale dell'Europeo 2000, Francia-Italia 2-1 d.t.)"
+ },
+ {
+  "letter": "W",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Centrocampista olandese, vincitore della Champions League 2019 con il Liverpool.",
+  "answer": "Wijnaldum",
+  "variants": [
+   "Georginio Wijnaldum"
+  ],
+  "cat": "giocatore",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "X",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Trequartista olandese cresciuto nel Barcellona, ex PSG e Lipsia.",
+  "answer": "Xavi Simons",
+  "variants": [
+   "Simons"
+  ],
+  "cat": "giocatore",
+  "epoca": 2020,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "X",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Città e club greci del nord della Grecia, nella regione della Tracia.",
+  "answer": "Xanthi",
+  "variants": [
+   "Xanthi FC"
+  ],
+  "cat": "club",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org (club di Xanthi, in Tracia, nato nel 1967 dalla fusione di Aspida e Orfeas; massima serie dal 1989)"
+ },
+ {
+  "letter": "X",
+  "type": "inizia",
+  "level": "molto-difficile",
+  "definition": "Allenatore spagnolo detto «il Bigotón», che portò la Bolivia ai Mondiali del 1994 e poi guidò anche il Cile.",
+  "answer": "Xabier Azkargorta",
+  "variants": [
+   "Azkargorta"
+  ],
+  "cat": "allenatore",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org e cnnchile.com (Bolivia ai Mondiali 1994, poi c.t. del Cile; soprannome «El Bigotón»)"
+ },
+ {
+  "letter": "Y",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Fantasista francese di madre armena, campione del mondo nel 1998, ex Inter.",
+  "answer": "Youri Djorkaeff",
+  "variants": [
+   "Djorkaeff",
+   "Yuri Djorkaeff"
+  ],
+  "cat": "giocatore",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org (madre di origine armena, padre di origine kalmucca e polacca)"
+ },
+ {
+  "letter": "Y",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Città giapponese che ospitò la finale del Mondiale 2002.",
+  "answer": "Yokohama",
+  "variants": [],
+  "cat": "stadio",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "Y",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Portiere sovietico detto «Ragno Nero», unico portiere Pallone d'Oro (1963).",
+  "answer": "Yashin",
+  "variants": [
+   "Lev Yashin"
+  ],
+  "cat": "giocatore",
+  "epoca": 1960,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "Y",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Attaccante di Trinidad e Tobago, protagonista del Triplete del Manchester United nel 1999.",
+  "answer": "Yorke",
+  "variants": [
+   "Dwight Yorke"
+  ],
+  "cat": "giocatore",
+  "epoca": 1990,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "Y",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Club svizzero di Berna, giallonero.",
+  "answer": "Young Boys",
+  "variants": [
+   "BSC Young Boys"
+  ],
+  "cat": "club",
+  "epoca": null,
+  "ita": false,
+  "verifica": "web: en.wikipedia.org e datencenter.dfb.de (club di Berna, colori giallo e nero)"
+ },
+ {
+  "letter": "Z",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Club russo che nel 2008 vinse la Coppa UEFA battendo in finale i Rangers a Manchester.",
+  "answer": "Zenit",
+  "variants": [
+   "Zenit San Pietroburgo"
+  ],
+  "cat": "club",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "Z",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Difensore ucraino, ex Manchester City e Arsenal.",
+  "answer": "Zinchenko",
+  "variants": [
+   "Oleksandr Zinchenko"
+  ],
+  "cat": "giocatore",
+  "epoca": 2020,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "Z",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Attaccante cileno dell'Inter che portava il numero «1+8».",
+  "answer": "Zamorano",
+  "variants": [
+   "Ivan Zamorano"
+  ],
+  "cat": "giocatore",
+  "epoca": 1990,
+  "ita": true,
+  "verifica": "noto"
+ },
+ {
+  "letter": "Z",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Brasiliano vincitore di due Mondiali da giocatore (1958, 1962) e di uno da allenatore (1970).",
+  "answer": "Zagallo",
+  "variants": [
+   "Mario Zagallo"
+  ],
+  "cat": "allenatore",
+  "epoca": 1970,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "B",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Attaccante dell'Inter che all'8' portò in vantaggio l'Italia nella semifinale mondiale del 1970 contro la Germania Ovest, vinta 4-3 ai supplementari.",
+  "answer": "Boninsegna",
+  "variants": [
+   "Roberto Boninsegna"
+  ],
+  "cat": "giocatore",
+  "epoca": 1970,
+  "ita": true,
+  "verifica": "web: fifa.com e linkiesta.it (gol di Boninsegna all'8', 17/6/1970, Italia-Germania Ovest 4-3)"
+ },
+ {
+  "letter": "C",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Terzino sinistro neozelandese che dall'Empoli, dove giocava in Serie A, è passato al Wrexham nel 2025.",
+  "answer": "Cacace",
+  "variants": [
+   "Liberato Cacace"
+  ],
+  "cat": "giocatore",
+  "epoca": 2020,
+  "ita": true,
+  "verifica": "web: en.wikipedia.org e nzherald.co.nz (neozelandese, Empoli dal 2022, Wrexham dal luglio 2025)"
+ },
+ {
+  "letter": "E",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Club argentino vincitore della Copa Libertadores 2009, di cui Juan Sebastián Verón è stato presidente a partire dal 2014.",
+  "answer": "Estudiantes",
+  "variants": [
+   "Estudiantes de La Plata"
+  ],
+  "cat": "club",
+  "epoca": 2000,
+  "ita": false,
+  "verifica": "web: lanacion.com.ar e diariodecuyo.com.ar (Verón presidente dal 2014; le fonti sul termine del mandato sono discordi)"
+ },
+ {
+  "letter": "F",
+  "type": "inizia",
+  "level": "molto-difficile",
+  "definition": "Nome del fratello maggiore di Bruno Zuculini, centrocampista come lui e come lui passato dall'Hellas Verona.",
+  "answer": "Franco",
+  "variants": [],
+  "cat": "curiosita",
+  "epoca": 2010,
+  "ita": true,
+  "verifica": "web: en.wikipedia.org (Franco, 1990, è il fratello maggiore di Bruno Zuculini; entrambi centrocampisti argentini, insieme all'Hellas Verona nel 2017)"
+ },
+ {
+  "letter": "I",
+  "type": "inizia",
+  "level": "molto-difficile",
+  "definition": "Club finlandese della città natale di Paavo Nurmi, presente ai turni preliminari della Conference League.",
+  "answer": "Inter Turku",
+  "variants": [
+   "FC Inter Turku"
+  ],
+  "cat": "club",
+  "epoca": 2020,
+  "ita": false,
+  "verifica": "web: flashscore.com e uefa.com (turni preliminari della Conference League); Paavo Nurmi nato a Turku: noto"
+ },
+ {
+  "letter": "L",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Lo stadio di Mosca che ha ospitato la finale dei Mondiali 2018.",
+  "answer": "Luzniki",
+  "variants": [
+   "Luzhniki"
+  ],
+  "cat": "stadio",
+  "epoca": 2010,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "A",
+  "type": "inizia",
+  "level": "molto-difficile",
+  "definition": "Ex attaccante che ha segnato in Serie A con 12 squadre diverse, primato poi eguagliato da Borriello.",
+  "answer": "Amoruso",
+  "variants": [
+   "Nicola Amoruso"
+  ],
+  "cat": "record",
+  "epoca": 2000,
+  "ita": true,
+  "verifica": "web: sport.sky.it (classifica Opta), goal.com e football-italia.net (12 squadre, record condiviso con Borriello)"
+ },
+ {
+  "letter": "C",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "Centrocampista calabrese, protagonista di due promozioni dalla B alla A con la Reggina; giocò anche nel Siena.",
+  "answer": "Cozza",
+  "variants": [
+   "Ciccio Cozza",
+   "Francesco Cozza"
+  ],
+  "cat": "giocatore",
+  "epoca": 2000,
+  "ita": true,
+  "verifica": "web: en.wikipedia.org e goal.com (Reggina 1999-2004 e 2007-09, Siena 2005-07, due promozioni B-A)"
+ },
+ {
+  "letter": "H",
+  "type": "inizia",
+  "level": "media",
+  "definition": "Storico impianto nazionale scozzese.",
+  "answer": "Hampden",
+  "variants": [
+   "Hampden Park"
+  ],
+  "cat": "stadio",
+  "epoca": null,
+  "ita": false,
+  "verifica": "noto"
+ },
+ {
+  "letter": "H",
+  "type": "inizia",
+  "level": "difficile",
+  "definition": "La nazionalità del centrocampista Julio César de León, detto «Rambo», ex Reggina e Genoa.",
+  "answer": "Honduras",
+  "variants": [
+   "Honduregna",
+   "Honduregno"
+  ],
+  "cat": "nazionale",
+  "epoca": 2000,
+  "ita": true,
+  "verifica": "web: en.wikipedia.org (Julio César «Rambo» de León, honduregno, Reggina 2001-06 e Genoa dal gennaio 2007)"
+ }
+]

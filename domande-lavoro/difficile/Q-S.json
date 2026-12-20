@@ -1,0 +1,655 @@
+[
+  {
+    "letter": "Q",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club azero che nel 2017 eliminò il Copenaghen ai play-off e fu il primo del suo Paese ad approdare ai gironi di Champions League, finendo nel girone di Chelsea e Roma.",
+    "answer": "Qarabağ",
+    "variants": [
+      "Qarabağ FK",
+      "FK Qarabag",
+      "Karabakh",
+      "Karabagh",
+      "Karabağ"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (2017-18: play-off vinto sul Copenaghen 2-2 per gol fuori casa, primo club azero nella fase a gironi di Champions League, girone con Chelsea, Atlético Madrid e Roma)",
+    "alternative": [
+      "Qabala/Gabala: altro club azero con la Q, ma disputò gironi di Europa League, non di Champions"
+    ]
+  },
+  {
+    "letter": "Q",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Storico club scozzese, unico del suo Paese ad aver giocato una finale di FA Cup: nel 1884 e nel 1885 perse entrambe contro il Blackburn Rovers.",
+    "answer": "Queen's Park",
+    "variants": [
+      "Queen's Park FC"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e 11v11.com (finali FA Cup 1884, 2-1, e 1885, 2-0, al Kennington Oval, entrambe vinte dal Blackburn Rovers; unico club scozzese in una finale di FA Cup)",
+    "alternative": [
+      "Queens Park Rangers (già usato): club londinese, non scozzese"
+    ]
+  },
+  {
+    "letter": "Q",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club argentino detto «El Cervecero», campione del torneo Metropolitano 1978 con José Yudica in panchina.",
+    "answer": "Quilmes",
+    "variants": [
+      "Quilmes Atlético Club",
+      "Quilmes AC"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e perfil.com / elgrafico.com.ar (Metropolitano 1978 vinto da Quilmes allenato da José Yudica, titolo clinchato a Rosario con il 3-2 al Rosario Central; soprannome El Cervecero)",
+    "alternative": [
+      "nessun altro club argentino con la Q è campione nel 1978"
+    ]
+  },
+  {
+    "letter": "Q",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club messicano detto «Gallos Blancos», in cui giocò Ronaldinho nel 2014-15 e che nel 2015 perse la finale del Clausura contro il Santos Laguna.",
+    "answer": "Querétaro",
+    "variants": [
+      "Querétaro FC",
+      "Club Querétaro"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: espn.com e foxsports.com (Ronaldinho ingaggiato dal Querétaro nel settembre 2014; finale del Clausura 2015 Santos Laguna-Querétaro, vinta dal Santos 5-3 complessivo)",
+    "alternative": [
+      "nessun altro club messicano con la Q legato a Ronaldinho"
+    ]
+  },
+  {
+    "letter": "Q",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante irlandese di Arsenal, Manchester City e Sunderland, autore del gol del pareggio con l'Olanda ai Mondiali del 1990.",
+    "answer": "Quinn",
+    "variants": [
+      "Niall Quinn"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: fifa.com e irishtimes.com (gol di Niall Quinn al 71' in Olanda-Irlanda 1-1, Mondiali 1990; carriera Arsenal, Manchester City dal 1990, Sunderland dal 1996)",
+    "alternative": [
+      "Mick Quinn: attaccante inglese (Newcastle), non irlandese",
+      "Quinton Fortune (riserva): sudafricano, centrocampista"
+    ]
+  },
+  {
+    "letter": "Q",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista sudafricano, cresciuto nelle giovanili del Tottenham, che nel 1999 passò dall'Atlético Madrid al Manchester United.",
+    "answer": "Quinton Fortune",
+    "variants": [
+      "Fortune"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fotmob.com (giovanili del Tottenham 1991-95, Atlético Madrid fino all'agosto 1999, poi Manchester United)",
+    "alternative": [
+      "Quinn: irlandese, attaccante"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Ala olandese dell'Anderlecht che segnò una doppietta nelle finali di Coppa delle Coppe del 1976 e del 1978 e colpì un palo nei minuti finali della finale mondiale 1978.",
+    "answer": "Rensenbrink",
+    "variants": [
+      "Rob Rensenbrink",
+      "Robby Rensenbrink"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (due gol sia nella finale CWC 1976 contro il West Ham sia in quella 1978 contro l'Austria Vienna; palo nella finale Mondiali 1978 sull'1-1 finale)",
+    "alternative": [
+      "Rep: olandese del 1978, ma non dell'Anderlecht",
+      "Rijkaard (già usato): non è dell'epoca"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere cileno del San Paolo, detto «El Cóndor», che nel 1989 al Maracanã simulò di essere stato ferito da un razzo lanciato dagli spalti e fu squalificato a vita dalla FIFA.",
+    "answer": "Rojas",
+    "variants": [
+      "Roberto Rojas",
+      "Roberto Rojas Herrera",
+      "Rojas Herrera"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e goal.com / cbc.ca (3 settembre 1989 Brasile-Cile al Maracanã, razzo caduto a un metro, Rojas simulò il ferimento; squalifica a vita FIFA poi revocata nel 2001; San Paolo 1987-89; soprannome El Cóndor)",
+    "alternative": [
+      "nessun altro portiere con la R legato al Maracanã 1989"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere turco di Fenerbahçe e Barcellona, inserito nella squadra ideale dei Mondiali 2002, chiusi dalla Turchia al terzo posto.",
+    "answer": "Rüştü",
+    "variants": [
+      "Rüştü Reçber",
+      "Reçber"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e dfb.de / deseret.com (carriera Antalyaspor, Fenerbahçe, Barcellona, Beşiktaş; Mondiali 2002 terzo posto, uno dei due portieri della squadra ideale FIFA del torneo con Kahn)",
+    "alternative": [
+      "nessun altro portiere turco con la R ai Mondiali 2002"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante tedesco autore di una doppietta nella finale di Champions League 1997, vinta 3-1 dal Borussia Dortmund sulla Juventus a Monaco.",
+    "answer": "Riedle",
+    "variants": [
+      "Karl-Heinz Riedle"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e bvb.de (finale 28 maggio 1997 a Monaco, Dortmund-Juventus 3-1, doppietta di Riedle al 29' e 34')",
+    "alternative": [
+      "Ricken: segnò il terzo gol, non una doppietta"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Inglese, segretario della Football Association e arbitro della finale di FA Cup del 1934, fu presidente della FIFA dal 1961 al 1974, quando fu battuto da Havelange.",
+    "answer": "Rous",
+    "variants": [
+      "Stanley Rous",
+      "Sir Stanley Rous"
+    ],
+    "cat": "dirigente",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: inside.fifa.com e fourfourtwo.com (presidente FIFA 1961-1974, successore Havelange, sconfitto alle elezioni del 1974; segretario FA dal 1934; arbitro della finale FA Cup 1934 Manchester City-Portsmouth)",
+    "alternative": [
+      "Rimet: presidente FIFA francese del 1921-54, non inglese né del 1961-74"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Costruttore edile e presidente dell'Ascoli dal 1968 fino alla morte, nel 1994, portò il club in Serie A nel 1974 con Carlo Mazzone in panchina.",
+    "answer": "Rozzi",
+    "variants": [
+      "Costantino Rozzi"
+    ],
+    "cat": "dirigente",
+    "epoca": null,
+    "ita": true,
+    "verifica": "web: tuttomercatoweb.com e en.wikipedia.org (Rozzi presidente dell'Ascoli dal 1968, morto il 18 dicembre 1994; promozione in A nel 1973-74 con Mazzone)",
+    "alternative": [
+      "Romeo Anconetani (già usato): presidente del Pisa, e inizia con A"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Arbitro italiano che diresse la finale dell'Europeo 2008 e, ai Mondiali 2010, Argentina-Messico, partita del gol irregolare di Tevez.",
+    "answer": "Rosetti",
+    "variants": [
+      "Roberto Rosetti"
+    ],
+    "cat": "arbitro",
+    "epoca": null,
+    "ita": true,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale Euro 2008 Spagna-Germania a Vienna arbitrata da Rosetti; Argentina-Messico 3-1 del 2010 con gol di Tevez in fuorigioco)",
+    "alternative": [
+      "Rizzoli (già usato): diresse la finale mondiale 2014, non questa"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club austriaco che perse due finali di Coppa delle Coppe: nel 1985 con l'Everton e nel 1996 con il Paris Saint-Germain.",
+    "answer": "Rapid Vienna",
+    "variants": [
+      "Rapid Wien",
+      "SK Rapid Wien",
+      "SK Rapid",
+      "Rapid"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (finale CWC 1985 Everton-Rapid 3-1 a Rotterdam; finale 1996 Paris SG-Rapid 1-0 a Bruxelles)",
+    "alternative": [
+      "Rapid Bucarest: club romeno, non austriaco"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club norvegese di Trondheim che vinse tredici campionati consecutivi tra il 1992 e il 2004 e nel dicembre 1996 espugnò San Siro battendo 2-1 il Milan in Champions League.",
+    "answer": "Rosenborg",
+    "variants": [
+      "Rosenborg BK",
+      "RBK"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e rbkweb.no / en.wikipedia.org (13 titoli norvegesi consecutivi 1992-2004; Milan-Rosenborg 1-2 del 4 dicembre 1996, Champions League 1996-97)",
+    "alternative": [
+      "Rosenborg è l'unico club norvegese con la R con quel record"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club di Avellaneda che nel 1967 vinse la Coppa Libertadores e poi la Coppa Intercontinentale, battendo il Celtic nello spareggio di Montevideo.",
+    "answer": "Racing Club",
+    "variants": [
+      "Racing",
+      "La Academia"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (Libertadores 1967 vinta sul Nacional; Intercontinentale 1967 contro il Celtic, spareggio a Montevideo)",
+    "alternative": [
+      "Rosario Central: club argentino con la R, mai vincitore dell'Intercontinentale"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista brasiliano, fratello minore di Sócrates, vincitore con il San Paolo delle Libertadores 1992 e 1993 e dal 1993 al 1998 al Paris Saint-Germain.",
+    "answer": "Raí",
+    "variants": [
+      "Raí Souza Vieira de Oliveira"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e goal.com (San Paolo dal 1987, Libertadores 1992 e 1993; Paris Saint-Germain dal 1993, ritorno a San Paolo nel maggio 1998; fratello di Sócrates)",
+    "alternative": [
+      "Rivaldo e Romário: brasiliani con la R ma non fratelli di Sócrates"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club russo, campione di Russia nel 2008, che nell'ottobre 2009 espugnò il Camp Nou battendo 2-1 il Barcellona in Champions League.",
+    "answer": "Rubin Kazan",
+    "variants": [
+      "Rubin",
+      "FK Rubin"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Barcellona-Rubin Kazan 1-2 del 20 ottobre 2009, gruppo F; Rubin campione di Russia nel 2008, primo titolo, e di nuovo nel 2009)",
+    "alternative": [
+      "Rostov e Rotor: altri club russi con la R, ma la vittoria al Camp Nou del 2009 è del Rubin"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio di Solna, vicino a Stoccolma, che ospitò la finale dei Mondiali del 1958, vinta 5-2 dal Brasile sulla Svezia.",
+    "answer": "Råsunda",
+    "variants": [
+      "Råsundastadion",
+      "Råsunda Stadium",
+      "Råsunda Fotbollstadion"
+    ],
+    "cat": "stadio",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (finale 29 giugno 1958 al Råsunda, Brasile-Svezia 5-2; stadio nazionale svedese di Solna, demolito nel 2013)",
+    "alternative": [
+      "Rose Bowl (già usato): stadio americano della finale 1994"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio andaluso che ospitò la semifinale dei Mondiali 1982 tra Francia e Germania Ovest (3-3) e la finale di Coppa dei Campioni 1986, vinta ai rigori dalla Steaua sul Barcellona.",
+    "answer": "Ramón Sánchez-Pizjuán",
+    "variants": [
+      "Sánchez-Pizjuán",
+      "Estadio Ramón Sánchez-Pizjuán",
+      "Pizjuán"
+    ],
+    "cat": "stadio",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e sevillafc.es (semifinale Germania Ovest-Francia 3-3, 8 luglio 1982, ai rigori 5-4; finale Coppa dei Campioni 1986 Steaua-Barcellona 0-0, 2-0 ai rigori)",
+    "alternative": [
+      "Riazor: stadio di La Coruña, non ospitò quelle partite"
+    ]
+  },
+  {
+    "letter": "R",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista ceco cresciuto nello Sparta Praga, campione di Germania con il Borussia Dortmund nel 2002 e dal 2006 all'Arsenal.",
+    "answer": "Rosický",
+    "variants": [
+      "Tomáš Rosický"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e arsenal.com (Sparta Praga, Dortmund dal 2001, Bundesliga 2002, Arsenal dal 2006)",
+    "alternative": [
+      "Rooney (già usato): inglese",
+      "Rummenigge (già usato): tedesco"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Trequartista montenegrino detto «il Genio», dalla Stella Rossa al Milan, autore del pallonetto al portiere del Barcellona nella finale di Champions League 1994 ad Atene.",
+    "answer": "Savićević",
+    "variants": [
+      "Dejan Savićević"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e acmilan.com (Milan-Barcellona 4-0, 18 maggio 1994 ad Atene, pallonetto di Savićević su Zubizarreta; arrivato al Milan dalla Stella Rossa nel 1992)",
+    "alternative": [
+      "Stojković (riserva): giocò alla Stella Rossa ma mai al Milan"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante croato, capocannoniere dei Mondiali 1998 con la Croazia terza classificata; dopo il Real Madrid giocò anche con Arsenal e West Ham.",
+    "answer": "Šuker",
+    "variants": [
+      "Davor Šuker"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (capocannoniere Mondiali 1998 con sei gol, Croazia terza; Sevilla, Real Madrid dal 1996, Arsenal dal 1999, West Ham)",
+    "alternative": [
+      "Stojković: serbo, centrocampista"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Fuoriclasse uruguaiano che nel 1950 segnò il pareggio contro il Brasile al Maracanã e dal 1954 giocò nel Milan.",
+    "answer": "Schiaffino",
+    "variants": [
+      "Juan Schiaffino",
+      "Juan Alberto Schiaffino"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (gol del pareggio in Uruguay-Brasile 2-1 del 1950; trasferimento al Milan nel 1954)",
+    "alternative": [
+      "Ghiggia (G): segnò il gol decisivo, non il pareggio",
+      "Friaça (F): segnò per il Brasile"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club genovese che nel 1990 vinse a Göteborg la Coppa delle Coppe, battendo 2-0 l'Anderlecht con una doppietta di Vialli ai supplementari, e nel 1992 perse la finale di Coppa dei Campioni a Wembley.",
+    "answer": "Sampdoria",
+    "variants": [
+      "UC Sampdoria",
+      "Samp"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e beinsports.com / uefa.com (finale CWC 9 maggio 1990 a Göteborg, Sampdoria-Anderlecht 2-0 ai supplementari, doppietta di Vialli; finale Coppa dei Campioni 20 maggio 1992 a Wembley, Barcellona-Sampdoria 1-0 ai supplementari)",
+    "alternative": [
+      "Genoa: altro club genovese, ma inizia con la G"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Presidente del Real Madrid dal 1995 al 2000, sotto cui arrivarono la Settima (1998) e l'Ottava (2000) Coppa dei Campioni; perse poi le elezioni contro il suo successore.",
+    "answer": "Sanz",
+    "variants": [
+      "Lorenzo Sanz"
+    ],
+    "cat": "dirigente",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: realmadrid.com e en.wikipedia.org (presidente dal novembre 1995 al luglio 2000; finali di Champions 1998 contro la Juventus e 2000 a Parigi; sconfitto alle elezioni del 2000)",
+    "alternative": [
+      "Santiago Bernabéu (già usato): presidente dal 1943 al 1978"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club inglese che nel 1973, da squadra di Seconda Divisione allenata da Bob Stokoe, vinse la FA Cup battendo 1-0 il Leeds con gol di Porterfield.",
+    "answer": "Sunderland",
+    "variants": [
+      "Sunderland AFC"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: safc.com e thefa.com (finale FA Cup 5 maggio 1973, Sunderland-Leeds 1-0, gol di Ian Porterfield, Second Division, Bob Stokoe)",
+    "alternative": [
+      "Southampton (nel lotto): vinse nel 1976 sul Manchester United"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club inglese che nel 1976, da squadra di Seconda Divisione, vinse la FA Cup battendo 1-0 il Manchester United con gol di Bobby Stokes.",
+    "answer": "Southampton",
+    "variants": [
+      "Southampton FC",
+      "Saints"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e southamptonfc.com (finale FA Cup 1 maggio 1976, Southampton-Manchester United 1-0, gol di Bobby Stokes, club di Second Division)",
+    "alternative": [
+      "Sunderland (nel lotto): vinse nel 1973 sul Leeds"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club belga allenato da Raymond Goethals che nel 1982 perse al Camp Nou la finale di Coppa delle Coppe contro il Barcellona (1-2).",
+    "answer": "Standard Liegi",
+    "variants": [
+      "Standard Liège",
+      "Standard de Liège",
+      "Standard",
+      "Standard Luik"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: uefa.com e rtbf.be (finale CWC 12 maggio 1982 al Camp Nou, Barcellona-Standard 2-1; Standard di Raymond Goethals)",
+    "alternative": [
+      "Anderlecht (già usato): club belga ma iniziale A"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club portoghese che nel 1964 vinse la Coppa delle Coppe battendo l'MTK Budapest nella ripetizione della finale ad Anversa, con un gol di Morais direttamente da calcio d'angolo.",
+    "answer": "Sporting Lisbona",
+    "variants": [
+      "Sporting CP",
+      "Sporting Lisbon",
+      "Sporting Clube de Portugal",
+      "Sporting"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale CWC 1964 a Bruxelles 3-3, ripetizione ad Anversa 15 maggio 1964 vinta 1-0 con gol di Morais da calcio d'angolo diretto)",
+    "alternative": [
+      "Sporting Braga: portoghese ma non vincitore della Coppa delle Coppe",
+      "Sporting Gijón: club spagnolo"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club francese che perse la finale di Coppa dei Campioni 1976 contro il Bayern a Hampden Park (0-1, gol di Roth), ricordata per i «pali quadrati».",
+    "answer": "Saint-Étienne",
+    "variants": [
+      "AS Saint-Étienne",
+      "ASSE"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: uefa.com e scottishfa.co.uk (finale 12 maggio 1976 a Glasgow, Bayern-Saint-Étienne 1-0, gol di Franz Roth; i «poteaux carrés» di Hampden)",
+    "alternative": [
+      "Strasburgo: club francese con la S, mai finalista di Coppa dei Campioni"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club tedesco che nel 2007, allenato da Armin Veh, vinse la Bundesliga all'ultima giornata battendo 2-1 l'Energie Cottbus, primo titolo dal 1992.",
+    "answer": "Stoccarda",
+    "variants": [
+      "VfB Stuttgart",
+      "Stuttgart",
+      "VfB",
+      "Vfb Stoccarda"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e dfb.de (Bundesliga 2006-07 vinta all'ultima giornata, Stoccarda-Energie Cottbus 2-1 il 19 maggio 2007, primo titolo dal 1992; allenatore Armin Veh)",
+    "alternative": [
+      "Schalke 04 (già usato): fu il rivale secondo in classifica nel 2007"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Storico stadio di Barcellona, casa dell'Espanyol fino al 1997, dove nel 1982 l'Italia batté il Brasile 3-2 nel secondo girone dei Mondiali.",
+    "answer": "Sarrià",
+    "variants": [
+      "Estadi de Sarrià",
+      "Estadio de Sarriá"
+    ],
+    "cat": "stadio",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e enciclopedia.cat (Italia-Brasile 3-2 del 5 luglio 1982 al Sarrià; stadio dell'Espanyol, ultima partita nel giugno 1997 e demolizione nel 1997)",
+    "alternative": [
+      "San Siro: stadio milanese, non in Spagna"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale europea che si qualificò all'Europeo 2000 e al Mondiale 2002 con Srečko Katanec e nel 2010 vinse 1-0 con l'Algeria.",
+    "answer": "Slovenia",
+    "variants": [
+      "Slovenija"
+    ],
+    "cat": "nazionale",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (primo grande torneo l'Europeo 2000 con Katanec, Mondiale 2002; Mondiale 2010 Slovenia-Algeria 1-0, gol di Koren)",
+    "alternative": [
+      "Slovacchia: altra nazionale con la S al Mondiale 2010, ma senza Katanec né l'Europeo 2000"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Arbitro ungherese della finale dei Mondiali 1994 tra Brasile e Italia e di quella di Champions League 1997 tra Borussia Dortmund e Juventus.",
+    "answer": "Sándor Puhl",
+    "variants": [
+      "Puhl"
+    ],
+    "cat": "arbitro",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (arbitro della finale Mondiali 1994 Brasile-Italia al Rose Bowl e della finale Champions League 1997 Dortmund-Juventus)",
+    "alternative": [
+      "Szolnoki, Salomir: non diressero queste due finali"
+    ]
+  },
+  {
+    "letter": "S",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Fantasista serbo che giocò per Stella Rossa, Marsiglia, Verona e Nagoya Grampus, dove nel 1995 fu eletto MVP della J.League.",
+    "answer": "Stojković",
+    "variants": [
+      "Dragan Stojković",
+      "Piksi"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e jleague.jp (Stella Rossa 1986-90, Marsiglia dal 1990, Verona dal 1991, Nagoya Grampus dal 1994, MVP J.League 1995)",
+    "alternative": [
+      "Savićević: dalla Stella Rossa al Milan, non in Giappone"
+    ]
+  }
+]

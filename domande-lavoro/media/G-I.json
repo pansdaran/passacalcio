@@ -1,0 +1,344 @@
+[
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Fuoriclasse olandese dai dreadlock, passato nel 1987 al Milan per una cifra record, Pallone d'Oro in quell'anno e capitano dell'Olanda campione d'Europa nel 1988.",
+    "answer": "Gullit",
+    "variants": ["Ruud Gullit"],
+    "cat": "giocatore", "epoca": 1980, "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Pallone d'Oro 1987 consegnato il 29/12/1987; capitano dell'Olanda campione d'Europa 1988; trasferimento dal PSV al Milan nel 1987 per cifra record)",
+    "alternative": ["Gascoigne e Garrincha: non vinsero il Pallone d'Oro nel 1987","Gerrard: inglese, mai Pallone d'Oro"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Centrocampista inglese in lacrime a Italia '90: ammonito nella semifinale con la Germania Ovest, sapeva che avrebbe saltato l'eventuale finale.",
+    "answer": "Gascoigne",
+    "variants": ["Paul Gascoigne","Gazza"],
+    "cat": "giocatore", "epoca": 1990, "ita": false,
+    "verifica": "web: fifa.com e skysports.com (semifinale Germania Ovest-Inghilterra a Torino: ammonizione ai supplementari per un fallo su Berthold; già ammonito contro il Belgio, avrebbe saltato la finale; scoppiò in lacrime)",
+    "alternative": ["Gerrard: inglese ma di un'altra epoca, mai in lacrime a Italia '90","Gentile e Grosso: italiani, non in semifinale con la Germania Ovest nel 1990"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Ala brasiliana dalle gambe storte, il cui soprannome è quello di un piccolo uccello: nel Mondiale 1962, con Pelé fermo per infortunio, fu il miglior giocatore del torneo.",
+    "answer": "Garrincha",
+    "variants": ["Mané Garrincha","Manuel Francisco dos Santos"],
+    "cat": "giocatore", "epoca": 1960, "ita": false,
+    "verifica": "web: en.wikipedia.org e aljazeera.com (soprannome «piccolo uccello/scricciolo» dato dalla sorella, «angelo dalle gambe storte»; Mondiale 1962: Pelé infortunato alla seconda partita, Garrincha Pallone d'oro del torneo)",
+    "alternative": ["Gerson: brasiliano del 1970, nessuna gamba storta né soprannome da uccello","Gullit e Gascoigne: europei, mai in Brasile 1962"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Centrocampista tedesco che nel 2014, subentrato dalla panchina a un celebre bomber, segnò ai supplementari l'unico gol della finale mondiale con l'Argentina.",
+    "answer": "Götze",
+    "variants": ["Mario Götze","Goetze","Mario Goetze"],
+    "cat": "giocatore", "epoca": 2010, "ita": false,
+    "verifica": "web: thefa.com e uefa.com (13/7/2014 Germania-Argentina 1-0 ai supplementari, gol di Götze subentrato a Klose su cross di Schürrle; minuto 113' per la maggioranza delle fonti, 112' per cbc.ca: minuto non usato nella definizione)",
+    "alternative": ["Gündoğan e Griezmann: giocatori con la G ma non autori del gol decisivo della finale 2014","Gomez: mai decisivo in una finale mondiale"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Difensore azzurro celebre per le marcature a uomo su Maradona e sulla stella del Brasile nel Mondiale 1982, nelle partite decisive del secondo turno.",
+    "answer": "Gentile",
+    "variants": ["Claudio Gentile"],
+    "cat": "giocatore", "epoca": 1980, "ita": true,
+    "verifica": "web: inside.fifa.com e en.wikipedia.org (Italia-Argentina 2-1 del 29/6/1982 a Barcellona: Gentile su Maradona; Italia-Brasile 3-2 del 5/7/1982: Gentile su Zico, ammonito e squalificato per la semifinale)",
+    "alternative": ["Gattuso: centrocampista, non c'era nel 1982","Graziani e Giresse: giocatori del 1982 ma non marcatori di Maradona e Zico"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Terzino azzurro che ai Mondiali 2006 sbloccò ai supplementari la semifinale con la Germania e nella finale con la Francia segnò il rigore decisivo.",
+    "answer": "Grosso",
+    "variants": ["Fabio Grosso"],
+    "cat": "giocatore", "epoca": 2000, "ita": true,
+    "verifica": "web: inside.fifa.com e fourfourtwo.com (4/7/2006 Dortmund, Germania-Italia 0-2 ai supplementari, gol di Grosso e Del Piero; 9/7/2006 finale vinta ai rigori 5-3, Grosso quinto rigorista e decisivo; il minuto del gol (118' per una pagina FIFA, 119' per la maggior parte delle fonti) non è usato nella definizione)",
+    "alternative": ["Gattuso e Gilardino: azzurri campioni 2006 ma non autori di quei gol","Gentile: azzurro del 1982"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Club di Istanbul che nel 2000 vinse ai rigori la finale di Coppa UEFA contro l'Arsenal, primo club turco a conquistare un trofeo europeo, e in agosto la Supercoppa UEFA contro il Real Madrid.",
+    "answer": "Galatasaray",
+    "variants": ["Galatasaray SK","Gala","Cimbom"],
+    "cat": "club", "epoca": 2000, "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (17/5/2000 Parken di Copenaghen: Galatasaray-Arsenal 0-0 ai supplementari, 4-1 ai rigori, primo trofeo UEFA per un club turco; 25/8/2000 Supercoppa a Monaco: Real Madrid-Galatasaray 1-2 ai supplementari, golden goal di Jardel)",
+    "alternative": ["Gaziantep e Göztepe: club turchi senza trofei europei","Genk e Getafe: non turchi"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Club brasiliano del Rio Grande do Sul che nel 1983 vinse a Tokyo il titolo mondiale per club, battendo 2-1 ai supplementari i campioni d'Europa tedeschi con una doppietta di Renato Gaúcho.",
+    "answer": "Grêmio",
+    "variants": ["Grêmio FBPA"],
+    "cat": "club", "epoca": 1980, "ita": false,
+    "verifica": "web: rsssf.org e en.wikipedia.org (11/12/1983 a Tokyo, Hamburger SV-Grêmio 1-2 ai supplementari, entrambi i gol di Renato Gaúcho; conferma anche gremio.net)",
+    "alternative": ["Guarani, Gimnasia e Godoy Cruz: club sudamericani mai vincitori della Coppa Intercontinentale","Gamba Osaka: giapponese"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Nazionale africana eliminata ai rigori nei quarti del Mondiale 2010 da una squadra sudamericana, dopo il rigore di Gyan sulla traversa allo scadere dei supplementari, concesso per un fallo di mano sulla linea.",
+    "answer": "Ghana",
+    "variants": ["Black Stars"],
+    "cat": "nazionale", "epoca": 2010, "ita": false,
+    "verifica": "web: foxsports.com e 11v11.com (2/7/2010 Uruguay-Ghana 1-1 ai supplementari; Suárez espulso per il tocco di mano sulla linea; Gyan colpì la traversa; Uruguay vincente 4-2 ai rigori; conferme anche da africa.espn.com e fourfourtwo.com)",
+    "alternative": ["Gabon e Guinea: nazionali africane mai ai quarti di un Mondiale","Germania e Grecia: non affrontarono l'Uruguay nei quarti 2010"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Minuto centrocampista francese, uno dei quattro del «quadrato magico» campione d'Europa nel 1984; nel 1982 segnò ai supplementari nella semifinale mondiale con la Germania Ovest.",
+    "answer": "Giresse",
+    "variants": ["Alain Giresse"],
+    "cat": "giocatore", "epoca": 1980, "ita": false,
+    "verifica": "web: thesefootballtimes.co e en.wikipedia.org (Platini-Giresse-Tigana-Fernández «carré magique» dell'Europeo 1984; 8/7/1982 a Siviglia Germania Ovest-Francia 3-3 dopo i supplementari, 5-4 ai rigori, gol di Giresse al 98' per il 3-1; conferma 11v11.com)",
+    "alternative": ["Genghini: centrocampista francese del Mondiale 1982 ma non del quartetto campione d'Europa 1984","Gullit: olandese, non in quel quartetto"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Allenatore catalano che nel 2009 guidò il Barcellona a sei trofei in un anno solare, primo club a riuscirci, dopo il triplete della stagione d'esordio.",
+    "answer": "Guardiola",
+    "variants": ["Pep Guardiola","Josep Guardiola","Pep"],
+    "cat": "allenatore", "epoca": 2000, "ita": false,
+    "verifica": "web: fcbarcelona.com e espn.com (2008-09 triplete Liga-Coppa del Re-Champions; Supercoppa di Spagna, Supercoppa UEFA e Mondiale per club a inizio 2009-10: «prima squadra a vincere sei trofei in un anno solare»; conferma uefa.com)",
+    "alternative": ["Gasperini e Guttmann: allenatori con la G ma senza sei trofei in un anno","Flick: il Bayern 2020 vinse sei trofei ma non in un solo anno solare e non è con la G"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Storico stadio inglese, casa dal 1892 di un club che lo lasciò nel 2025 dopo 133 anni; ai Mondiali 1966 ospitò il 5-3 dei quarti in cui un fuoriclasse portoghese segnò quattro gol alla Corea del Nord.",
+    "answer": "Goodison Park",
+    "variants": ["Goodison"],
+    "cat": "stadio", "epoca": null, "ita": false,
+    "verifica": "web: aljazeera.com e skysports.com (Goodison Park casa dell'Everton dal 1892; ultima partita maschile il 18/5/2025 contro il Southampton, dopo 133 anni; trasferimento nel nuovo stadio nel 2025-26); espn.com e guinnessworldrecords.com (quarti 1966 Portogallo-Corea del Nord 5-3 a Goodison Park, quattro gol di Eusébio)",
+    "alternative": ["Giuseppe Meazza e Gerland: stadi con la G ma non a Liverpool","Anfield: altro stadio di Liverpool, già nel gioco con la A"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Conflitto armato del luglio 1969 tra due Stati centroamericani, scoppiato poche settimane dopo gli incidenti per le partite di qualificazione ai Mondiali 1970 e durato solo pochi giorni.",
+    "answer": "Guerra del calcio",
+    "variants": ["Guerra del football","Guerra del fútbol","Football War","Soccer War","Guerra delle cento ore","Guerra de las cien horas"],
+    "cat": "curiosita", "epoca": 1960, "ita": false,
+    "verifica": "web: en.wikipedia.org e blog.nationalarchives.gov.uk (8/6/1969 Honduras-El Salvador 1-0 con disordini; spareggio a Città del Messico il 26/6/1969, El Salvador 3-2; il 14/7/1969 El Salvador invade l'Honduras; «guerra delle 100 ore»; cause profonde anche agrarie e migratorie, quindi la definizione non dice che il calcio ne fu l'unica causa)",
+    "alternative": ["Guerra dei Cento Anni e Guerra fredda: non legate al calcio"]
+  },
+  {
+    "letter": "G", "type": "inizia", "level": "media",
+    "definition": "Arbitro inglese che ai Mondiali 2006, in Croazia-Australia a Stoccarda, mostrò tre ammonizioni allo stesso giocatore prima di espellerlo.",
+    "answer": "Graham Poll",
+    "variants": ["Poll"],
+    "cat": "arbitro", "epoca": 2000, "ita": false,
+    "verifica": "web: rte.ie e en.wikipedia.org (22/6/2006 Stoccarda, Croazia-Australia 2-2: Poll ammonì Šimunić tre volte prima dell'espulsione; dawn.com: primo caso nella storia dei Mondiali; Poll escluso dal resto del torneo; minuti delle ammonizioni discordanti tra le fonti e non usati)",
+    "alternative": ["Gonella: arbitro italiano con la G, finale 1978, nessun triplo cartellino","Gamba e altri: nessun arbitro con la G è legato a quella partita"]
+  },
+  {
+    "letter": "H", "type": "inizia", "level": "media",
+    "definition": "Attaccante inglese che nella finale del Mondiale 1966 con la Germania Ovest firmò la prima tripletta mai realizzata in una finale, compreso il discusso 3-2 con la palla caduta dalla traversa sulla linea.",
+    "answer": "Hurst",
+    "variants": ["Geoff Hurst","Geoffrey Hurst"],
+    "cat": "giocatore", "epoca": 1960, "ita": false,
+    "verifica": "web: en.wikipedia.org e espn.com (30/7/1966 Wembley, Inghilterra-Germania Ovest 4-2 dopo i supplementari; Hurst primo a segnare tre gol in una finale mondiale, poi eguagliato da Mbappé nel 2022 (per questo «prima» e non «unica»); il 3-2 convalidato dal guardalinee Bahramov dopo la traversa)",
+    "alternative": ["Hagi, Hierro, Hazard e Higuaín: giocatori con la H già nel gioco e non protagonisti della finale 1966","Haller: segnò per la Germania Ovest nel 1966 ma non una tripletta"]
+  },
+  {
+    "letter": "H", "type": "inizia", "level": "media",
+    "definition": "Allenatore tedesco che vinse la Champions League con il Real Madrid nel 1998 e, quindici anni dopo, con un club bavarese nel 2013, a coronamento di un triplete.",
+    "answer": "Heynckes",
+    "variants": ["Jupp Heynckes","Josef Heynckes"],
+    "cat": "allenatore", "epoca": null, "ita": false,
+    "verifica": "web: uefa.com e espn.com (Real Madrid-Juventus 1-0 nella finale 1998 ad Amsterdam; Bayern-Dortmund 2-1 a Wembley 2013 più Bundesliga e Coppa di Germania; UEFA: intervallo di 15 anni tra le due vittorie)",
+    "alternative": ["Hiddink: olandese, mai vincitore della Champions League","Hitzfeld: tedesco con due Champions (Dortmund 1997, Bayern 2001), non con Real Madrid e Bayern 2013"]
+  },
+  {
+    "letter": "H", "type": "inizia", "level": "media",
+    "definition": "Attaccante francese campione del mondo nel 1998 e d'Europa nel 2000, il cui tocco di mano nello spareggio del 2009 con l'Irlanda portò al gol di Gallas che qualificò la Francia ai Mondiali 2010.",
+    "answer": "Henry",
+    "variants": ["Thierry Henry"],
+    "cat": "giocatore", "epoca": 2000, "ita": false,
+    "verifica": "web: espn.com e rte.ie (18/11/2009 Stade de France, Francia-Irlanda 1-1 ai supplementari, 2-1 complessivo: Henry controlla il pallone con la mano e crossa per Gallas; Hansson non vide il fallo; minuto 103' o 104' secondo le fonti, non usato)",
+    "alternative": ["Hazard e Higuaín: attaccanti con la H già nel gioco, senza legami con quello spareggio","Hamsik: slovacco"]
+  },
+  {
+    "letter": "H", "type": "inizia", "level": "media",
+    "definition": "Storico stadio del nord di Londra, dal 1913 al 2006 casa dei «Gunners», con le celebri tribune in stile art déco e i «Marble Halls».",
+    "answer": "Highbury",
+    "variants": ["Highbury Stadium","Arsenal Stadium"],
+    "cat": "stadio", "epoca": null, "ita": false,
+    "verifica": "web: en.wikipedia.org e arsenal.com (usato dall'Arsenal dal 6/9/1913 al 7/5/2006; tribune Ovest ed Est in stile art déco, la Est con i Marble Halls, monumento Grade II)",
+    "alternative": ["Hampden: stadio scozzese (già nel gioco)","Heysel: stadio di Bruxelles, non londinese"]
+  },
+  {
+    "letter": "H", "type": "inizia", "level": "media",
+    "definition": "Stadio di Bruxelles dove il 29 maggio 1985, prima della finale di Coppa dei Campioni, morirono 39 persone, in maggioranza tifosi della Juventus; fu demolito nel 1994.",
+    "answer": "Heysel",
+    "variants": ["Stadio Heysel","Heysel Stadium","Stade du Heysel"],
+    "cat": "stadio", "epoca": 1980, "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (29/5/1985 finale Juventus-Liverpool 1-0 al Heysel: 39 morti, in maggioranza tifosi bianconeri; stadio demolito nel 1994 e sostituito dal Re Baldovino)",
+    "alternative": ["Hampden e Highbury: stadi britannici, nessuna tragedia in una finale europea","Hillsborough: tragedia del 1989 a Sheffield, in semifinale di FA Cup"]
+  },
+  {
+    "letter": "H", "type": "inizia", "level": "media",
+    "definition": "Dirigente brasiliano che nel 1974 batté il presidente uscente inglese e guidò la FIFA fino al 1998, primo non europeo a ricoprire la carica.",
+    "answer": "Havelange",
+    "variants": ["João Havelange","Jean-Marie Faustin Godefroid de Havelange"],
+    "cat": "dirigente", "epoca": null, "ita": false,
+    "verifica": "web: inside.fifa.com e en.wikipedia.org (presidente FIFA dall'8/5/1974 all'8/6/1998, eletto contro Stanley Rous, predecessore di Blatter, primo non europeo; conferma anche sbs.com.au)",
+    "alternative": ["Hoeneß: dirigente tedesco del Bayern, non presidente FIFA","Infantino: altro presidente FIFA, con la I (e svizzero)"]
+  },
+  {
+    "letter": "H", "type": "inizia", "level": "media",
+    "definition": "Allenatore austriaco, primo a vincere la Coppa dei Campioni con due club diversi (olandese nel 1970, tedesco nel 1983) e finalista mondiale nel 1978; a Vienna uno stadio porta il suo nome.",
+    "answer": "Happel",
+    "variants": ["Ernst Happel"],
+    "cat": "allenatore", "epoca": null, "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (Coppa dei Campioni 1970 con il Feyenoord e 1983 con l'Amburgo, primo allenatore vincitore con due club; Intercontinentale 1970; finale Mondiale 1978 persa con l'Olanda contro l'Argentina; Prater di Vienna rinominato Ernst-Happel-Stadion dopo la morte nel 1992)",
+    "alternative": ["Heynckes: tedesco, due Champions con Real Madrid e Bayern ma non il primo e non finalista mondiale","Hiddink e Hitzfeld: non primi a vincere con due club, nessuno stadio a loro nome"]
+  },
+  {
+    "letter": "H", "type": "inizia", "level": "media",
+    "definition": "Nazionale caraibica che ai Mondiali 1974 segnò con Sanon il primo gol subìto in più di mille minuti da un celebre portiere azzurro, perdendo comunque 3-1 contro l'Italia.",
+    "answer": "Haiti",
+    "variants": [],
+    "cat": "nazionale", "epoca": 1970, "ita": true,
+    "verifica": "web: 11v11.com e plus.fifa.com (15/6/1974 a Monaco di Baviera, Italia-Haiti 3-1, gol di Sanon a inizio ripresa: 46' per fifa.com e fbref.com); irishtimes.com e rsssf.org (l'imbattibilità di Zoff in azzurro durava 1.142 minuti: cifra non usata, la definizione dice «più di mille minuti»); concacaf.com e espn.com (Haiti si è qualificata anche al Mondiale 2026: per questo la definizione non dice «unico Mondiale»)",
+    "alternative": ["Honduras: nazionale già nel gioco, non affrontò l'Italia nel 1974","Haiti è l'unica nazionale con la H che segnò all'Italia in quel Mondiale"]
+  },
+  {
+    "letter": "H", "type": "inizia", "level": "media",
+    "definition": "Centravanti norvegese che nel 2022-23, al primo anno in un club di Manchester, segnò 36 gol in Premier League, superando il precedente primato di 34 reti, e vinse il triplete.",
+    "answer": "Haaland",
+    "variants": ["Erling Haaland","Erling Braut Haaland"],
+    "cat": "giocatore", "epoca": 2020, "ita": false,
+    "verifica": "web: premierleague.com e olympics.com (2022-23: 36 gol in campionato, record per un torneo a 38 giornate, il precedente di 34 gol era di Cole e Shearer in tornei da 42; City campione d'Inghilterra, vincitore della FA Cup e della Champions League nello stesso anno: premierleague.com, thefa.com, uefa.com)",
+    "alternative": ["Hazard, Higuaín e Henry: attaccanti con la H già nel gioco o di altre epoche","Hurst: inglese del 1966"]
+  },
+  {
+    "letter": "H", "type": "inizia", "level": "media",
+    "definition": "Centravanti arretrato della nazionale dei «Magici Magiari», autore di una tripletta nel 6-3 all'Inghilterra a Wembley nel 1953, prima sconfitta casalinga degli inglesi contro una squadra continentale.",
+    "answer": "Hidegkuti",
+    "variants": ["Nándor Hidegkuti"],
+    "cat": "giocatore", "epoca": 1950, "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (25/11/1953 Wembley, Inghilterra-Ungheria 3-6, tripletta di Hidegkuti, primo successo di una squadra non britannica in Inghilterra; ruolo di centravanti arretrato; 11v11.com conferma il match; la società di club non confermata e non usata). Al confine tra Medio e Difficile",
+    "alternative": ["Hagi, Hierro e Higuaín: già nel gioco e di altre epoche","Hurst: inglese, autore di una tripletta ma nel 1966"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Attaccante piacentino del Milan, celebre per muoversi sul filo del fuorigioco, autore dei due gol nella finale di Champions League 2007 ad Atene.",
+    "answer": "Inzaghi",
+    "variants": ["Filippo Inzaghi","Pippo Inzaghi","Pippo","SuperPippo"],
+    "cat": "giocatore", "epoca": 2000, "ita": true,
+    "verifica": "web: uefa.com e en.wikipedia.org (23/5/2007 Atene, Milan-Liverpool 2-1, doppietta di Inzaghi al 45' e all'82'; Man of the Match; Piacenza noto)",
+    "alternative": ["Iniesta e Ibrahimović: stelle con la I ma non autori di quella doppietta","Insigne: azzurro di altra epoca","Simone Inzaghi: fratello allenatore, stessa risposta ma la definizione indica l'attaccante del Milan"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Centrocampista del Barcellona che nel 2010 segnò ai supplementari il gol del Mondiale alla Spagna e, tolta la maglia, mostrò una dedica a Dani Jarque, capitano dell'altro club di Barcellona.",
+    "answer": "Iniesta",
+    "variants": ["Andrés Iniesta"],
+    "cat": "giocatore", "epoca": 2010, "ita": false,
+    "verifica": "web: foxsports.com e fourfourtwo.com (11/7/2010 Soccer City, gol di Iniesta al 116' nella finale con l'Olanda; sotto la maglia la scritta «Dani Jarque siempre con nosotros»; Jarque, capitano dell'Espanyol, morto ad agosto 2009; ammonito per essersi tolto la maglia)",
+    "alternative": ["Inzaghi e Ibrahimović: stelle con la I, mai in quel gol mondiale","Ivanovic: serbo, difensore"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Club del capoluogo lombardo che il 22 maggio 2010 vinse a Madrid la finale di Champions League contro i bavaresi, 2-0 con una doppietta di Milito, completando il primo triplete di un club italiano.",
+    "answer": "Inter",
+    "variants": ["Internazionale","FC Internazionale","Inter Milano","Internazionale Milano","Nerazzurri"],
+    "cat": "club", "epoca": 2010, "ita": true,
+    "verifica": "web: uefa.com e en.wikipedia.org (22/5/2010 finale al Santiago Bernabéu, Bayern-Inter 0-2, Milito al 34' e al 70'; scudetto e Coppa Italia già vinti: primo triplete di un club italiano); cbssports.com e aljazeera.com concordano",
+    "alternative": ["Inter Turku: club finlandese già nel gioco, la definizione indica il club milanese","Ipswich Town: inglese, mai in una finale di Champions League","Independiente: argentino"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Club argentino di Avellaneda detto «Rey de Copas», sette volte campione del torneo sudamericano per club, che nel 1973 batté 1-0 la Juventus a Roma nella sfida mondiale tra club europei e sudamericani.",
+    "answer": "Independiente",
+    "variants": ["Club Atlético Independiente","CA Independiente","Rojos","Diablos Rojos"],
+    "cat": "club", "epoca": 1970, "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (sette Libertadores, la settima nel 1984; 28/11/1973 Roma, Juventus-Independiente 0-1 con gol di Bochini, la Juventus subentrata all'Ajax rinunciatario; soprannome «Rey de Copas» da elgrafico.com e topmercato.com)",
+    "alternative": ["Internacional e Inter: brasiliano e milanese, non detti «Rey de Copas»","Ipswich Town e Inter Turku: europei"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Nazionale guidata da un ct inglese campione del mondo nel 1966 che, al debutto mondiale a Italia '90, eliminò la Romania ai rigori a Genova e fu fermata ai quarti, a Roma, dall'Italia padrona di casa.",
+    "answer": "Irlanda",
+    "variants": ["Repubblica d'Irlanda","Eire","Republic of Ireland","Ireland"],
+    "cat": "nazionale", "epoca": 1990, "ita": true,
+    "verifica": "web: 11v11.com e irishtimes.com (25/6/1990 a Genova Romania-Irlanda 0-0, 4-5 ai rigori con O'Leary decisivo; 30/6/1990 a Roma Italia-Irlanda 1-0, gol di Schillaci; primo Mondiale dell'Irlanda; ct Jack Charlton)",
+    "alternative": ["Irlanda del Nord: non era a Italia '90","Islanda e Iran: nazionali con la I, mai ai quarti di un Mondiale"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Nazionale asiatica che ai Mondiali 1998 in Francia batté 2-1 gli Stati Uniti, la sua prima vittoria in una fase finale, dopo il gesto di pace dei suoi giocatori, che prima del fischio d'inizio regalarono dei fiori agli avversari.",
+    "answer": "Iran",
+    "variants": ["Persia","IR Iran"],
+    "cat": "nazionale", "epoca": 1990, "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (21/6/1998 Stade de Gerland, Iran-USA 2-1 con Estili e Mahdavikia, prima vittoria mondiale dell'Iran; i giocatori iraniani regalarono fiori agli avversari (il colore bianco delle rose non è confermato da due fonti, quindi non usato))",
+    "alternative": ["Iraq e Islanda: nazionali con la I, non affrontarono gli Stati Uniti nel 1998","Irlanda: in Europa, non al Mondiale 1998"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Dirigente svizzero che da segretario generale della UEFA fu eletto nel 2016 presidente della FIFA, dopo la caduta del predecessore travolto dallo scandalo.",
+    "answer": "Infantino",
+    "variants": ["Gianni Infantino"],
+    "cat": "dirigente", "epoca": 2010, "ita": false,
+    "verifica": "web: uefa.com e aljazeera.com (26/2/2016 Congresso straordinario di Zurigo: Infantino eletto presidente FIFA al secondo turno con 115 voti contro 88 di Salman; ex segretario generale UEFA; predecessore Blatter sospeso)",
+    "alternative": ["Ince e Inzaghi: con la I ma non dirigenti","Havelange: altro presidente FIFA, brasiliano, con la H"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Semifinale del Mondiale 1970 a Città del Messico: 1-1 dopo i novanta minuti, poi cinque gol nei supplementari; una targa fuori dallo stadio la ricorda.",
+    "answer": "Italia-Germania 4-3",
+    "variants": ["Italia Germania 4 a 3","Italia-Germania","Italia Germania Ovest","Germania-Italia 3-4","Partita del secolo","La partita del secolo"],
+    "cat": "curiosita", "epoca": 1970, "ita": true,
+    "verifica": "web: fifa.com e en.wikipedia.org (17/6/1970 Azteca, Italia-Germania Ovest 4-3 dopo i supplementari, 1-1 dopo i 90', cinque gol nei supplementari; targa fuori dall'Azteca per la «partita del secolo»; conferma 11v11.com; l'unicità dei cinque gol nei supplementari non è affermata nella definizione)",
+    "alternative": ["Italia '90: edizione del Mondiale, non una singola partita","Inghilterra-Germania Ovest 1966: finale, non semifinale, e senza la I"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Difensore della Juventus protagonista, il 26 aprile 1998 contro la squadra di Ronaldo, di un contatto in area che l'arbitro non sanzionò con il rigore, scatenando polemiche feroci.",
+    "answer": "Iuliano",
+    "variants": ["Mark Iuliano"],
+    "cat": "giocatore", "epoca": 1990, "ita": true,
+    "verifica": "web: tuttomercatoweb.com e en.wikipedia.org (26/4/1998 Juventus-Inter 1-0: contatto Iuliano-Ronaldo in area bianconera, l'arbitro Ceccarini lasciò correre; le sue dichiarazioni successive variano nel tempo e non sono usate; conferme football-italia.net e goal.com)",
+    "alternative": ["Inzaghi: attaccante, non difensore","Ince: centrocampista inglese di altra epoca"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Centravanti svedese che nel 2012, nell'amichevole inaugurale della Friends Arena con l'Inghilterra, segnò tutti e quattro i gol del 4-2, compresa una rovesciata da lontano premiata dalla FIFA come gol più bello.",
+    "answer": "Ibrahimovic",
+    "variants": ["Zlatan Ibrahimovic","Zlatan","Ibra"],
+    "cat": "giocatore", "epoca": 2010, "ita": false,
+    "verifica": "web: si.com e bleacherreport.com (14/11/2012 Svezia-Inghilterra 4-2, primo incontro alla Friends Arena, quattro gol di Ibrahimović; rovesciata da 30-40 yard secondo le fonti, distanza non usata; Puskás Award 2013 consegnato il 13/1/2014 a Zurigo)",
+    "alternative": ["Inzaghi e Iniesta: giocatori con la I, ma mai autori di quel gol","Immobile e Insigne: azzurri, non svedesi"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Nazionale asiatica che nel 2007, in un torneo ospitato da quattro Paesi, vinse per la prima volta la Coppa d'Asia battendo 1-0 in finale una squadra già tre volte campione.",
+    "answer": "Iraq",
+    "variants": ["Irak"],
+    "cat": "nazionale", "epoca": 2000, "ita": false,
+    "verifica": "web: aljazeera.com e en.wikipedia.org (29/7/2007 Giacarta, Iraq-Arabia Saudita 1-0, colpo di testa di Younis Mahmoud, 73' per Wikipedia e 71' per ESPN: minuto non usato; primo titolo asiatico; torneo ospitato da Indonesia, Malesia, Thailandia e Vietnam; Arabia Saudita già tre volte campione)",
+    "alternative": ["Iran e Islanda: nazionali con la I, mai vincitrici della Coppa d'Asia nel 2007 (l'Iran ne ha vinte tre ma negli anni '60 e '70)","Irlanda: europea"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Centrocampista inglese detto «the Guv'nor», nel 1993 primo giocatore di colore a portare la fascia di capitano dell'Inghilterra; dopo il Manchester United giocò in Serie A, dal 1995 al 1997.",
+    "answer": "Ince",
+    "variants": ["Paul Ince"],
+    "cat": "giocatore", "epoca": 1990, "ita": false,
+    "verifica": "web: flashscore.com e en.wikipedia.org (9/6/1993 Inghilterra-Stati Uniti 0-2, prima volta di Ince capitano; primo capitano di colore dell'Inghilterra; dal 1995 all'Inter, finalista di Coppa UEFA 1997; soprannome «Guv'nor» da fourfourtwo.com). Al confine tra Medio e Difficile",
+    "alternative": ["Iniesta e Inzaghi: non inglesi","Ivanovic: serbo, difensore (già nel gioco)"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Attaccante napoletano che nei quarti di Euro 2020, a Monaco di Baviera, segnò con un tiro a giro dal limite dell'area il gol del 2-0 al Belgio.",
+    "answer": "Insigne",
+    "variants": ["Lorenzo Insigne"],
+    "cat": "giocatore", "epoca": 2020, "ita": true,
+    "verifica": "web: thescore.com e irishtimes.com (2/7/2021 Allianz Arena, Belgio-Italia 1-2: Barella 1-0, Insigne 2-0 con un tiro a giro dal limite, Lukaku su rigore; minuto 44' o 45' secondo le fonti, non usato); origine napoletana nota",
+    "alternative": ["Immobile: azzurro con la I ma non a segno contro il Belgio","Inzaghi e Iuliano: azzurri di altre epoche"]
+  },
+  {
+    "letter": "I", "type": "inizia", "level": "media",
+    "definition": "Organismo internazionale che modifica le Regole del Gioco: ne fanno parte le quattro federazioni britanniche e, dal 1913, la FIFA.",
+    "answer": "IFAB",
+    "variants": ["International Football Association Board","International Board"],
+    "cat": "dirigente", "epoca": null, "ita": false,
+    "verifica": "web: theifab.com e en.wikipedia.org (IFAB custode delle Regole del Gioco, composto da FA, SFA, FAW e IFA più la FIFA, entrata il 25/1/1913; la data di fondazione, 1886, è contesa da un'altra fonte (fifamuseum.com cita il 1882) e non è usata). Al confine tra Medio e Difficile",
+    "alternative": ["Infantino: dirigente con la I ma persona, non organismo","Intertoto: competizione UEFA, non un organismo regolatore"]
+  }
+]

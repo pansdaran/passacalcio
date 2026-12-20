@@ -1,0 +1,827 @@
+[
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club di Terza Divisione inglese, vincitore della Coppa del Galles, che nel 1980-81 arrivò ai quarti di Coppa delle Coppe: eliminato 3-2 nel totale dal Carl Zeiss Jena, poi finalista.",
+    "answer": "Newport County",
+    "variants": [
+      "Newport",
+      "Newport County AFC"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: rsssf.org e en.wikipedia.org (Coppa delle Coppe 1980-81: quarti Carl Zeiss Jena-Newport 2-2 e Newport-Jena 0-1, 3-2 totale; Newport qualificato come vincitore della Welsh Cup; Jena perse la finale con la Dinamo Tbilisi)",
+    "alternative": [
+      "Newcastle (già usato): mai in Coppa delle Coppe con il Jena",
+      "Norwich City (già usato): estranea alla Coppa del Galles"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club svedese in cui giocarono, prima di trasferirsi al Milan, sia Gunnar Nordahl sia Nils Liedholm.",
+    "answer": "Norrköping",
+    "variants": [
+      "IFK Norrköping"
+    ],
+    "cat": "club",
+    "epoca": 1940,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (pagine di Gunnar Nordahl e Nils Liedholm) e acmilan.com (Nordahl a Norrköping dopo il Degerfors e quattro titoli svedesi; Liedholm a Norrköping dal 1946 fino al Milan)",
+    "alternative": [
+      "IFK Göteborg (già usato): è il club di Gunnar Gren, non di Nordahl e Liedholm"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club bavarese che vinse la Bundesliga 1967-68 (il suo nono titolo tedesco) e retrocesse già nel 1968-69.",
+    "answer": "Norimberga",
+    "variants": [
+      "Nürnberg",
+      "1. FC Nürnberg",
+      "FC Nürnberg",
+      "Nuremberg",
+      "1. FC Norimberga"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Bundesliga 1967-68 e 1968-69, stagione 1968-69 del club) e bundesliga.com (campione 1968, 17º e retrocesso nel 1969, tornato in Bundesliga solo nel 1978)",
+    "alternative": [
+      "Kickers Offenbach: retrocesse nello stesso anno ma non era campione",
+      "Norwich City (già usato): inglese"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nome con cui fu conosciuto fino al 1902 un grande club inglese, fondato nel 1878 dai ferrovieri di un deposito della Lancashire and Yorkshire Railway.",
+    "answer": "Newton Heath",
+    "variants": [
+      "Newton Heath LYR",
+      "Newton Heath FC"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (History of Manchester United F.C. 1878-1945: nato nel 1878 come Newton Heath LYR, rinominato nell'aprile 1902) e manutd.com (storia del club 1878-1909)",
+    "alternative": [
+      "Newcastle (già usato): nato dalla fusione di East End e West End, non da ferrovieri",
+      "Notts County (già usato): fondato nel 1862 senza legami ferroviari"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Centrocampista tedesco che nella finale di Coppa di Germania 1973 si sostituì da solo ai supplementari e segnò il 2-1 con cui il Borussia Mönchengladbach batté il Colonia.",
+    "answer": "Netzer",
+    "variants": [
+      "Günter Netzer",
+      "Guenter Netzer"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (finale DFB-Pokal 1973) e datencenter.dfb.de (Gladbach-Colonia 2-1 dopo i supplementari, Rheinstadion di Düsseldorf, 23 giugno 1973; Netzer entra ai supplementari e segna il gol decisivo)",
+    "alternative": [
+      "Neeskens, Nedved (già usati): mai in quella finale",
+      "Neuville: non giocava negli anni Settanta"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Terzino sinistro brasiliano detto «l'Enciclopedia del calcio»: giocò tutta la carriera nel Botafogo e fu campione del mondo nel 1958 e nel 1962.",
+    "answer": "Nilton Santos",
+    "variants": [
+      "Nilton",
+      "Nilton Reis dos Santos"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e cbf.com.br (Botafogo unico club professionistico, 1948-1964; Mondiali 1958 e 1962; soprannome «A Enciclopédia do Futebol»)",
+    "alternative": [
+      "Djalma Santos: altro terzino campione nel 1958 e 1962, ma inizia con D e giocò in più club"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Impianto di Stoccarda sede della finale di Coppa dei Campioni 1959 (Real Madrid-Reims), della semifinale dell'Europeo 1988 URSS-Italia e della finale di Coppa dei Campioni 1988 (PSV-Benfica ai rigori).",
+    "answer": "Neckarstadion",
+    "variants": [
+      "Gottlieb-Daimler-Stadion",
+      "Mercedes-Benz Arena",
+      "MHP Arena"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (MHPArena) e uefa.com / datencenter.dfb.de (finale 1959 Real Madrid-Reims 2-0 al Neckarstadion; semifinale Euro 1988 URSS-Italia 2-0 il 22/6/1988; finale 25/5/1988 PSV-Benfica 6-5 ai rigori)",
+    "alternative": [
+      "Nya Ullevi: stadio di Göteborg, mai sede di quelle finali",
+      "Népstadion: Budapest"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Grande impianto di Budapest, inaugurato nel 1953, dove il 23 maggio 1954 l'Ungheria batté l'Inghilterra 7-1.",
+    "answer": "Népstadion",
+    "variants": [
+      "Nepstadium",
+      "Puskás Ferenc Stadion",
+      "Ferenc Puskás Stadium"
+    ],
+    "cat": "stadio",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Hungary v England 1954: 7-1 al Népstadion di Budapest il 23 maggio 1954) e uefa.com (stadio inaugurato il 20 agosto 1953)",
+    "alternative": [
+      "Neckarstadion: Stoccarda, mai sede di Ungheria-Inghilterra"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Campionato professionistico nordamericano nato nel 1968 dalla fusione di due leghe e interrotto nel 1985, dopo la stagione 1984 vinta dal Chicago Sting.",
+    "answer": "NASL",
+    "variants": [
+      "North American Soccer League"
+    ],
+    "cat": "competizione",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1984 NASL season: Chicago Sting campione, lega sospesa nel marzo 1985) e soccerhistoryusa.org (fusione USA e NPSL nel dicembre 1967, avvio 1968; Chicago batte Toronto nella serie finale 1984)",
+    "alternative": [
+      "MLS: nata nel 1996, non nel 1968",
+      "NPSL: una delle due leghe confluite nella NASL"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club della capitale azera che nel 2012-13 fu il primo del suo Paese a raggiungere la fase a gironi di una competizione UEFA, l'Europa League, in un gruppo con Inter e Partizan.",
+    "answer": "Neftçi",
+    "variants": [
+      "Neftchi",
+      "Neftchi Baku",
+      "Neftçi Baku",
+      "Neftçi PFK"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Neftçi PFK in European football: spareggio vinto sull'APOEL 4-2, gironi 2012-13 con Inter e Partizan) e uefa.com (Azerbaijani football's finest hours)",
+    "alternative": [
+      "Qarabağ (già usato): arrivò ai gironi nel 2014-15, dopo il Neftçi"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club inglese che con Dave Bowen salì dalla quarta alla prima divisione in cinque stagioni, nel 1965-66, restandoci una sola annata.",
+    "answer": "Northampton Town",
+    "variants": [
+      "Northampton",
+      "Cobblers"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Northampton Town F.C. e Dave Bowen: dalla quarta alla prima divisione, unica stagione in massima serie 1965-66, poi retrocessione) e thesefootballtimes.co (Northampton Town and the Swinging Sixties)",
+    "alternative": [
+      "Notts County, Nottingham Forest, Norwich City (già usati): nessuna scalata simile"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Centrocampista ungherese, bandiera del Ferencváros fino al 1983 e poi dell'Austria Vienna, con 70 presenze e 32 gol in nazionale tra il 1975 e il 1985.",
+    "answer": "Nyilasi",
+    "variants": [
+      "Tibor Nyilasi"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: rsssf.org (Nyilasi: goals in international matches, 70 presenze e 32 gol 1975-1985) e en.wikipedia.org (Ferencváros 1972-83, Austria Vienna dal 1983, Mondiale 1978)",
+    "alternative": [
+      "Nyers (già usato): altro ungherese, ma attaccante degli anni Quaranta e Cinquanta"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Soprannominato «il Grande Danese», dilettante danese che nel 1913 divenne il primo straniero della storia del Chelsea e vinse l'argento olimpico nel 1912.",
+    "answer": "Nils Middelboe",
+    "variants": [
+      "Middelboe"
+    ],
+    "cat": "giocatore",
+    "epoca": 1910,
+    "ita": false,
+    "verifica": "web: chelseafc.com (Stories of 120: Nils Middelboe, 'the Great Dane', arrivato nel 1913 e ufficialmente primo straniero del Chelsea, sempre dilettante) e olympedia.org (argento olimpico con la Danimarca nel 1912)",
+    "alternative": [
+      "Nakata, Nilton Santos: altri giocatori N, ma senza legami con il Chelsea"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Centrocampista giapponese che il 13 settembre 1998, all'esordio in Serie A con il Perugia, segnò due gol alla Juventus nel 3-4 finale.",
+    "answer": "Nakata",
+    "variants": [
+      "Hidetoshi Nakata"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org (doppietta all'esordio contro la Juventus, 3-4) e content.time.com (Japan's European Wonder: due gol ai campioni in carica); fbref.com (Perugia-Juventus 3-4, 13/9/1998)",
+    "alternative": [
+      "Nedved (già usato): ceco, alla Lazio e non al Perugia"
+    ]
+  },
+  {
+    "letter": "N",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club danese che nel maggio 2012 vinse il primo titolo nazionale (3-0 all'Horsens) e disputò poi i gironi di Champions League con Chelsea, Juventus e Shakhtar senza vincere una partita.",
+    "answer": "Nordsjælland",
+    "variants": [
+      "Nordsjaelland",
+      "FC Nordsjælland",
+      "FC Nordsjaelland"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com (primo titolo danese il 23 maggio 2012, 3-0 all'Horsens) e uefa.com/history (Champions League 2012-13: 6 partite, 0 vittorie, 1 pareggio, 5 sconfitte)",
+    "alternative": [
+      "Nantes, Napoli (già usati): estranei al calcio danese"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Campo da cricket del sud di Londra che ospitò la prima finale di FA Cup (1872) e Inghilterra-Scozia 4-2 del 1873, prima partita internazionale ufficiale giocata in Inghilterra.",
+    "answer": "Oval",
+    "variants": [
+      "The Oval",
+      "Kennington Oval"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: thefa.com (prima finale di FA Cup, Wanderers-Royal Engineers 1-0, Kennington Oval, 16 marzo 1872; England v Scotland, the oldest international) e en.wikipedia.org (1872-73 in English football: Inghilterra-Scozia 4-2 all'Oval l'8 marzo 1873)",
+    "alternative": [
+      "Old Trafford (già usato): Manchester",
+      "Lillie Bridge: ospitò la finale del 1873, inizia con L"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club di Belgrado di cui nel 1996 assunse la presidenza il comandante paramilitare Arkan, campione di Jugoslavia nel 1997-98: il primo titolo della sua storia.",
+    "answer": "Obilić",
+    "variants": [
+      "FK Obilić"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (FK Obilić e First League of FR Yugoslavia 1997-98: campione, Arkan presidente dal giugno 1996) e planetfootball.com (the story of a warlord and his popstar wife who led FK Obilić into Europe)",
+    "alternative": [
+      "OFK Beograd: altro club belgradese con l'iniziale O, ma privo di legami con Arkan e senza titoli in quegli anni",
+      "Partizan, Stella Rossa: club belgradesi ma con altre iniziali"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club sudafricano che nel 1995 fu il primo del suo Paese a vincere la Coppa dei Campioni d'Africa, battendo in finale l'ASEC Mimosas (3-2 nel totale).",
+    "answer": "Orlando Pirates",
+    "variants": [
+      "Pirates",
+      "Orlando Pirates FC"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1995 African Cup of Champions Clubs: Orlando Pirates-ASEC Mimosas 2-2 e 1-0, primo club sudafricano campione) e rsssf.org (African Club Competitions 1995)",
+    "alternative": [
+      "Oryx Douala: altro club con l'iniziale O, ma camerunese e non sudafricano"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club tedesco vincitore della Coppa di Germania 1970 (2-1 al Colonia ad Hannover), il cui presidente Canellas nel 1971 fece esplodere lo scandalo delle partite truccate.",
+    "answer": "Offenbach",
+    "variants": [
+      "Kickers Offenbach",
+      "Offenbacher Kickers",
+      "OFC Kickers Offenbach"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: datencenter.dfb.de (finale DFB-Pokal 1969-70, Kickers Offenbach-Colonia 2-1) e en.wikipedia.org (Horst-Gregorio Canellas, presidente dell'Offenbach, rivelò nel 1971 lo scandalo; Offenbach retrocesso nel 1971)",
+    "alternative": [
+      "Oberhausen: coinvolto nello scandalo come avversario, ma senza Coppa",
+      "Osnabrück: mai vincitore della Coppa di Germania"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante tedesco campione del mondo nel 1954 con quattro gol nel torneo: insieme al fratello capitano formò la prima coppia di fratelli a vincere un Mondiale.",
+    "answer": "Ottmar Walter",
+    "variants": [
+      "Ottmar",
+      "Walter Ottmar",
+      "Ottmar Walther"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: dfb.de (Ottmar Walter: quattro gol in cinque partite al Mondiale 1954, Kaiserslautern) e guinnessworldrecords.com (primi fratelli a vincere il Mondiale, Fritz e Ottmar Walter)",
+    "alternative": [
+      "Fritz Walter: il fratello capitano, ma inizia con F e segnò tre gol",
+      "Oliver Bierhoff, Olaf Thon: tedeschi con l'iniziale O, campioni in altre edizioni"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Arbitro spagnolo che diresse la ripetizione della finale dell'Europeo 1968 (Italia-Jugoslavia 2-0) e la finale di Coppa dei Campioni 1969 tra Milan e Ajax.",
+    "answer": "Ortiz de Mendíbil",
+    "variants": [
+      "Mendíbil",
+      "José María Ortiz de Mendíbil"
+    ],
+    "cat": "arbitro",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com (finale Euro 1968, ripetizione del 10 giugno a Roma: arbitro José María Ortiz de Mendíbil, Spagna; la prima partita fu di Dienst) e en.wikipedia.org (arbitro della finale di Coppa dei Campioni 1969 Milan-Ajax)",
+    "alternative": [
+      "Orsato, Ovrebo (già usati): arbitri di altre epoche",
+      "Dienst (già usato): arbitrò la prima partita della finale 1968, non la ripetizione"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club di Göteborg che nel 1896 vinse il primo campionato svedese (3-0 all'IS Idrottens Vänner) e si aggiudicò le prime quattro edizioni del titolo.",
+    "answer": "Örgryte",
+    "variants": [
+      "Örgryte IS"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1896 Svenska Mästerskapet: finale 8 agosto, Örgryte-Idrottens Vänner 3-0; Örgryte vinse le edizioni 1896-1899) e rsssf.org (Swedish champions: elenco dei campioni dal 1896)",
+    "alternative": [
+      "Östers (Öster): vinse il titolo solo dal 1968",
+      "Idrottens Vänner: perse la finale e inizia con I"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club di ex allievi di una celebre scuola inglese che nel 1881 vinse la FA Cup battendo 3-0 gli ex allievi di Eton e conquistò la FA Amateur Cup nel 1894 e nel 1897.",
+    "answer": "Old Carthusians",
+    "variants": [
+      "Carthusians",
+      "Old Carthusian",
+      "Old Carthusians FC"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1881 FA Cup final: Old Carthusians-Old Etonians 3-0 al Kennington Oval; Old Carthusians F.C.: FA Amateur Cup 1894 e 1897) e 11v11.com (Old Carthusians v Old Etonians, 9 aprile 1881)",
+    "alternative": [
+      "Old Etonians: perse quella finale del 1881",
+      "Oxford University: altro club con la stessa iniziale, estraneo a quella finale"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante nigeriano naturalizzato polacco nel 2000, primo giocatore di colore della nazionale della Polonia e a segno nel 3-1 agli Stati Uniti ai Mondiali 2002.",
+    "answer": "Olisadebe",
+    "variants": [
+      "Emmanuel Olisadebe",
+      "Emanuel Olisadebe"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com (Olisadebe proud to reflect on Poland success) e en.wikipedia.org (primo giocatore di colore della nazionale polacca, cittadinanza nel 2000, gol agli USA nel 3-1 del Mondiale 2002)",
+    "alternative": [
+      "Okocha, Oliseh: nigeriani, ma mai giocatori della nazionale polacca"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Impianto di Monaco di Baviera sede della finale del Mondiale 1974, della finale dell'Europeo 1988 e delle finali di Coppa dei Campioni del 1979, 1993 e 1997.",
+    "answer": "Olympiastadion",
+    "variants": [
+      "Olympiastadion München",
+      "Olympic Stadium Munich"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Olympiastadion di Monaco: finale Mondiale 1974 Germania Ovest-Olanda 2-1, finale Euro 1988 Olanda-URSS 2-0, finali di Coppa dei Campioni 1979 Nottingham Forest-Malmö 1-0, 1993 Marsiglia-Milan 1-0, 1997 Borussia Dortmund-Juventus 3-1) e uefa.com (1974 Europe rises again)",
+    "alternative": [
+      "Olimpico (già usato): Roma, mai sede di queste finali",
+      "Olympiastadion di Berlino: stessa risposta, ospitò la finale del 2006 e non queste"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Difensore irlandese che nel 1989 stabilì il primato di presenze con l'Arsenal e a Italia '90 segnò il rigore decisivo negli ottavi contro la Romania.",
+    "answer": "O'Leary",
+    "variants": [
+      "David O'Leary"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: arsenal.com (David O'Leary sets a new appearances record, 4 novembre 1989) e irishtimes.com / en.wikipedia.org (rigore decisivo del 5-4 sulla Romania agli ottavi di Italia '90)",
+    "alternative": [
+      "Olsen, Oriali (già usati): altri nomi con la O, estranei all'Arsenal e al rigore del 1990"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore giapponese che nel 1997 qualificò la nazionale al suo primo Mondiale e, richiamato nel 2007, la portò nel 2010 fino agli ottavi di finale.",
+    "answer": "Okada",
+    "variants": [
+      "Takeshi Okada"
+    ],
+    "cat": "allenatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Takeshi Okada: sostituì Kamo nell'ottobre 1997, qualificò il Giappone al Mondiale 1998, tornò nel 2007 e raggiunse gli ottavi nel 2010) e jfa.jp (Japan Football Hall of Fame: OKADA Takeshi)",
+    "alternative": [
+      "Osim (già usato): allenò il Giappone 2006-07 senza Mondiali",
+      "Zaccheroni, Troussier: altri CT del Giappone, con altre iniziali"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nazionale che nel gennaio 2009 vinse a Muscat la sua prima Coppa del Golfo, battendo ai rigori (6-5) l'Arabia Saudita dopo lo 0-0.",
+    "answer": "Oman",
+    "variants": [
+      "Sultanato dell'Oman"
+    ],
+    "cat": "nazionale",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: rsssf.org (Gulf Cup 2009 in Oman) e en.wikipedia.org / thenationalnews.com (19th Arabian Gulf Cup, Muscat 4-17 gennaio 2009: finale 0-0 dopo i supplementari, rigori 6-5, primo titolo dell'Oman)",
+    "alternative": [
+      "Olanda (già usata): non partecipa alla Coppa del Golfo"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club danese che il 6 dicembre 1994 eliminò il Real Madrid in Coppa UEFA: dopo il 2-3 dell'andata vinse 2-0 al Bernabéu, per il 4-3 complessivo.",
+    "answer": "Odense",
+    "variants": [
+      "OB",
+      "Odense Boldklub",
+      "Odense BK",
+      "OB Odense"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com (OB inspired by miracle in Madrid) e datencenter.dfb.de / en.wikipedia.org (Coppa UEFA 1994-95: Odense-Real Madrid 2-3, Real Madrid-Odense 0-2, 6/12/1994)",
+    "alternative": [
+      "Oviedo, Osasuna (già usati): spagnoli, non danesi"
+    ]
+  },
+  {
+    "letter": "O",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club di Växjö che nel 1968 vinse il titolo svedese all'esordio in Allsvenskan e si ripeté nel 1978, nel 1980 e nel 1981.",
+    "answer": "Öster",
+    "variants": [
+      "Östers IF",
+      "Öster IF"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Östers IF: campione di Svezia nel 1968, 1978, 1980 e 1981; titolo 1968 da neopromosso) e svenskelitfotboll.se (100 anni di Allsvenskan: 1968 Östers IF campione, primo anno in massima serie)",
+    "alternative": [
+      "Östersund (già usato): club di un'altra città, mai campione di Svezia",
+      "Örgryte: club di Göteborg, campione in tutt'altra epoca"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante del Milan che il 28 maggio 1969 segnò una tripletta nella finale di Coppa dei Campioni vinta 4-1 sull'Ajax a Madrid.",
+    "answer": "Prati",
+    "variants": [
+      "Pierino Prati",
+      "Piero Prati"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": true,
+    "verifica": "web: uefa.com (1968-69: Prati rises to the occasion; Milan-Ajax 4-1 al Bernabéu, Prati al 8', 40' e 75') e en.wikipedia.org (finale di Coppa dei Campioni 1969, tripletta di Prati)",
+    "alternative": [
+      "Sormani: segnò l'altro gol del Milan, ma inizia con S",
+      "Vasović: segnò per l'Ajax su rigore, inizia con V"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Portiere dell'Atalanta anni '60 la cui figurina Panini del 1963-64, assente dalla prima tiratura perché era infortunato il giorno delle foto, è diventata leggenda tra i collezionisti.",
+    "answer": "Pizzaballa",
+    "variants": [
+      "Pierluigi Pizzaballa"
+    ],
+    "cat": "curiosita",
+    "epoca": 1960,
+    "ita": true,
+    "verifica": "web: quotidiano.net e corrieredellosport.it (Pizzaballa, portiere dell'Atalanta poi Milan e Roma: figurina 1963-64 mancante nella prima tiratura per infortunio il giorno delle foto) e en.wikipedia.org (Pierluigi Pizzaballa)",
+    "alternative": [
+      "Salvi (Egidio): altra figurina rarissima, ma inizia con S e non è un portiere"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante nordcoreano che a Middlesbrough, nel 1966, segnò il gol dell'1-0 sull'Italia, eliminando gli azzurri dal Mondiale.",
+    "answer": "Pak Doo-ik",
+    "variants": [
+      "Pak Do-ik",
+      "Pak Du-ik",
+      "Pak"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Pak Doo-ik: unico gol di Corea del Nord-Italia 1-0, Ayresome Park, 19 luglio 1966) e datencenter.dfb.de / the-afc.com (Mondiale 1966 gruppo 4, Corea del Nord batte l'Italia 1-0)",
+    "alternative": [
+      "Nessun altro nome con la P segnò nell'1-0 sull'Italia ai Mondiali 1966"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante argentino autore dell'unico gol dell'ottavo di finale Argentina-Uruguay (1-0) al Mondiale 1986.",
+    "answer": "Pasculli",
+    "variants": [
+      "Pedro Pasculli"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: fifa.com (Argentina-Uruguay 1-0, ottavi, 16 giugno 1986, Puebla, gol di Pasculli nel primo tempo) e espn.com (stessa partita, gol di Pasculli)",
+    "alternative": [
+      "Passarella, Pumpido: altri argentini del 1986 con la P, non segnarono in quella partita"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Attaccante messicano autore di entrambi i gol nella finale olimpica di Londra 2012 vinta 2-1 sul Brasile.",
+    "answer": "Peralta",
+    "variants": [
+      "Oribe Peralta"
+    ],
+    "cat": "giocatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: olympics.com (Peralta nets match-winning brace for Mexico, London 2012) e npr.org (Mexico devastates Brazil in historic 2-1 Olympic final: due gol di Peralta, Hulk per il Brasile)",
+    "alternative": [
+      "Pato, Paulinho: brasiliani, non nella finale come marcatori"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Centravanti austriaco che il 9 novembre 1996 superò Hans Krankl come miglior marcatore della nazionale austriaca, chiudendo con 44 gol.",
+    "answer": "Polster",
+    "variants": [
+      "Toni Polster",
+      "Anton Polster"
+    ],
+    "cat": "record",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Toni Polster: 35º gol il 9 novembre 1996 contro la Lettonia, supera Krankl; 44 gol in 95 presenze) e rsssf.org (Polster: goals in international matches)",
+    "alternative": [
+      "Prohaska, Pezzey: austriaci con la P, ma non attaccanti-record"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Fuoriclasse argentino, regista della «Máquina» del River Plate anni '40, poi stella a Bogotá del Millonarios detto «Ballet Azul».",
+    "answer": "Pedernera",
+    "variants": [
+      "Adolfo Pedernera"
+    ],
+    "cat": "giocatore",
+    "epoca": 1940,
+    "ita": false,
+    "verifica": "web: fifa.com (Pedernera, the twinkle-toed engine driver: conduttore della Máquina, Millonarios del Ballet Azul) e en.wikipedia.org (River Plate 1935-46, Millonarios 1949-54)",
+    "alternative": [
+      "Moreno, Labruna, Loustau, Muñoz: altri uomini della Máquina, con iniziali diverse"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Allenatore tedesco girovago che guidò le nazionali di Ruanda, Ghana, Bangladesh, Arabia Saudita e Camerun, e nel 2006 una squadra africana al suo primo Mondiale.",
+    "answer": "Pfister",
+    "variants": [
+      "Otto Pfister"
+    ],
+    "cat": "allenatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: rsssf.org (Otto Pfister, international matches as coach: Ruanda, Alto Volta, Senegal, Costa d'Avorio, Zaire, Ghana, Bangladesh, Arabia Saudita, Togo, Camerun...) e en.wikipedia.org / aljazeera.com (nominato CT del Togo il 18 febbraio 2006 dopo l'esonero di Keshi, primo Mondiale del Togo)",
+    "alternative": [
+      "Keshi: il CT esonerato dal Togo, inizia con K"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Avvocato milanese, vicepresidente dell'Inter dal 1963 al 2001, alpino reduce dalla campagna di Russia, celebre per lo spirito mordace.",
+    "answer": "Prisco",
+    "variants": [
+      "Peppino Prisco",
+      "Giuseppe Prisco"
+    ],
+    "cat": "dirigente",
+    "epoca": null,
+    "ita": true,
+    "verifica": "web: inter.it (Inter Hall of Fame, premio speciale a Peppino Prisco: vicepresidente 1963-2001, alpino in Russia) e en.wikipedia.org (Giuseppe Prisco, avvocato e dirigente sportivo)",
+    "alternative": [
+      "Pellegrini, Pozzo e altri nomi in P: non furono vicepresidenti dell'Inter dal 1963 al 2001"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Impianto di Vienna sede delle finali di Coppa dei Campioni e Champions del 1964, 1987, 1990 e 1995 e della finale dell'Europeo 2008.",
+    "answer": "Prater",
+    "variants": [
+      "Praterstadion",
+      "Ernst Happel Stadion"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Ernst-Happel-Stadion, già Praterstadion fino al 1992: finali 1964 Inter-Real 3-1, 1987 Porto-Bayern 2-1, 1990 Milan-Benfica 1-0, 1995; finale Euro 2008 Germania-Spagna 0-1) e geschichtewiki.wien.gv.at (Europacupfinals in Wien)",
+    "alternative": [
+      "Parc des Princes (già usato): Parigi",
+      "Pittodrie (già usato): Aberdeen"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club di Glasgow che il 23 ottobre 1971 batté 4-1 il Celtic nella finale di Coppa di Lega scozzese a Hampden, dopo essere andato sul 4-0 in 37 minuti.",
+    "answer": "Partick Thistle",
+    "variants": [
+      "Partick",
+      "Thistle",
+      "Partick Thistle FC"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1971 Scottish League Cup final: Partick Thistle-Celtic 4-1, 23 ottobre 1971, Hampden Park) e spfl.co.uk (From the archives: 1971 League Cup final, Thistle 4-0 dopo 37 minuti)",
+    "alternative": [
+      "Queen's Park, Rangers: altri club di Glasgow, mai vincitori di quella finale"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club del Lancashire che nel 1888-89 vinse il primo campionato inglese senza sconfitte e la FA Cup senza subire gol.",
+    "answer": "Preston North End",
+    "variants": [
+      "Preston",
+      "PNE"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1888-89 Football League e 1889 FA Cup final: Preston campione senza sconfitte, 3-0 al Wolverhampton al Kennington Oval, coppa senza reti subite) e nationalfootballmuseum.com (The Invincibles 1888-89)",
+    "alternative": [
+      "Portsmouth, Plymouth, Port Vale: club inglesi con la P, nessuno vinse il primo campionato"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Club messicano che nel 2006 vinse la Copa Sudamericana battendo il Colo-Colo (3-2 nel totale), primo club della CONCACAF a conquistare un torneo CONMEBOL.",
+    "answer": "Pachuca",
+    "variants": [
+      "CF Pachuca",
+      "Club de Fútbol Pachuca",
+      "Tuzos"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (2006 Copa Sudamericana finals: Pachuca-Colo-Colo 1-1 e 1-2 a Santiago, 3-2 totale; primo club CONCACAF a vincere un torneo CONMEBOL) e espn.com (Colo Colo v Pachuca, andata e ritorno)",
+    "alternative": [
+      "Peñarol, Palmeiras: club sudamericani con la P, non messicani"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Nazionale centroamericana al suo primo Mondiale nel 2018: il suo primo gol fu di Felipe Baloy, nel 6-1 subito dall'Inghilterra.",
+    "answer": "Panama",
+    "variants": [],
+    "cat": "nazionale",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: fifa.com (Panama find a historic silver lining: debutto Mondiale 2018, gol di Baloy) e concacaf.com (Baloy makes history for Panama in loss to England: primo gol mondiale di Panama, 6-1)",
+    "alternative": [
+      "Paraguay, Perù (già usato): nazionali con la P, ma con altre storie mondiali"
+    ]
+  },
+  {
+    "letter": "P",
+    "type": "inizia",
+    "level": "molto-difficile",
+    "definition": "Portiere argentino titolare nel Mondiale 1986, uscì per la frattura di una gamba all'11' di Argentina-URSS a Italia '90, sostituito da Goycochea.",
+    "answer": "Pumpido",
+    "variants": [
+      "Nery Pumpido"
+    ],
+    "cat": "giocatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Nery Pumpido: titolare nel 1986, frattura alla gamba all'11' di Argentina-URSS 2-0 del 1990) e fifa.com (Pumpido, Argentina were a great team; Goycochea subentrato)",
+    "alternative": [
+      "Preud'homme (già usato): portiere belga"
+    ]
+  }
+]

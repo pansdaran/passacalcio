@@ -1,0 +1,362 @@
+[
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Club olandese che vinse tre Coppe dei Campioni consecutive dal 1971 al 1973, la terza battendo 1-0 la Juventus a Belgrado.",
+    "answer": "Ajax",
+    "variants": ["Ajax Amsterdam", "AFC Ajax"],
+    "cat": "club", "epoca": 1970, "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finali 1971 con il Panathinaikos 2-0, 1972 con l'Inter 2-0, 1973 a Belgrado con la Juventus 1-0, gol di Rep: tre Coppe di fila)",
+    "alternative": ["AZ Alkmaar: olandese ma senza Coppe dei Campioni (già nel gioco)", "Anderlecht: belga, nessuna Coppa dei Campioni", "Aston Villa: inglese, una sola Coppa dei Campioni (1982), già nel gioco"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Club londinese la cui squadra del 2003-04, detta degli «Invincibili», vinse la Premier League senza perdere neppure una partita.",
+    "answer": "Arsenal",
+    "variants": ["Arsenal FC", "Gunners", "The Gunners"],
+    "cat": "club", "epoca": 2000, "ita": false,
+    "verifica": "web: premierleague.com e guinnessworldrecords.com (2003-04: 38 partite, 26 vittorie, 12 pareggi, nessuna sconfitta; «Invincibles»)",
+    "alternative": ["Aston Villa: non è la squadra degli «Invincibili» del 2003-04 (già nel gioco)", "Preston North End: imbattuto nel 1888-89, ma prima della Premier League e con l'iniziale P"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Club spagnolo che perse due finali di Champions League contro i rivali cittadini: nel 2014 ai supplementari e nel 2016 ai rigori.",
+    "answer": "Atletico Madrid",
+    "variants": ["Atletico", "Atletico de Madrid", "Club Atletico de Madrid", "Colchoneros", "Atleti"],
+    "cat": "club", "epoca": 2010, "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale 2014 a Lisbona: Real 4-1 dopo i supplementari; finale 2016 a Milano: 1-1 e Real vincente ai rigori)",
+    "alternative": ["Athletic Bilbao: mai finalista di Champions League", "Arsenal: finalista perdente nel 2006 contro il Barcellona, non contro un'avversaria cittadina", "Aston Villa: vincitore (1982), non perdente (già nel gioco)"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Allenatore italiano che ha vinto la Champions League due volte con il Milan (2003 e 2007) e tre con il Real Madrid (2014, 2022 e 2024).",
+    "answer": "Ancelotti",
+    "variants": ["Carlo Ancelotti"],
+    "cat": "allenatore", "epoca": 2000, "ita": true,
+    "verifica": "web: uefa.com e guinnessworldrecords.com (cinque Champions League da allenatore: Milan 2003 e 2007, Real Madrid 2014, 2022 e 2024)",
+    "alternative": ["Allegri: due finali perse con la Juventus (2015 e 2017), nessun titolo", "Aragonés: vinse l'Europeo 2008 con la Spagna, non la Champions League"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Stadio di Liverpool la cui tribuna più celebre, la «Kop», prende il nome da una collina sudafricana teatro di una battaglia della guerra anglo-boera.",
+    "answer": "Anfield",
+    "variants": ["Anfield Road", "Anfield Stadium"],
+    "cat": "stadio", "epoca": null, "ita": false,
+    "verifica": "web: liverpoolfc.com e fourfourtwo.com (la Kop prende il nome dalla battaglia di Spion Kop del 1900, nella guerra anglo-boera)",
+    "alternative": ["Allianz Arena: stadio di Monaco di Baviera, senza una «Kop»", "Aviva Stadium: stadio di Dublino, non legato al Liverpool"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Allenatore detto «il Saggio di Hortaleza», che nel 2008 portò la Spagna al titolo europeo, il primo trofeo dopo 44 anni.",
+    "answer": "Aragonés",
+    "variants": ["Luis Aragonés"],
+    "cat": "allenatore", "epoca": 2000, "ita": false,
+    "verifica": "web: uefa.com e rfef.es (Euro 2008 vinto sulla Germania 1-0; soprannome «El Sabio de Hortaleza»; primo trofeo dal 1964)",
+    "alternative": ["Ancelotti: allenatore italiano, mai sulla panchina della Spagna"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Portiere spagnolo che nella finale dell'Europeo 1984 contro la Francia si lasciò passare sotto il corpo una punizione del capitano avversario.",
+    "answer": "Arconada",
+    "variants": ["Luis Arconada"],
+    "cat": "giocatore", "epoca": 1980, "ita": false,
+    "verifica": "web: uefa.com (finale Euro 1984, Francia-Spagna 2-0: la punizione di Platini al 57' passò sotto il corpo del portiere Arconada)",
+    "alternative": ["Adán e Arrizabalaga: portieri spagnoli con la A, ma di altre epoche e non protagonisti di quella finale"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Nazionale africana che ai Mondiali del 1982 batté 2-1 la Germania Ovest ma fu eliminata per differenza reti dopo il «patto di non aggressione» di Gijón.",
+    "answer": "Algeria",
+    "variants": ["Algérie"],
+    "cat": "nazionale", "epoca": 1980, "ita": false,
+    "verifica": "web: dfb.de e en.wikipedia.org (16/6/1982 Algeria-Germania Ovest 2-1, gol di Madjer e Belloumi; eliminata per differenza reti dopo Germania Ovest-Austria 1-0 a Gijón)",
+    "alternative": ["Austria: nel 1982 passò il turno grazie a quel risultato, non fu eliminata (già nel gioco)", "Arabia Saudita e Argentina: non batterono la Germania Ovest ai Mondiali 1982"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Attaccante argentino che nel recupero della 38ª giornata del campionato 2011-12 segnò il gol che diede al Manchester City il primo titolo inglese dal 1968.",
+    "answer": "Agüero",
+    "variants": ["Sergio Agüero", "Kun Agüero", "Kun"],
+    "cat": "giocatore", "epoca": 2010, "ita": false,
+    "verifica": "web: premierleague.com e espn.com (13/5/2012, City-QPR 3-2, gol di Agüero al 93:20; primo titolo del City in 44 anni)",
+    "alternative": ["Aubameyang: attaccante con la A, ma nessun gol-scudetto del genere", "Alvarez: argentino del City dal 2022, non presente nel 2012"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Club lombardo che nel 2024 conquistò a Dublino il suo primo trofeo europeo, l'Europa League, battendo 3-0 la squadra tedesca che non aveva ancora perso in stagione.",
+    "answer": "Atalanta",
+    "variants": ["Atalanta BC", "Atalanta Bergamasca Calcio", "La Dea"],
+    "cat": "club", "epoca": 2020, "ita": true,
+    "verifica": "web: rte.ie e aljazeera.com (22/5/2024 a Dublino: Atalanta-Bayer Leverkusen 3-0, tripletta di Lookman; primo trofeo europeo del club e prima sconfitta stagionale dell'avversario)",
+    "alternative": ["Aston Villa: inglese, non vinse l'Europa League 2024 (già nel gioco)", "AZ Alkmaar: olandese (già nel gioco)"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Stadio di Città del Messico che ospitò le finali dei Mondiali del 1970 (Brasile-Italia 4-1) e del 1986 (Argentina-Germania Ovest 3-2).",
+    "answer": "Azteca",
+    "variants": ["Estadio Azteca", "Stadio Azteca", "Estadio Banorte"],
+    "cat": "stadio", "epoca": 1970, "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (finale 1970 Brasile-Italia 4-1 e finale 1986 Argentina-Germania Ovest 3-2, entrambe all'Azteca)",
+    "alternative": ["Allianz Arena e Anfield: nessuna finale mondiale", "Atatürk: ospitò la finale di Champions League 2005, non finali mondiali"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Difensore francese del Barcellona che nel 2011, a pochi mesi dall'operazione per un tumore al fegato, giocò la finale di Champions League e alzò la coppa con la fascia di capitano.",
+    "answer": "Abidal",
+    "variants": ["Eric Abidal"],
+    "cat": "giocatore", "epoca": 2010, "ita": false,
+    "verifica": "web: fcbarcelona.com e uefa.com (tumore al fegato operato a marzo 2011, date discordanti tra 15 e 17 marzo e non usate; finale di Wembley 28/5/2011, Barcellona-Manchester United 3-1, giocata per intero; Puyol gli cede la fascia per alzare la coppa: una pagina del Barça cita anche Xavi, irrilevante per la definizione)",
+    "alternative": ["Alves: giocò la stessa finale ma non fu operato di tumore", "Alba: arrivò al Barcellona solo nel 2012"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Nazionale asiatica che all'esordio ai Mondiali 2022, a Lusail, rimontò e batté 2-1 l'Argentina di Messi.",
+    "answer": "Arabia Saudita",
+    "variants": ["Arabia", "Saudi Arabia", "Sauditi"],
+    "cat": "nazionale", "epoca": 2020, "ita": false,
+    "verifica": "web: espn.com e npr.org (22/11/2022 a Lusail: Argentina-Arabia Saudita 1-2; rigore di Messi, poi gol di Al-Shehri e Al-Dawsari)",
+    "alternative": ["Australia: asiatica (federazione AFC) ma perse 2-1 con l'Argentina negli ottavi, non all'esordio", "Algeria e Austria: non affrontarono l'Argentina nel 2022 (già nel gioco)"]
+  },
+  {
+    "letter": "A", "type": "inizia", "level": "media",
+    "definition": "Club scozzese che nel 1983 vinse la Coppa delle Coppe battendo 2-1 il Real Madrid ai supplementari a Göteborg.",
+    "answer": "Aberdeen",
+    "variants": ["Aberdeen FC", "Dons"],
+    "cat": "club", "epoca": 1980, "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale 11/5/1983 al Nya Ullevi di Göteborg: Aberdeen-Real Madrid 2-1 dopo i supplementari, gol decisivo di Hewitt)",
+    "alternative": ["Anderlecht: belga, non scozzese", "Arsenal: inglese (Coppa delle Coppe 1994), non scozzese"]
+  },
+  {
+    "letter": "B", "type": "inizia", "level": "media",
+    "definition": "Ala gallese che nella finale di Champions League 2018 a Kiev, entrato dalla panchina, segnò due gol al Liverpool, il primo con una rovesciata.",
+    "answer": "Bale",
+    "variants": ["Gareth Bale"],
+    "cat": "giocatore", "epoca": 2010, "ita": false,
+    "verifica": "web: skysports.com e uefa.com (26/5/2018 a Kiev, Real Madrid-Liverpool 3-1: Bale subentrato segna due gol, il primo in rovesciata)",
+    "alternative": ["Benzema: francese, anche lui a segno in quella finale ma titolare e non in rovesciata"]
+  },
+  {
+    "letter": "B", "type": "inizia", "level": "media",
+    "definition": "Portiere inglese campione del mondo nel 1966, famoso per la parata su un colpo di testa di Pelé ai Mondiali del 1970.",
+    "answer": "Banks",
+    "variants": ["Gordon Banks"],
+    "cat": "giocatore", "epoca": 1970, "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (Banks campione del mondo 1966; 7/6/1970 a Guadalajara, Brasile-Inghilterra 1-0: parata sul colpo di testa di Pelé su cross di Jairzinho)",
+    "alternative": ["Bonetti: portiere inglese del Mondiale 1970 ma non scese in campo nel 1966", "Buffon: portiere italiano, campione del mondo 2006"]
+  },
+  {
+    "letter": "B", "type": "inizia", "level": "media",
+    "definition": "Fuoriclasse nordirlandese del Manchester United soprannominato «El Beatle», Pallone d'Oro 1968 e a segno nella finale di Coppa dei Campioni a Wembley.",
+    "answer": "Best",
+    "variants": ["George Best"],
+    "cat": "giocatore", "epoca": 1960, "ita": false,
+    "verifica": "web: manutd.com e uefa.com (5-1 al Benfica a Lisbona il 9/3/1966 e soprannome «El Beatle»; Pallone d'Oro 1968; gol nella finale di Coppa dei Campioni 1968, 4-1 al Benfica a Wembley)",
+    "alternative": ["Beckenbauer: tedesco, Pallone d'Oro 1972 e 1976, non 1968"]
+  },
+  {
+    "letter": "B", "type": "inizia", "level": "media",
+    "definition": "Difensore francese che a Francia '98 segnò il primo golden goal della storia dei Mondiali e, espulso in semifinale, saltò la finale.",
+    "answer": "Blanc",
+    "variants": ["Laurent Blanc"],
+    "cat": "record", "epoca": 1990, "ita": false,
+    "verifica": "web: fifa.com e foxsports.com (ottavi 1998 a Lens: Francia-Paraguay 1-0 con golden goal di Blanc, il primo ai Mondiali; espulso nella semifinale con la Croazia e sostituito in finale da Leboeuf)",
+    "alternative": ["Barthez: portiere francese di quella squadra, non segnò il golden goal"]
+  },
+  {
+    "letter": "B", "type": "inizia", "level": "media",
+    "definition": "Calciatore belga la cui causa alla Corte di giustizia europea portò nel 1995 alla sentenza che permise ai giocatori di cambiare club a fine contratto senza indennizzo.",
+    "answer": "Bosman",
+    "variants": ["Jean-Marc Bosman"],
+    "cat": "curiosita", "epoca": 1990, "ita": false,
+    "verifica": "web: curia.europa.eu e en.wikipedia.org (sentenza della Corte di giustizia UE del 15/12/1995, causa C-415/93, Bosman contro RFC Liegi: libera circolazione dei calciatori a fine contratto)",
+    "alternative": ["Boban e Bierhoff: calciatori con la B, ma senza legame con una sentenza europea"]
+  },
+  {
+    "letter": "B", "type": "inizia", "level": "media",
+    "definition": "Commissario tecnico friulano, sempre con la pipa, soprannominato «il Vecio»: guidò l'Italia alla vittoria del Mondiale 1982.",
+    "answer": "Bearzot",
+    "variants": ["Enzo Bearzot"],
+    "cat": "allenatore", "epoca": 1980, "ita": true,
+    "verifica": "web: uefa.com e figc.it (CT dell'Italia 1975-86, campione del mondo 1982; nato ad Aiello del Friuli; soprannome «il Vecio» e pipa)",
+    "alternative": ["Bernardini: altro CT azzurro con la B, ma senza titoli mondiali"]
+  },
+  {
+    "letter": "B", "type": "inizia", "level": "media",
+    "definition": "Allenatore serbo dalle battute celebri, guidò la Sampdoria al suo unico scudetto, nel 1990-91.",
+    "answer": "Boskov",
+    "variants": ["Vujadin Boskov"],
+    "cat": "allenatore", "epoca": 1990, "ita": true,
+    "verifica": "web: en.wikipedia.org, uefa.com e sport.sky.it (Boškov serbo; Sampdoria campione d'Italia 1990-91, unico scudetto del club; frasi celebri)",
+    "alternative": ["Bagnoli: scudetto 1984-85 con il Verona, ma italiano", "Bigon: scudetto 1989-90 con il Napoli, ma italiano"]
+  },
+  {
+    "letter": "B", "type": "inizia", "level": "media",
+    "definition": "Club emiliano che nel 1964 vinse lo scudetto battendo l'Inter nell'unico spareggio per il titolo della storia della Serie A.",
+    "answer": "Bologna",
+    "variants": ["Bologna FC", "FC Bologna"],
+    "cat": "club", "epoca": 1960, "ita": true,
+    "verifica": "web: bolognafc.it e en.wikipedia.org (spareggio all'Olimpico il 7/6/1964, Bologna-Inter 2-0: unico spareggio scudetto della storia della Serie A; settimo titolo del club)",
+    "alternative": ["Brescia e Bari: club con la B mai campioni d'Italia"]
+  },
+  {
+    "letter": "B", "type": "inizia", "level": "media",
+    "definition": "Club tedesco che nella finale di Champions League 1999 a Barcellona, in vantaggio dal 6', fu rimontato con due gol nei minuti di recupero.",
+    "answer": "Bayern Monaco",
+    "variants": ["Bayern", "Bayern Munich", "Bayern München", "FC Bayern", "FC Bayern München", "Bayern Monaco di Baviera"],
+    "cat": "club", "epoca": 1990, "ita": false,
+    "verifica": "web: uefa.com e fifa.com (finale 26/5/1999 al Camp Nou: Basler al 6', poi Sheringham e Solskjær nei minuti di recupero, Manchester United 2-1)",
+    "alternative": ["Bayer Leverkusen: perse la finale del 2002 con il Real Madrid, non quella del 1999", "Borussia Dortmund: già nel gioco, vinse la Champions League 1997", "Benfica: portoghese"]
+  },
+  {
+    "letter": "B", "type": "inizia", "level": "media",
+    "definition": "Stadio di Madrid che ospitò la finale del Mondiale 1982, vinta dall'Italia per 3-1 sulla Germania Ovest.",
+    "answer": "Bernabéu",
+    "variants": ["Santiago Bernabéu", "Estadio Santiago Bernabéu", "Stadio Bernabéu"],
+    "cat": "stadio", "epoca": 1980, "ita": true,
+    "verifica": "web: realmadrid.com e en.wikipedia.org (finale del Mondiale 11/7/1982, Italia-Germania Ovest 3-1 al Bernabéu; il Camp Nou ospitò invece la partita inaugurale)",
+    "alternative": ["Bombonera: stadio di Buenos Aires, mai sede di una finale mondiale"]
+  },
+  {
+    "letter": "B", "type": "inizia", "level": "media",
+    "definition": "Dirigente svizzero, presidente della FIFA dal 1998, annunciò le dimissioni nel 2015 a pochi giorni dalla rielezione, travolto da uno scandalo di corruzione.",
+    "answer": "Blatter",
+    "variants": ["Sepp Blatter", "Joseph Blatter"],
+    "cat": "dirigente", "epoca": 2010, "ita": false,
+    "verifica": "web: aljazeera.com e npr.org (eletto presidente FIFA l'8/6/1998; rieletto nel maggio 2015, dimissioni annunciate il 2/6/2015 dopo gli arresti di Zurigo; squalificato otto anni a dicembre 2015)",
+    "alternative": ["Berlusconi: presidente del Milan, non della FIFA", "Beckenbauer: presidente del comitato organizzatore del Mondiale 2006, non della FIFA"]
+  },
+  {
+    "letter": "B", "type": "inizia", "level": "media",
+    "definition": "Club della Renania che nel 2023-24 vinse il suo primo campionato tedesco chiudendo la Bundesliga senza sconfitte, prima squadra a riuscirci.",
+    "answer": "Bayer Leverkusen",
+    "variants": ["Leverkusen", "Bayer 04 Leverkusen", "Bayer 04", "Bayer"],
+    "cat": "club", "epoca": 2020, "ita": false,
+    "verifica": "web: bundesliga.com e aljazeera.com (2023-24: 28 vittorie, 6 pareggi, 0 sconfitte; primo titolo del club; primo club imbattuto in una Bundesliga a 34 giornate)",
+    "alternative": ["Bayern Monaco: dominatore storico ma non imbattuto né campione nel 2023-24", "Borussia Dortmund e Borussia Mönchengladbach: non vinsero il titolo 2023-24"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Club scozzese che nel 1967, con i «Lisbon Lions», fu il primo club britannico a vincere la Coppa dei Campioni, battendo 2-1 l'Inter.",
+    "answer": "Celtic",
+    "variants": ["Celtic Glasgow", "Celtic FC"],
+    "cat": "club", "epoca": 1960, "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale 25/5/1967 all'Estádio Nacional di Lisbona: Celtic-Inter 2-1, rigore di Mazzola e gol di Gemmell e Chalmers; primo club britannico campione d'Europa; squadra detta «Lisbon Lions»)",
+    "alternative": ["Chelsea: inglese, vinse la Coppa dei Campioni solo nel 2012", "Cardiff City: gallese, mai in una finale di Coppa dei Campioni"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Arbitro italiano dalla testa calva, diresse la finale del Mondiale 2002 tra Brasile e Germania e fu eletto sei volte di fila migliore del mondo.",
+    "answer": "Collina",
+    "variants": ["Pierluigi Collina"],
+    "cat": "arbitro", "epoca": 2000, "ita": true,
+    "verifica": "web: fifa.com e portal.iffhs.com (miglior arbitro del mondo IFFHS sei volte di fila, 1998-2003; finale del Mondiale 2002 Brasile-Germania; una fonte secondaria allunga l'arco al 2005, scartata)",
+    "alternative": ["Clattenburg: arbitro inglese di altre finali (Champions League 2016, Europeo 2016), non della finale del Mondiale"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Terzino brasiliano che giocò tre finali mondiali consecutive (1994, 1998 e 2002), vincendone due; nel 2002 alzò la coppa da capitano.",
+    "answer": "Cafu",
+    "variants": ["Marcos Evangelista de Morais"],
+    "cat": "record", "epoca": 2000, "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (finali 1994, subentrato, e 2002 vinte, 1998 persa 0-3 con la Francia; capitano nel 2-0 alla Germania del 2002 a Yokohama; la formula «unico ad aver giocato tre finali» non vale più dopo Messi, quindi non usata)",
+    "alternative": ["Carlos Alberto: terzino e capitano del Brasile campione nel 1970, ma giocò una sola finale", "Cannavaro: capitano di un'altra Nazionale campione del mondo (Italia 2006), ma difensore italiano e una sola finale"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Portiere ceco che, dopo una frattura al cranio subita nel 2006 in uno scontro a Reading, giocò per il resto della carriera con un caschetto protettivo.",
+    "answer": "Čech",
+    "variants": ["Petr Čech"],
+    "cat": "giocatore", "epoca": 2000, "ita": false,
+    "verifica": "web: chelseafc.com e uefa.com (14/10/2006 Reading-Chelsea: frattura del cranio dopo uno scontro con Hunt nei primi minuti; rientro nel 2007 contro il Liverpool con un caschetto tipo rugby, portato fino al ritiro; una pagina di fourfourtwo.com dà il 2008 in un passaggio, probabile refuso)",
+    "alternative": ["Courtois e Casillas: portieri con la C, ma belga e spagnolo", "Cudicini: portiere italiano del Chelsea, non ceco"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Allenatore che guidò il Milan allo scudetto 1991-92 senza sconfitte e, nel 1994, alla Champions League con un 4-0 al Barcellona in finale.",
+    "answer": "Capello",
+    "variants": ["Fabio Capello"],
+    "cat": "allenatore", "epoca": 1990, "ita": true,
+    "verifica": "web: uefa.com e en.wikipedia.org (Milan 1991-92 campione d'Italia senza sconfitte in 34 giornate; finale 18/5/1994 ad Atene, Milan-Barcellona 4-0)",
+    "alternative": ["Conte: allenatore italiano con la C, scudetti con Juventus e Inter ma nessuna Champions League vinta"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Fuoriclasse inglese sopravvissuto al disastro aereo di Monaco del 1958, campione del mondo e Pallone d'Oro nel 1966.",
+    "answer": "Charlton",
+    "variants": ["Bobby Charlton", "Sir Bobby Charlton", "Robert Charlton"],
+    "cat": "giocatore", "epoca": 1960, "ita": false,
+    "verifica": "web: premierleague.com e manutd.com (sopravvissuto al disastro aereo di Monaco del 6/2/1958; campione del mondo 1966 e Pallone d'Oro 1966)",
+    "alternative": ["Jack Charlton: fratello, campione del mondo 1966 ma non Pallone d'Oro né sull'aereo di Monaco", "Cruyff: Palloni d'Oro 1971, 1973 e 1974, nessuno nel 1966"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Capitano e terzino destro del Brasile campione del mondo nel 1970, autore del gol del 4-1 all'Italia in finale, al termine di una delle azioni corali più celebri della storia.",
+    "answer": "Carlos Alberto",
+    "variants": ["Carlos Alberto Torres"],
+    "cat": "giocatore", "epoca": 1970, "ita": false,
+    "verifica": "web: fifa.com e fourfourtwo.com (finale 21/6/1970 all'Azteca, Brasile-Italia 4-1: quarto gol del capitano Carlos Alberto Torres, terzino destro, al termine di un'azione corale)",
+    "alternative": ["Cafu: altro terzino e capitano del Brasile, ma campione nel 2002", "Clodoaldo: centrocampista del Brasile 1970 che avviò l'azione ma non segnò"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Stadio di Barcellona che ospitò la partita inaugurale del Mondiale 1982, vinta dal Belgio sull'Argentina.",
+    "answer": "Camp Nou",
+    "variants": ["Spotify Camp Nou", "Nou Camp", "Estadi Camp Nou"],
+    "cat": "stadio", "epoca": 1980, "ita": false,
+    "verifica": "web: fcbarcelona.com e datencenter.dfb.de (13/6/1982 al Camp Nou, gara inaugurale del Mondiale: Belgio-Argentina 1-0, gol di Vandenbergh; il minuto del gol varia tra le fonti e non è usato)",
+    "alternative": ["Calderón: stadio di Madrid, non di Barcellona"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Nazionale centroamericana che ai Mondiali 2014 vinse il girone con Uruguay, Italia e Inghilterra e uscì ai quarti, ai rigori, contro l'Olanda.",
+    "answer": "Costa Rica",
+    "variants": [],
+    "cat": "nazionale", "epoca": 2010, "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (girone D 2014: Costa Rica prima con 7 punti davanti a Uruguay, Italia e Inghilterra; quarti 5/7/2014 a Salvador, Olanda-Costa Rica 0-0, 4-3 ai rigori)",
+    "alternative": ["Colombia: sudamericana, uscì ai quarti del 2014 contro il Brasile", "Croazia: europea"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Segnali di ammonizione ed espulsione ispirati al semaforo, ideati dall'arbitro inglese Ken Aston e introdotti ai Mondiali del 1970.",
+    "answer": "Cartellini",
+    "variants": ["Cartellino", "Cartellino giallo", "Cartellino rosso", "Cartellini giallo e rosso", "Cartellino giallo e rosso", "Cartellini gialli e rossi", "Cartellino giallo e cartellino rosso"],
+    "cat": "curiosita", "epoca": 1970, "ita": false,
+    "verifica": "web: en.wikipedia.org e history.com (Ken Aston ebbe l'idea a un semaforo di Kensington High Street dopo il Mondiale 1966; cartellino giallo e rosso usati per la prima volta al Mondiale 1970 in Messico)",
+    "alternative": ["Cartellino giallo e Cartellino rosso: accettati come varianti, sono le due metà della stessa invenzione"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Sfida tra i campioni d'Europa e quelli del Sudamerica, dal 1980 giocata in gara unica in Giappone e sostituita nel 2005 dal Mondiale per club.",
+    "answer": "Coppa Intercontinentale",
+    "variants": ["Intercontinentale", "Copa Intercontinental", "Intercontinental Cup", "Coppa Toyota", "Toyota Cup"],
+    "cat": "competizione", "epoca": 1980, "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (Coppa Intercontinentale 1960-2004; dal 1980 gara unica a campo neutro in Giappone con sponsor Toyota; dal 2005 sostituita dal Mondiale per club FIFA)",
+    "alternative": ["Coppa dei Campioni: solo europea", "Copa Libertadores: solo sudamericana", "Confederations Cup: torneo tra Nazionali", "Coppa del Mondo per club: è la competizione che la sostituì nel 2005"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Portiere belga che nella finale di Champions League 2022 a Parigi parò nove tiri, decisivi per l'1-0 del Real Madrid sul Liverpool.",
+    "answer": "Courtois",
+    "variants": ["Thibaut Courtois"],
+    "cat": "giocatore", "epoca": 2020, "ita": false,
+    "verifica": "web: uefa.com e cbssports.com (28/5/2022 allo Stade de France, Real Madrid-Liverpool 1-0, gol di Vinícius; nove parate di Courtois, migliore in campo)",
+    "alternative": ["Casillas e Čech: portieri con la C, ma spagnolo e ceco"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Difensore napoletano, capitano dell'Italia campione del mondo nel 2006 e Pallone d'Oro nello stesso anno.",
+    "answer": "Cannavaro",
+    "variants": ["Fabio Cannavaro"],
+    "cat": "giocatore", "epoca": 2000, "ita": true,
+    "verifica": "web: en.wikipedia.org e realmadrid.com (Pallone d'Oro 2006 e terzo difensore a vincerlo dopo Beckenbauer e Sammer; nato a Napoli; capitano dell'Italia campione del mondo 2006)",
+    "alternative": ["Chiellini: capitano dell'Italia campione d'Europa nel 2021, non del mondo", "Cafu: capitano del Brasile campione nel 2002", "Paolo Cannavaro: fratello, mai campione del mondo"]
+  },
+  {
+    "letter": "C", "type": "inizia", "level": "media",
+    "definition": "Quartiere di Firenze dove nel 1958 la FIGC inaugurò il centro tecnico federale, la «casa» delle Nazionali italiane.",
+    "answer": "Coverciano",
+    "variants": [],
+    "cat": "curiosita", "epoca": 1950, "ita": true,
+    "verifica": "web: figc.it e en.wikipedia.org (Centro Tecnico Federale di Coverciano, Firenze, inaugurato il 6/11/1958; descritto come «casa delle Nazionali»; i corsi per allenatori non risultano datati al 1958 nelle fonti, perciò la definizione non li cita)",
+    "alternative": ["Clairefontaine: centro tecnico francese vicino a Parigi, non della FIGC"]
+  }
+]

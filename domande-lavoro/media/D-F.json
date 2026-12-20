@@ -1,0 +1,775 @@
+[
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Fuoriclasse argentino del Real Madrid: vinse le prime cinque Coppe dei Campioni, dal 1956 al 1960, e segnò in tutte e cinque le finali.",
+    "answer": "Di Stéfano",
+    "variants": [
+      "Alfredo Di Stéfano"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: uefa.com e realmadrid.com (finali 1956 4-3 Reims, 1957 2-0 Fiorentina con rigore di Di Stéfano, 1958 3-2 Milan con il pareggio, 1959 2-0 Reims, 1960 7-3 Eintracht con tripletta: gol in tutte e cinque; i minuti variano tra le fonti e non sono usati)",
+    "alternative": [
+      "Puskás: arrivò al Real Madrid nel 1958 e non vinse le prime cinque Coppe",
+      "Gento: vinse sei Coppe dei Campioni ma non segnò in tutte le finali"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Scozzese del Liverpool: segnò il gol decisivo nella finale di Coppa dei Campioni 1978 a Wembley e, da giocatore-allenatore, vinse campionato e FA Cup nel 1986.",
+    "answer": "Dalglish",
+    "variants": [
+      "Kenny Dalglish",
+      "King Kenny"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: uefa.com, liverpoolfc.com e fourfourtwo.com (10/5/1978 a Wembley, Liverpool-Club Brugge 1-0, gol di Dalglish, il minuto varia tra 64 e 65 e non è usato; 1985-86 double con Dalglish giocatore-allenatore: titolo all'ultima giornata e FA Cup 3-1 sull'Everton)",
+    "alternative": [
+      "Dudek: portiere polacco del Liverpool, non scozzese né attaccante"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Centravanti ivoriano che nella finale di Champions League 2012 a Monaco di Baviera pareggiò di testa all'88' e segnò il rigore decisivo.",
+    "answer": "Drogba",
+    "variants": [
+      "Didier Drogba"
+    ],
+    "cat": "giocatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com, aljazeera.com e skysports.com (19/5/2012 all'Allianz Arena, Bayern-Chelsea 1-1 dopo i supplementari e 3-4 ai rigori; Drogba pareggia di testa all'88' e segna l'ultimo rigore)",
+    "alternative": [
+      "Di Matteo: allenatore del Chelsea in quella finale, non attaccante né ivoriano",
+      "Dzeko: attaccante bosniaco, mai in quella finale"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Olandese detto «Pitbull»: colpito da un glaucoma, giocò per anni con occhialini protettivi.",
+    "answer": "Davids",
+    "variants": [
+      "Edgar Davids"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org, vice.com e nzherald.co.nz (glaucoma e occhialini protettivi dopo un intervento agli occhi nel 1999, l'anno di diagnosi varia tra le fonti e non è usato; soprannome «Pitbull»)",
+    "alternative": [
+      "De Jong e Dumfries: olandesi con la D ma senza occhialini protettivi",
+      "Dzeko e Dunga: non olandesi"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Fantasista soprannominato «Pinturicchio», rimasto alla Juventus anche in Serie B nel 2006-07 e a segno nei supplementari della semifinale mondiale con la Germania.",
+    "answer": "Del Piero",
+    "variants": [
+      "Alessandro Del Piero",
+      "Alex Del Piero"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": true,
+    "verifica": "web: figc.it, bleacherreport.com, fifa.com e dfb.de (soprannome «Pinturicchio» attribuito da Agnelli; semifinale Germania-Italia 0-2 del 4/7/2006 a Dortmund, gol di Del Piero al 120+1'; restò alla Juventus dopo la retrocessione per Calciopoli e giocò la Serie B 2006-07)",
+    "alternative": [
+      "Di Natale: bandiera dell'Udinese, non della Juventus",
+      "Dybala: arrivò alla Juventus nel 2015"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Capitano della Francia campione del mondo nel 1998 e CT campione nel 2018: il terzo a vincere il titolo sia da giocatore sia da allenatore.",
+    "answer": "Deschamps",
+    "variants": [
+      "Didier Deschamps"
+    ],
+    "cat": "allenatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: espn.com, si.com e fifa.com (capitano della Francia campione 1998, CT campione 2018; terzo dopo Zagallo e Beckenbauer)",
+    "alternative": [
+      "Desailly: campione del mondo 1998 ma mai CT della Francia",
+      "Dunga: capitano del Brasile campione 1994, ma senza titolo mondiale da CT",
+      "Domenech: CT della Francia finalista 2006, non campione"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Nazionale che nel 1992 vinse a sorpresa l'Europeo in Svezia, ripescata a pochi giorni dal via al posto di una squadra esclusa, battendo 2-0 la Germania in finale.",
+    "answer": "Danimarca",
+    "variants": [
+      "Denmark"
+    ],
+    "cat": "nazionale",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Euro 1992: Danimarca ammessa al posto della Jugoslavia sospesa a maggio 1992; finale 26/6/1992 al Nya Ullevi di Göteborg, Danimarca-Germania 2-0, gol di Jensen al 18' e Vilfort al 78')",
+    "alternative": [
+      "Germania: sconfitta in quella finale, e con la G",
+      "Olanda: semifinalista nel 1992, non vincitrice"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Club galiziano che nel 1994 perse il campionato spagnolo sbagliando un rigore all'ultimo minuto dell'ultima giornata e lo vinse per la prima volta nel 2000.",
+    "answer": "Deportivo La Coruña",
+    "variants": [
+      "Deportivo",
+      "Depor",
+      "Deportivo de La Coruña",
+      "RC Deportivo",
+      "La Coruña",
+      "Super Depor"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: fcbarcelona.com, uefa.com e vice.com (ultima giornata 1993-94: Deportivo-Valencia 0-0, rigore di Djukić parato nel finale e titolo al Barcellona); espn.com e rfef.es (primo campionato del Deportivo nel 1999-2000, con Irureta in panchina)",
+    "alternative": [
+      "Deportivo Alavés: club basco, finalista di Coppa UEFA 2001 ma mai campione di Spagna",
+      "Dinamo e Dynamo: altri club con la D, non spagnoli"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Club inglese che con Brian Clough in panchina vinse il campionato nel 1972 e l'anno dopo fu eliminato in semifinale di Coppa dei Campioni dalla Juventus.",
+    "answer": "Derby County",
+    "variants": [
+      "Derby",
+      "Derby County FC",
+      "Rams",
+      "The Rams"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: uefa.com, en.wikipedia.org e dcfc.co.uk (campione d'Inghilterra 1971-72 con Clough e Taylor; semifinale di Coppa dei Campioni 1972-73 persa con la Juventus 3-1 all'andata a Torino l'11/4/1973 e 0-0 al ritorno)",
+    "alternative": [
+      "Dundee United: club scozzese, non inglese",
+      "Dinamo e Dynamo: non inglesi"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Attaccante italiano: nel 1998 spinse a terra un arbitro, nel 2000 col West Ham prese il pallone con le mani anziché segnare a porta vuota, con il portiere avversario a terra.",
+    "answer": "Di Canio",
+    "variants": [
+      "Paolo Di Canio"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": true,
+    "verifica": "web: skysports.com, irishtimes.com e fourfourtwo.com (settembre 1998 a Hillsborough: spinta all'arbitro Paul Alcock dopo l'espulsione; la durata della squalifica varia tra le fonti, 11 giornate o otto, e non è usata); uefa.com e whufc.com (dicembre 2000 a Everton: prende il pallone con le mani con il portiere Gerrard a terra, premio FIFA Fair Play 2001)",
+    "alternative": [
+      "Dida: portiere brasiliano, nessun gesto del genere",
+      "Di Natale e Di Matteo: altri italiani con il Di, senza quegli episodi"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Commissario tecnico che guidò la Francia alla finale mondiale del 2006, persa ai rigori con l'Italia, e all'eliminazione al primo turno del 2010, segnata dallo sciopero dei giocatori a Knysna.",
+    "answer": "Domenech",
+    "variants": [
+      "Raymond Domenech"
+    ],
+    "cat": "allenatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: espn.com, si.com e aljazeera.com (2006: Francia finalista, sconfitta dall'Italia ai rigori; 2010: Anelka mandato a casa, sciopero della squadra a Knysna ed eliminazione nel girone)",
+    "alternative": [
+      "Deschamps: CT della Francia campione 2018, mai finalista nel 2006"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Stadio di Torino costruito per i Mondiali 1990, sede della semifinale Germania Ovest-Inghilterra e casa di Juventus e Torino fino al 2006.",
+    "answer": "Delle Alpi",
+    "variants": [
+      "Stadio delle Alpi"
+    ],
+    "cat": "stadio",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org, thefa.com e dfb.de (aperto il 31/5/1990 per Italia '90; casa di Juventus e Torino dal 1990 al 2006; semifinale del 4/7/1990 Germania Ovest-Inghilterra 1-1 e 4-3 ai rigori giocata a Torino); 90min.com (date di apertura e uso)",
+    "alternative": [
+      "Diego Armando Maradona: stadio di Napoli (ex San Paolo) che ospitò l'altra semifinale del 1990, Italia-Argentina, ma non casa di Juventus e Torino",
+      "Dall'Ara: stadio di Bologna, senza semifinali mondiali"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Stadio di Rotterdam che ospitò la finale dell'Europeo 2000, vinta dalla Francia sull'Italia con un golden goal ai supplementari.",
+    "answer": "De Kuip",
+    "variants": [
+      "Kuip",
+      "Stadion Feijenoord",
+      "Feijenoord Stadion",
+      "Stadion Feyenoord"
+    ],
+    "cat": "stadio",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e dfb.de (finale del 2/7/2000 al De Kuip, indicato da UEFA come Feijenoord Stadion, Francia-Italia 2-1 dopo i supplementari, golden goal di Trezeguet al 103')",
+    "alternative": [
+      "Delle Alpi: stadio di Torino, non in Olanda (già nel gioco)",
+      "Dall'Ara: stadio di Bologna, non in Olanda"
+    ]
+  },
+  {
+    "letter": "D",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Portiere italiano eletto miglior giocatore di Euro 2020: nella finale con l'Inghilterra, ai rigori, parò i tiri di Sancho e Saka.",
+    "answer": "Donnarumma",
+    "variants": [
+      "Gianluigi Donnarumma",
+      "Gigio Donnarumma",
+      "Gigio"
+    ],
+    "cat": "giocatore",
+    "epoca": 2020,
+    "ita": true,
+    "verifica": "web: uefa.com e fourfourtwo.com (finale 11/7/2021 a Wembley, Italia-Inghilterra 1-1 e 3-2 ai rigori; Donnarumma para Sancho e Saka ed è eletto miglior giocatore del torneo)",
+    "alternative": [
+      "De Gea: portiere spagnolo, non di quell'Europeo vinto dall'Italia",
+      "Dida: portiere brasiliano degli anni 2000"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Camerunese che vinse il «triplete» con il Barcellona nel 2009 e con l'Inter nel 2010, dopo aver segnato in due finali di Champions League con i catalani.",
+    "answer": "Eto'o",
+    "variants": [
+      "Samuel Eto'o"
+    ],
+    "cat": "giocatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com, thesefootballtimes.co e inter.it (triplete 2008-09 con il Barcellona e 2009-10 con l'Inter; gol nelle finali di Champions 2006 con l'Arsenal e 2009 con il Manchester United)",
+    "alternative": [
+      "Essien: centrocampista ghanese del Chelsea (già nel gioco)",
+      "Eusebio: portoghese (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Allenatore svedese che nel 2000 portò la Lazio al secondo scudetto e che, primo straniero sulla panchina dell'Inghilterra, la guidò ai quarti di finale di tre grandi tornei consecutivi.",
+    "answer": "Eriksson",
+    "variants": [
+      "Sven-Göran Eriksson",
+      "Sven Eriksson"
+    ],
+    "cat": "allenatore",
+    "epoca": 2000,
+    "ita": true,
+    "verifica": "web: uefa.com, skysports.com e itv.com (Lazio campione 1999-2000, secondo titolo dopo il 1974, con Eriksson in panchina; primo CT straniero dell'Inghilterra dal 2001; quarti di finale a Mondiali 2002 e 2006 ed Europeo 2004)",
+    "alternative": [
+      "Emery: allenatore basco, mai CT dell'Inghilterra né della Lazio",
+      "Eriksen: centrocampista danese, non allenatore"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Allenatore basco che dal 2014 al 2016 vinse tre Europa League consecutive con un club andaluso e nel 2021 un'altra con il Villarreal, battendo ai rigori il Manchester United.",
+    "answer": "Emery",
+    "variants": [
+      "Unai Emery"
+    ],
+    "cat": "allenatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com, flashscore.com e theanalyst.com (Europa League 2014 su Benfica, 2015 su Dnipro e 2016 su Liverpool con il Siviglia; 2021 con il Villarreal, 1-1 e rigori col Manchester United a Danzica; un'eventuale vittoria successiva non incide sulla definizione)",
+    "alternative": [
+      "Eriksson: allenatore svedese, nessuna Europa League",
+      "Ernesto Valverde: altro allenatore basco, ma non protagonista di quelle vittorie"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Club tedesco che nel 1960 perse 7-3 la finale di Coppa dei Campioni con il Real Madrid a Hampden Park e nel 2022 vinse l'Europa League ai rigori contro i Rangers.",
+    "answer": "Eintracht Francoforte",
+    "variants": [
+      "Eintracht",
+      "Eintracht Frankfurt",
+      "Francoforte",
+      "Frankfurt",
+      "SGE",
+      "Eintracht Francoforte Calcio"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: uefa.com, bundesliga.com e espn.com (finale 1960 a Hampden Park, Real Madrid-Eintracht 7-3; finale 18/5/2022 a Siviglia, Eintracht-Rangers 1-1 e 5-4 ai rigori)",
+    "alternative": [
+      "Eintracht Braunschweig: campione di Germania 1967, mai finalista europeo",
+      "Energie Cottbus: mai in finali europee"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Attaccante portoghese che, subentrato dalla panchina, segnò al 109' il gol decisivo nella finale dell'Europeo 2016 contro la Francia.",
+    "answer": "Éder",
+    "variants": [
+      "Ederzito António Macedo Lopes",
+      "Eder Lopes"
+    ],
+    "cat": "giocatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: espn.com, uefa.com e cnbc.com (10/7/2016 allo Stade de France, Portogallo-Francia 1-0 dopo i supplementari, gol di Éder al 109' dopo l'ingresso dalla panchina; la distanza del tiro varia tra le fonti e non è usata)",
+    "alternative": [
+      "Eusebio: portoghese ma di un'altra epoca (già nel gioco)",
+      "Éder italo-brasiliano: giocò Euro 2016 con l'Italia, non in quella finale"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Uno dei «Busby Babes» del Manchester United: morì il 21 febbraio 1958, quindici giorni dopo il disastro aereo di Monaco di Baviera.",
+    "answer": "Edwards",
+    "variants": [
+      "Duncan Edwards"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: dudley.gov.uk, si.com e manutd.com (Duncan Edwards morto il 21/2/1958 per le ferite del disastro aereo di Monaco del 6/2/1958)",
+    "alternative": [
+      "Eusebio: portoghese, mai al Manchester United (già nel gioco)",
+      "Charlton: sopravvissuto allo stesso disastro, iniziale C (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "La seconda squadra di Barcellona: perse due finali di Coppa UEFA ai rigori, nel 1988 con il Bayer Leverkusen e nel 2007 con il Siviglia.",
+    "answer": "Espanyol",
+    "variants": [
+      "RCD Espanyol",
+      "Espanol",
+      "Periquitos",
+      "Pericos"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: uefa.com, sevillafc.es e en.wikipedia.org (finale 2007 a Glasgow: 2-2 dopo i supplementari e 3-1 ai rigori per il Siviglia; finale 1988: 3-0 per l'Espanyol all'andata, 0-3 al ritorno a Leverkusen e sconfitta ai rigori)",
+    "alternative": [
+      "Barcellona: club catalano ma con la B, mai sconfitto così in Coppa UEFA",
+      "Elche: spagnolo, mai in una finale europea"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Nel 1985, a Rotterdam, questo club di Liverpool vinse la Coppa delle Coppe battendo 3-1 il Rapid Vienna.",
+    "answer": "Everton",
+    "variants": [
+      "Everton FC",
+      "Toffees",
+      "The Toffees"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: evertonfc.com e en.wikipedia.org (finale del 15/5/1985 a Rotterdam, Everton-Rapid Vienna 3-1, gol di Gray, Steven e Sheedy)",
+    "alternative": [
+      "Eintracht Francoforte: tedesco, mai vincitore di Coppa delle Coppe"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Nazionale africana che vinse la Coppa d'Africa nel 2006, nel 2008 e nel 2010 e tornò ai Mondiali nel 2018, dopo la partecipazione del 1990.",
+    "answer": "Egitto",
+    "variants": [
+      "Egypt"
+    ],
+    "cat": "nazionale",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org, goal.com e aljazeera.com (Coppe d'Africa consecutive 2006, 2008 e 2010; partecipazioni mondiali 1934, 1990 e 2018, con il ritorno del 2018 dopo il 1990)",
+    "alternative": [
+      "Ecuador: sudamericana, mai in Coppa d'Africa",
+      "Eritrea: mai ai Mondiali"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Nazionale sudamericana che aprì il Mondiale 2022 battendo 2-0 il Qatar padrone di casa, con una doppietta del suo capitano Enner Valencia.",
+    "answer": "Ecuador",
+    "variants": [
+      "Equador"
+    ],
+    "cat": "nazionale",
+    "epoca": 2020,
+    "ita": false,
+    "verifica": "web: espn.com, skysports.com e si.com (20/11/2022 all'Al Bayt, Qatar-Ecuador 0-2, doppietta di Enner Valencia al 16' su rigore e al 31'; primo Paese ospitante a perdere la gara inaugurale)",
+    "alternative": [
+      "Egitto: africana (già nel gioco)",
+      "El Salvador: mai al Mondiale 2022"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Stadio di Londra nord inaugurato nel 2006 ad Ashburton Grove, dove l'Arsenal si trasferì lasciando Highbury.",
+    "answer": "Emirates",
+    "variants": [
+      "Emirates Stadium",
+      "Stadio Emirates"
+    ],
+    "cat": "stadio",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: arsenal.com e en.wikipedia.org (aperto a luglio 2006 ad Ashburton Grove al posto di Highbury; la data esatta, 22 o 23 luglio, varia tra le fonti e non è usata)",
+    "alternative": [
+      "Etihad: stadio di Manchester",
+      "Elland Road: stadio di Leeds"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Terzino sinistro francese che disputò cinque finali di Champions League con tre club diversi, Monaco, Manchester United e Juventus, vincendone una sola, nel 2008.",
+    "answer": "Evra",
+    "variants": [
+      "Patrice Evra"
+    ],
+    "cat": "giocatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com, manutd.com e ongoalsscored.com (finali 2004 con il Monaco, 2008 vinta e 2009 e 2011 perse con il Manchester United, 2015 persa con la Juventus; solo il 2008 è documentato minuto per minuto nelle fonti lette, per le altre quattro le fonti parlano di presenze in finale)",
+    "alternative": [
+      "Essien: centrocampista ghanese del Chelsea, vincitore nel 2012 (già nel gioco)",
+      "Eto'o: attaccante camerunese, non terzino francese (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "E",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Danese che, nell'esordio del suo Paese a Euro 2020 contro la Finlandia, crollò in campo per un arresto cardiaco e fu rianimato dai medici.",
+    "answer": "Eriksen",
+    "variants": [
+      "Christian Eriksen"
+    ],
+    "cat": "giocatore",
+    "epoca": 2020,
+    "ita": false,
+    "verifica": "web: espn.com, aljazeera.com e skysports.com (12/6/2021 al Parken di Copenaghen, Danimarca-Finlandia: arresto cardiaco al 43', rianimazione in campo, poi impianto di un defibrillatore; la partita fu ripresa e vinta 1-0 dalla Finlandia)",
+    "alternative": [
+      "Eriksson: allenatore svedese, non danese né giocatore (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Terzino sinistro e capitano della Grande Inter, vinse due Coppe dei Campioni e l'Europeo 1968 con l'Italia; fu presidente nerazzurro dal 2004 fino alla morte, nel 2006.",
+    "answer": "Facchetti",
+    "variants": [
+      "Giacinto Facchetti"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": true,
+    "verifica": "web: uefa.com, inter.it e irishtimes.com (Coppe dei Campioni 1964 e 1965; finale dell'Europeo 1968 con la Jugoslavia; presidente dell'Inter da gennaio 2004; morto il 4/9/2006; le fonti divergono sul predecessore, non usato)",
+    "alternative": [
+      "Figo: portoghese, giocò nell'Inter degli anni 2000 e non nella Grande Inter (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Centrocampista brasiliano soprannominato «l'ottavo Re di Roma», protagonista del secondo scudetto giallorosso, nel 1983.",
+    "answer": "Falcão",
+    "variants": [
+      "Paulo Roberto Falcão"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": true,
+    "verifica": "web: asroma.com e glieroidelcalcio.com (soprannome «ottavo Re di Roma»; scudetto 1982-83, secondo titolo della Roma, con Liedholm in panchina)",
+    "alternative": [
+      "Radamel Falcao: attaccante colombiano, mai alla Roma",
+      "Figo: portoghese, mai alla Roma (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Centrocampista spagnolo, prodotto delle giovanili del Barcellona e poi all'Arsenal, che entrò dalla panchina nella finale del Mondiale 2010 e servì l'assist a Iniesta per il gol decisivo.",
+    "answer": "Fàbregas",
+    "variants": [
+      "Cesc Fàbregas",
+      "Cesc"
+    ],
+    "cat": "giocatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com, skysports.com e fcbarcelona.cat (11/7/2010 a Johannesburg, Olanda-Spagna 0-1 dopo i supplementari: Fàbregas subentrato a Xabi Alonso e autore dell'assist per Iniesta al 116')",
+    "alternative": [
+      "Figo: portoghese, mai campione del mondo (già nel gioco)",
+      "Forlán: uruguaiano, perse la semifinale con l'Olanda"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Attaccante francese del Reims che ai Mondiali 1958 segnò 13 gol in sei partite, quattro nella finale per il terzo posto con la Germania Ovest.",
+    "answer": "Fontaine",
+    "variants": [
+      "Just Fontaine"
+    ],
+    "cat": "record",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: fifa.com, guinnessworldrecords.com e uefa.com (13 gol in sei partite al Mondiale 1958 in Svezia; poker nel 6-3 alla Germania Ovest a Göteborg nella finale per il terzo posto)",
+    "alternative": [
+      "Müller: 10 gol al Mondiale 1970, iniziale M",
+      "Figo e Forlán: non segnarono 13 gol in un Mondiale"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Uruguaiano che nel 2010 vinse il Pallone d'oro del Mondiale e, con l'Atlético, segnò una doppietta nella finale di Europa League ad Amburgo.",
+    "answer": "Forlán",
+    "variants": [
+      "Diego Forlán"
+    ],
+    "cat": "giocatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com, skysports.com e fifa.com (Pallone d'oro del Mondiale 2010 con 5 gol e semifinale dell'Uruguay; 12/5/2010 ad Amburgo, Atlético-Fulham 2-1 dopo i supplementari, doppietta di Forlán al 32' e al 116')",
+    "alternative": [
+      "Fàbregas: spagnolo, non Pallone d'oro del Mondiale (già nel gioco)",
+      "Figo: portoghese, mai in quella finale (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Fuoriclasse uruguaiano detto «El Príncipe», idolo d'infanzia di Zidane ai tempi del Marsiglia, che ne dedicò il nome al primogenito.",
+    "answer": "Francescoli",
+    "variants": [
+      "Enzo Francescoli"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: fifa.com e wikipedia.org (Zidane rivelò nel 1996 di aver chiamato Enzo il primogenito in onore di Francescoli, suo idolo; Francescoli giocava nel Marsiglia quando Zidane aveva 13 anni; soprannome «El Príncipe» / «The Prince»)",
+    "alternative": [
+      "Forlán: uruguaiano ma non legato a Zidane (già nel gioco)",
+      "Figo: portoghese (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Finalista di Coppa dei Campioni nel 1957, battuta dal Real Madrid, questo club toscano vinse nel 1961 la prima Coppa delle Coppe della storia, battendo i Rangers.",
+    "answer": "Fiorentina",
+    "variants": [
+      "ACF Fiorentina",
+      "Fiorentina FC",
+      "Viola",
+      "La Viola"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": true,
+    "verifica": "web: uefa.com, acffiorentina.com e rsssf.org (finale 30/5/1957 al Bernabéu, Real Madrid-Fiorentina 2-0; finale 1961, la prima di Coppa delle Coppe, Fiorentina-Rangers 4-1 complessivo: 2-0 a Glasgow e 2-1 a Firenze)",
+    "alternative": [
+      "Fortuna Düsseldorf: tedesca, non toscana",
+      "Fenerbahçe: turco, non toscano"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Club olandese che nel 1970 fu il primo del suo Paese a vincere la Coppa dei Campioni, battendo ai supplementari il Celtic a San Siro.",
+    "answer": "Feyenoord",
+    "variants": [
+      "Feijenoord",
+      "Feyenoord Rotterdam"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: uefa.com, nos.nl e en.wikipedia.org (finale del 6/5/1970 a San Siro, Feyenoord-Celtic 2-1 dopo i supplementari, gol di Israël e Kindvall; primo club olandese campione d'Europa)",
+    "alternative": [
+      "Fortuna Sittard e Fortuna Düsseldorf: mai vincitori della Coppa dei Campioni",
+      "Fiorentina: italiana, finalista nel 1957 e sconfitta (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Club di Rio de Janeiro guidato in campo da Zico che nel 1981, dopo il titolo sudamericano, batté 3-0 a Tokyo il Liverpool campione d'Europa.",
+    "answer": "Flamengo",
+    "variants": [
+      "Clube de Regatas do Flamengo",
+      "CR Flamengo",
+      "Mengão"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: rsssf.org, goal.com e flamengo.com.br (13/12/1981 a Tokyo, Flamengo-Liverpool 3-0, due gol di Nunes e uno di Adílio; primo titolo in Libertadores del club nel 1981)",
+    "alternative": [
+      "Fluminense: altro club di Rio con la F, ma non campione del mondo nel 1981",
+      "Fiorentina e Feyenoord: europei"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Londinese, raggiunse nel 2010 la prima finale di Europa League e la perse 2-1 ai supplementari, ad Amburgo, con l'Atlético Madrid.",
+    "answer": "Fulham",
+    "variants": [
+      "Fulham FC",
+      "Cottagers"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com, skysports.com e espn.com (finale del 12/5/2010 ad Amburgo, Atlético-Fulham 2-1 dopo i supplementari: Forlán al 32' e al 116', Davies per il Fulham al 37'; allenatore Hodgson; prima finale della nuova Europa League)",
+    "alternative": [
+      "Fiorentina e Flamengo: non londinesi"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Allenatore tedesco che con il Bayern vinse nel 2020 la Champions League e, tra il 2020 e il 2021, sei trofei in tutto; nel 2014 aveva vinto il Mondiale da assistente del CT.",
+    "answer": "Flick",
+    "variants": [
+      "Hansi Flick",
+      "Hans-Dieter Flick"
+    ],
+    "cat": "allenatore",
+    "epoca": 2020,
+    "ita": false,
+    "verifica": "web: fifa.com, bundesliga.com e fcbayern.com (Bayern 2019-20 e 2020-21 con Flick: sei trofei tra giugno 2020 e febbraio 2021, Champions League 1-0 al PSG a Lisbona; Mondiale 2014 vinto dalla Germania con Flick assistente)",
+    "alternative": [
+      "Ferguson: allenatore scozzese del Manchester United, triplete 1999",
+      "Deschamps: francese, iniziale D (già nel gioco)"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "La più antica competizione calcistica nazionale del mondo: la prima edizione, nel 1871-72, fu vinta dai Wanderers sui Royal Engineers.",
+    "answer": "FA Cup",
+    "variants": [
+      "Coppa d'Inghilterra",
+      "The FA Cup",
+      "Football Association Challenge Cup",
+      "Coppa di Inghilterra"
+    ],
+    "cat": "competizione",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: thefa.com e en.wikipedia.org (prima edizione 1871-72; finale del 16/3/1872 al Kennington Oval, Wanderers-Royal Engineers 1-0, gol di Betts; descritta come la più antica competizione nazionale)",
+    "alternative": [
+      "Football League Cup: nata nel 1960",
+      "Coppa Italia: nata nel 1922, iniziale C"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Presidente del Real Madrid che nel 2000, appena eletto, portò Figo dal Barcellona dando inizio all'era dei «Galácticos».",
+    "answer": "Florentino Pérez",
+    "variants": [
+      "Florentino",
+      "Pérez"
+    ],
+    "cat": "dirigente",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: espn.com, uefa.com e realmadrid.com (eletto presidente a luglio 2000 battendo Lorenzo Sanz sulla promessa di prendere Figo dal Barcellona; era dei Galácticos con Figo 2000, Zidane 2001, Ronaldo 2002, Beckham 2003; le cifre dei trasferimenti variano e non sono usate)",
+    "alternative": [
+      "Figo: il giocatore portato a Madrid, non presidente (già nel gioco)",
+      "Ferrero e altri dirigenti con la F: non presidenti del Real Madrid nell'era dei Galácticos"
+    ]
+  },
+  {
+    "letter": "F",
+    "type": "inizia",
+    "level": "media",
+    "definition": "Centrocampista romano che nel 2014, dopo un gol al Cagliari, corse in tribuna ad abbracciare la nonna e fu ammonito per l'esultanza.",
+    "answer": "Florenzi",
+    "variants": [
+      "Alessandro Florenzi"
+    ],
+    "cat": "giocatore",
+    "epoca": 2010,
+    "ita": true,
+    "verifica": "web: goal.com, nbcsports.com e espn.com (21/9/2014 all'Olimpico, Roma-Cagliari 2-0, secondo gol di Florenzi, abbraccio alla nonna di 82 anni in tribuna e ammonizione per l'esultanza)",
+    "alternative": [
+      "Fabregas e Forlán: stranieri, nessun episodio simile (già nel gioco)"
+    ]
+  }
+]
