@@ -1,0 +1,506 @@
+[
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club polacco che nel 1983 raggiunse la semifinale di Coppa dei Campioni, eliminato dalla Juventus, che da quel club aveva appena prelevato il suo miglior giocatore.",
+    "answer": "Widzew Łódź",
+    "variants": [
+      "Widzew",
+      "RTS Widzew"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: uefa.com e rsssf.org (Coppa dei Campioni 1982-83, semifinale Juventus-Widzew 2-0 e 2-2; Boniek ceduto dal Widzew alla Juventus dopo il Mondiale 1982)",
+    "alternative": [
+      "Wisła Kraków: mai in semifinale di Coppa dei Campioni",
+      "Wolfsburg/Werder (già altre risposte, non polacchi)"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Primo commissario tecnico dell'Inghilterra: guidò i Tre Leoni dal 1946 al 1962 e li portò al loro primo Mondiale, nel 1950.",
+    "answer": "Winterbottom",
+    "variants": [
+      "Walter Winterbottom"
+    ],
+    "cat": "allenatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e nationalfootballmuseum.com (prima guida tecnica dell'Inghilterra 1946-1962, primo Mondiale 1950 in Brasile)",
+    "alternative": [
+      "Wenger (già usato come risposta, non CT inglese)",
+      "Walker/Wright: non CT dell'Inghilterra"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore tedesco che vinse la Coppa UEFA 1975 con il Borussia Mönchengladbach e subito dopo passò sulla panchina del Barcellona.",
+    "answer": "Weisweiler",
+    "variants": [
+      "Hennes Weisweiler",
+      "Johannes Weisweiler"
+    ],
+    "cat": "allenatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: fcbarcelona.com (scheda allenatore 1975-76) e datencenter.dfb.de (titoli con il Gladbach, Coppa UEFA 1974/75)",
+    "alternative": [
+      "Weber/Wenger: non allenarono il Barcellona dopo una Coppa UEFA col Gladbach"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club belga del Limburgo, vincitore della Coppa del Belgio 1982, che l'anno dopo raggiunse la semifinale di Coppa delle Coppe, battuto dall'Aberdeen poi vincitore.",
+    "answer": "Waterschei",
+    "variants": [
+      "Waterschei Thor",
+      "KSV Waterschei",
+      "Thor Waterschei",
+      "Waterschei SV Thor",
+      "K. Waterschei SV Thor Genk"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: rsssf.org e uefa.com / dfb.de (Coppa del Belgio 1981-82: finale 2-0 al Waregem; Coppa delle Coppe 1982-83: Aberdeen-Waterschei 5-1 e 0-1, 5-2 complessivo)",
+    "alternative": [
+      "Waregem: finalista battuto nella Coppa del Belgio 1982, non semifinalista europeo",
+      "Wolfsburg/Werder (già usati, tedeschi)"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante liberiano, ex Monaco di Wenger, nel 1998 segnò l'unico gol della semifinale di FA Cup che portò l'Arsenal verso il «double».",
+    "answer": "Wreh",
+    "variants": [
+      "Christopher Wreh",
+      "Chris Wreh"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: arsenal.com e 11v11.com / wolves.co.uk (FA Cup 1998, semifinale Arsenal-Wolverhampton 1-0 del 5 aprile a Villa Park, gol di Wreh; arrivato dal Monaco nel 1997)",
+    "alternative": [
+      "Weah: liberiano ma mai all'Arsenal",
+      "Wright: inglese, non segnò quel gol"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club marocchino fondato nel 1937, vincitore della Champions League africana nel 1992, nel 2017 e nel 2022: nelle finali del 2017 e del 2022 batté l'Al Ahly.",
+    "answer": "Wydad",
+    "variants": [
+      "Wydad Casablanca",
+      "Wydad AC",
+      "Wydad Athletic Club"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: cafonline.com e wydadac.ma (titoli CAF 1992, 2017, 2022; fondazione 1937; avversari delle finali 2017 e 2022)",
+    "alternative": [
+      "Wolfsberger (austriaco)",
+      "Wanderers: nessun club africano con titoli continentali"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club inglese finalista della prima edizione della Coppa UEFA, nel 1972, sconfitto in una finale tutta inglese dal Tottenham.",
+    "answer": "Wolverhampton",
+    "variants": [
+      "Wolves",
+      "Wolverhampton Wanderers",
+      "Wolverhampton Wanderers FC"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale Coppa UEFA 1972: Wolverhampton-Tottenham 1-2 e 1-1, 2-3 complessivo)",
+    "alternative": [
+      "West Ham/Watford: mai finalisti di quella edizione"
+    ]
+  },
+  {
+    "letter": "W",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club austriaco della Carinzia che nel settembre 2019 vinse 4-0 sul campo del Borussia Mönchengladbach all'esordio nel girone di Europa League.",
+    "answer": "Wolfsberger",
+    "variants": [
+      "Wolfsberger AC",
+      "WAC",
+      "RZ Pellets WAC",
+      "Wolfsberg"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com e derstandard.at (Mönchengladbach-Wolfsberger 0-4 del 19 settembre 2019, Europa League; club di Wolfsberg, Carinzia)",
+    "alternative": [
+      "Wacker Innsbruck: club del Tirolo, non quella partita",
+      "Wolfsburg (già usato, tedesco)"
+    ]
+  },
+  {
+    "letter": "X",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club svizzero campione nazionale nel 1987 e nel 1988: nell'autunno 1987 vinse 2-1 in casa contro il Bayern Monaco in Coppa dei Campioni, ma fu eliminato.",
+    "answer": "Xamax",
+    "variants": [
+      "Neuchâtel Xamax",
+      "Xamax Neuchâtel",
+      "Neuchâtel Xamax FCS"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: rsssf.org e datencenter.dfb.de (Xamax campione svizzero 1986-87 e 1987-88; Coppa dei Campioni 1987-88: Xamax-Bayern 2-1 il 21 ottobre, Bayern-Xamax 2-0 il 4 novembre)",
+    "alternative": [
+      "Xanthi (già usato, greco, mai campione nazionale)"
+    ]
+  },
+  {
+    "letter": "X",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club andaluso che nel 2009 salì per la prima volta nella sua storia in Primera División, per retrocedere dopo una sola stagione.",
+    "answer": "Xerez",
+    "variants": [
+      "Xerez CD",
+      "Xerez Club Deportivo",
+      "Jerez",
+      "Xerez Deportivo"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Xerez CD, Segunda División 2008-09: primo posto e promozione, 2009-10 ultimo posto in Primera) e arxiu.fcbarcelona.cat (promozione del Xerez, giugno 2009)",
+    "alternative": [
+      "Xanthi (già usato, greco)"
+    ]
+  },
+  {
+    "letter": "X",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista basco ritiratosi nel 2018 dopo aver giocato tutta la carriera con la Real Sociedad, di cui era capitano.",
+    "answer": "Xabi Prieto",
+    "variants": [
+      "Prieto",
+      "Xabier Prieto"
+    ],
+    "cat": "giocatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: laliga.com e realsociedad.eus (ritiro annunciato aprile 2018, «one-club man» della Real Sociedad dal 2003 al 2018, capitano)",
+    "alternative": [
+      "Xabi Alonso (già usato: carriera in più club)",
+      "Xavi (già usato, catalano del Barcellona)"
+    ]
+  },
+  {
+    "letter": "X",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Soprannome del Boca Juniors, deformazione del termine con cui nel dialetto ligure si chiamano i genovesi.",
+    "answer": "Xeneize",
+    "variants": [
+      "Xeneizes"
+    ],
+    "cat": "curiosita",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (History of Boca Juniors) e billiken.lat (origine ligure «zenéixi», fondatori di discendenza genovese)",
+    "alternative": [
+      "Nessun'altra parola con la X: il soprannome rimanda ai liguri di Genova"
+    ]
+  },
+  {
+    "letter": "X",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante francese che vestì le maglie di Paris Saint-Germain e Marsiglia e nel 1999 giocò in Premier League con il Watford.",
+    "answer": "Xavier Gravelaine",
+    "variants": [
+      "Gravelaine"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e 11v11.com (carriera: PSG, Strasburgo, Marsiglia 1996-98, prestito al Watford a fine 1999, poi Le Havre e Monaco)",
+    "alternative": [
+      "Xavi/Xavier Simons (già usati, spagnolo/olandese senza Watford né OM)"
+    ]
+  },
+  {
+    "letter": "Y",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante nigeriano che segnò il primo gol della sua Nazionale ai Mondiali, contro la Bulgaria nel 1994, e lo festeggiò aggrappandosi alla rete.",
+    "answer": "Yekini",
+    "variants": [
+      "Rashidi Yekini",
+      "Rasheed Yekini"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: fifa.com (Remembering Nigeria's goalsfather) e goal.com (primo gol nigeriano ai Mondiali, 3-0 alla Bulgaria nel 1994, esultanza con la rete)",
+    "alternative": [
+      "Yakubu/Yobo: nigeriani ma non autori di quel gol"
+    ]
+  },
+  {
+    "letter": "Y",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante argentino detto «Chirola», vincitore della Scarpa d'oro europea nel 1974 con lo Sporting Lisbona.",
+    "answer": "Yazalde",
+    "variants": [
+      "Héctor Yazalde",
+      "Casimiro Yazalde"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: espn.com e rsssf.org (Scarpa d'oro europea 1973-74: Yazalde, Sporting) e goal.com (soprannome «Chirola», unico argentino oltre a Messi)",
+    "alternative": [
+      "Yeboah/Yekini: africani, mai Scarpa d'oro"
+    ]
+  },
+  {
+    "letter": "Y",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante ghanese che con l'Eintracht Francoforte divise il titolo di capocannoniere della Bundesliga nel 1992-93 e nel 1993-94, poi passò al Leeds United.",
+    "answer": "Yeboah",
+    "variants": [
+      "Tony Yeboah",
+      "Anthony Yeboah"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: bundesliga.com e datencenter.dfb.de (capocannoniere ex aequo 1992-93 con Kirsten, 20 gol, e 1993-94 con Kuntz, 18 gol; al Leeds da gennaio 1995)",
+    "alternative": [
+      "Yekini: nigeriano, mai in Bundesliga come capocannoniere",
+      "Yorke (già usato, trinidadiano)"
+    ]
+  },
+  {
+    "letter": "Y",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista gallese del Leeds degli anni Settanta, in seguito CT del Galles, la cui squadra mancò il Mondiale 1994 perdendo in casa con la Romania.",
+    "answer": "Yorath",
+    "variants": [
+      "Terry Yorath",
+      "Terence Yorath"
+    ],
+    "cat": "allenatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: skysports.com e faw.cymru (Leeds 1967-76, CT del Galles 1988-94, sconfitta con la Romania nell'ultima partita di qualificazione al Mondiale 1994)",
+    "alternative": [
+      "Yorke (già usato, trinidadiano)"
+    ]
+  },
+  {
+    "letter": "Y",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Difensore centrale scozzese definito «un colosso» da Shankly, capitano del Liverpool che nel 1965 vinse la prima FA Cup della sua storia.",
+    "answer": "Yeats",
+    "variants": [
+      "Ron Yeats",
+      "Ronald Yeats"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: liverpoolfc.com (Liverpool's Greatest n.27; arrivo dal Dundee United nel 1961, FA Cup 1965 2-1 al Leeds) e en.wikipedia.org (primo capitano del Liverpool a sollevare la FA Cup)",
+    "alternative": [
+      "Yashin (già usato, portiere sovietico)"
+    ]
+  },
+  {
+    "letter": "Y",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Difensore colombiano, capitano della Nazionale dal 2008 al 2014, che in Italia vestì le maglie di Chievo, Milan e Atalanta.",
+    "answer": "Yepes",
+    "variants": [
+      "Mario Yepes",
+      "Mario Alberto Yepes"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e africa.espn.com (capitano della Colombia 2008-2014; Chievo 2008-10, Milan 2010-13, Atalanta 2013-14)",
+    "alternative": [
+      "Yamal/Yaya Touré (già usati, altre carriere)"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista greco, capitano della Nazionale campione d'Europa nel 2004 e miglior giocatore di quel torneo; giocò anche in Inghilterra e in Italia.",
+    "answer": "Zagorakis",
+    "variants": [
+      "Theodoros Zagorakis",
+      "Theo Zagorakis",
+      "Thodoris Zagorakis"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com (Euro history makers 2004) e lcfc.com (Leicester 1998-2000, Bologna 2004-05)",
+    "alternative": [
+      "Zagallo/Zambrotta: altre nazionalità"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club egiziano del Cairo, grande rivale dell'Al Ahly, vincitore della Champions League africana nel 1984, 1986, 1993, 1996 e 2002.",
+    "answer": "Zamalek",
+    "variants": [
+      "Zamalek SC",
+      "Al Zamalek",
+      "Zamalek Sporting Club"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: cafonline.com (finale 2002 contro il Raja) e english.ahram.org.eg (finali vinte: 1984, 1986, 1993, 1996, 2002 con avversari e risultati)",
+    "alternative": [
+      "Zenit/Zürich: europei"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale africana che al Mondiale 1974, unica partecipazione con questo nome, perse 9-0 con la Jugoslavia dopo il 2-0 con la Scozia.",
+    "answer": "Zaire",
+    "variants": [
+      "Repubblica Democratica del Congo"
+    ],
+    "cat": "nazionale",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: inside.fifa.com (Leopards roar Germany 1974) e en.wikipedia.org (DR Congo at the FIFA World Cup: 0-2 Scozia, 0-9 Jugoslavia, 0-3 Brasile nel 1974)",
+    "alternative": [
+      "Zambia (già usata): mai al Mondiale 1974"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore argentino che condusse l'Estudiantes a tre Copa Libertadores di fila, dal 1968 al 1970, e alla Coppa Intercontinentale 1968 contro il Manchester United.",
+    "answer": "Zubeldía",
+    "variants": [
+      "Osvaldo Zubeldía"
+    ],
+    "cat": "allenatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: espndeportes.espn.com e rsssf.org (Libertadores 1968-69-70 e Intercontinentale 1968 contro il Manchester United, 1-0 e 1-1)",
+    "alternative": [
+      "Zagallo/Zeman (già usati, altri allenatori)"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore croato, ex nazionale jugoslavo, che nel 1968-69 portò il Bayern Monaco alla vittoria in campionato e in coppa nazionale.",
+    "answer": "Zebec",
+    "variants": [
+      "Branko Zebec"
+    ],
+    "cat": "allenatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: fcbayern.com e datencenter.dfb.de (Zebec allenatore del Bayern, campione di Germania e vincitore della Coppa 1968/69)",
+    "alternative": [
+      "Zeman (già usato, boemo-italiano)",
+      "Zagallo: brasiliano"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Fantasista sovietico della Dinamo Kiev vincitrice della Coppa delle Coppe 1986, che nel 1988 passò alla Juventus.",
+    "answer": "Zavarov",
+    "variants": [
+      "Aleksandr Zavarov",
+      "Oleksandr Zavarov",
+      "Alexander Zavarov",
+      "Alexandr Zavarov"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: fcdynamo.com e en.wikipedia.org (Dinamo Kiev 1983-88, Coppa delle Coppe 1985-86, Juventus 1988-90)",
+    "alternative": [
+      "Zola/Zidane/Zenga: nessuno sovietico alla Juventus nel 1988"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Difensore colombiano il cui ginocchio, nei quarti dei Mondiali 2014 contro il Brasile, fratturò una vertebra a Neymar.",
+    "answer": "Zúñiga",
+    "variants": [
+      "Camilo Zúñiga",
+      "Camilo Zúñiga Mosquera"
+    ],
+    "cat": "giocatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: abc7.com ed espn.com (Brasile-Colombia 2-1 del 4 luglio 2014 a Fortaleza, contatto di Zúñiga su Neymar, frattura della terza vertebra lombare)",
+    "alternative": [
+      "Zapata/Zambrano: non coinvolti in quell'episodio"
+    ]
+  },
+  {
+    "letter": "Z",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club svizzero eliminato dal Real Madrid nella semifinale di Coppa dei Campioni 1964.",
+    "answer": "Zurigo",
+    "variants": [
+      "FC Zürich",
+      "Zürich"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com e rsssf.org (Coppa dei Campioni 1963-64, semifinale Zurigo-Real Madrid 1-2 e 0-6)",
+    "alternative": [
+      "Zenit (già usato, russo)",
+      "Zalgiris: lituano, mai semifinalista"
+    ]
+  }
+]

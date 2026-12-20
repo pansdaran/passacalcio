@@ -1,0 +1,783 @@
+[
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere polacco che nel 1973 a Wembley, definito «pagliaccio» da Brian Clough alla vigilia, bloccò l'Inghilterra sull'1-1 e qualificò la Polonia ai Mondiali.",
+    "answer": "Tomaszewski",
+    "variants": [
+      "Jan Tomaszewski"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: fourfourtwo.com e inside.fifa.com (England-Poland 1-1, 17 ottobre 1973, Wembley; Clough aveva dato del «clown» al portiere in TV; Polonia qualificata ai Mondiali 1974) e 11v11.com (scheda della partita)",
+    "alternative": [
+      "Toldo (portiere italiano): nessun legame con Wembley 1973",
+      "Taffarel (portiere brasiliano): nazionalità diversa"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Guardalinee sovietico di origini azere nella finale dei Mondiali 1966 a Wembley, a cui è intitolato lo stadio nazionale di Baku.",
+    "answer": "Tofiq Bahramov",
+    "variants": [
+      "Bahramov",
+      "Tofik Bahramov",
+      "Tofig Bahramov",
+      "Tofiq Bakhramov",
+      "Tofik Bakhramov",
+      "Bakhramov"
+    ],
+    "cat": "arbitro",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (guardalinee della finale 1966 e della partita inaugurale; stadio nazionale di Baku, ribattezzato Tofiq Bahramov Republican Stadium nel 1993) e irishtimes.com (unico ufficiale di gara con uno stadio nazionale a lui intitolato)",
+    "alternative": [
+      "Gottfried Dienst, l'arbitro della finale 1966: cognome con D e di nazionalità svizzera, non guardalinee"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore uruguaiano detto «il Maestro», alla guida della nazionale dal 2006 al 2021, che in Italia allenò Cagliari e Milan.",
+    "answer": "Tabárez",
+    "variants": [
+      "Óscar Tabárez",
+      "Oscar Washington Tabarez"
+    ],
+    "cat": "allenatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (CT dell'Uruguay dal 7 marzo 2006 all'ultima partita del 16-11-2021; Cagliari 1994-95 e Milan 1996) e foxnews.com (soprannome «El Maestro»)",
+    "alternative": [
+      "Tevez e altri uruguaiani con la T: non allenatori della Celeste"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Terzino destro del Milan di Sacchi e Capello, squalificato dalla FIFA per la gomitata che ruppe il naso a Luis Enrique ai Mondiali del 1994.",
+    "answer": "Tassotti",
+    "variants": [
+      "Mauro Tassotti"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e fcbarcelona.com (Italia-Spagna, quarti di finale 1994: gomitata di Tassotti a Luis Enrique, naso rotto; squalifica FIFA di otto partite) e cbc.ca (ban non punito dall'arbitro in campo)",
+    "alternative": [
+      "Torricelli: terzino juventino, nessun episodio con Luis Enrique"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club delle Canarie che nel 1996-97 raggiunse la semifinale di Coppa UEFA, eliminato dallo Schalke 04 ai supplementari del ritorno.",
+    "answer": "Tenerife",
+    "variants": [
+      "CD Tenerife",
+      "Club Deportivo Tenerife"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: datencenter.dfb.de e uefa.com (semifinale UEFA 1996-97: Tenerife-Schalke 1-0 il 8 aprile, Schalke-Tenerife 2-0 dopo i supplementari il 22 aprile) e en.wikipedia.org (stagione 1996-97 del Tenerife)",
+    "alternative": [
+      "Torino: mai in semifinale di Coppa UEFA nel 1996-97",
+      "Toulouse: nessuna semifinale UEFA 1996-97"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club olandese che nel 2010, con Steve McClaren in panchina, vinse il primo campionato della sua storia, assicurandoselo con un 2-0 sul campo del NAC Breda.",
+    "answer": "Twente",
+    "variants": [
+      "FC Twente",
+      "Twente Enschede",
+      "FC Twente Enschede"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: uefa.com (Twente claim maiden Eredivisie title: 2-0 a casa del NAC Breda il 2 maggio 2010, primo titolo dalla fondazione del 1965) e en.wikipedia.org (stagione 2009-10 del Twente, allenatore McClaren)",
+    "alternative": [
+      "Tilburg/Willem II: altro club con W, titoli in epoche diverse"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club del Mar Nero che nel 1975-76 fu il primo non di Istanbul a vincere il campionato turco di prima divisione.",
+    "answer": "Trabzonspor",
+    "variants": [
+      "Trabzon"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1975-76 1.Lig e History of Trabzonspor: primo titolo e prima squadra non istanbuliota a vincere la lega, allenatore Özyazıcı) e footballhistory.org (primo titolo 1975-76)",
+    "alternative": [
+      "Tunisia/Turchia: nazionali, non club"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante danese che segnò i due gol della vittoria sull'Uruguay ai Mondiali 2002, vinse la Coppa UEFA con il Feyenoord e giocò poi per Milan e Stoccarda.",
+    "answer": "Tomasson",
+    "variants": [
+      "Jon Dahl Tomasson"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e lex.dk (Heerenveen, Newcastle, Feyenoord, Milan, Stoccarda, Villarreal; 4 gol al Mondiale 2002, doppietta nel 2-1 all'Uruguay) e uefa.com (Feyenoord vincitore della Coppa UEFA 2002 con gol di Tomasson in finale)",
+    "alternative": [
+      "Tomasz Radzinski e altri attaccanti con T: non danesi"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante brasiliano del Cruzeiro, campione del mondo nel 1970, che smise a soli 26 anni per un problema alla retina e diventò medico.",
+    "answer": "Tostão",
+    "variants": [
+      "Eduardo Gonçalves de Andrade"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fifa.com (titolare in tutte le partite del Mondiale 1970 con 2 gol; distacco della retina, ritiro a 26 anni, poi medico) e noticiascaracol.com (ritiro a 26 anni e carriera in medicina)",
+    "alternative": [
+      "Taffarel: brasiliano con la T ma portiere, campione nel 1994"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Terzino destro strappato ai dilettanti della Caratese dopo un'amichevole contro la Juventus, che lo portò a Torino nel 1992; nel 1998 passò alla Fiorentina.",
+    "answer": "Torricelli",
+    "variants": [
+      "Moreno Torricelli"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e thesefootballtimes.co (Caratese 1990-92, amichevole del luglio 1992 contro la Juventus, ingaggiato da Trapattoni; Juventus 1992-98, Fiorentina 1998-2002) e soccerway.com (trasferimenti)",
+    "alternative": [
+      "Tacconi/Tassotti: altri italiani con la T, ma senza il passaggio dai dilettanti della Caratese"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore gallese che vinse la Coppa del Re 1987 con la Real Sociedad e la Liga 1989-90 con il Real Madrid.",
+    "answer": "Toshack",
+    "variants": [
+      "John Toshack"
+    ],
+    "cat": "allenatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (stagione 1989-90 del Real Madrid: Toshack allenatore, 107 gol in 38 partite) e realmadrid.com (venticinquesima Liga) e faw.cymru (gallese, Real Sociedad Coppa del Re 1987)",
+    "alternative": [
+      "Tabárez: allenò il Milan, non il Real Madrid né la Real Sociedad"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio di Parma intitolato a un ex presidente della società, scomparso prima del completamento dell'impianto.",
+    "answer": "Tardini",
+    "variants": [
+      "Ennio Tardini",
+      "Stadio Tardini",
+      "Stadio Ennio Tardini"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org (Stadio Ennio Tardini: Tardini presidente 1921-1923, morto il 16 agosto 1923, impianto intitolato in suo onore) e parmacalcio1913.com (storia dello stadio)",
+    "alternative": [
+      "Tre Fontane e altri stadi con la T: non intitolati a un presidente del Parma"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale africana che al Mondiale 2006, con il tedesco Otto Pfister in panchina, perse tutte e tre le partite del girone, battuta da Corea del Sud, Svizzera e Francia.",
+    "answer": "Togo",
+    "variants": [
+      "Repubblica Togolese"
+    ],
+    "cat": "nazionale",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: datencenter.dfb.de (Corea del Sud-Togo 2-1, Svizzera-Togo 2-0, Francia-Togo 2-0, Mondiale 2006 girone G) e fifa.com (Togo al Mondiale 2006 sotto Otto Pfister)",
+    "alternative": [
+      "Tunisia: nel 2006 pareggiò 2-2 con l'Arabia Saudita",
+      "Trinidad e Tobago: pareggiò 0-0 con la Svezia e allenata da Beenhakker"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale oceanica che nel 2012 vinse la Coppa d'Oceania e alla Confederations Cup 2013 perse 10-0 con la Spagna.",
+    "answer": "Tahiti",
+    "variants": [
+      "Polinesia Francese"
+    ],
+    "cat": "nazionale",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Tahiti at the FIFA Confederations Cup: qualificata vincendo l'OFC Nations Cup 2012; Spagna-Tahiti 10-0 il 20 giugno 2013 al Maracanã) e foxsports.com (Spain routs Tahiti 10-0)",
+    "alternative": [
+      "Tonga: mai vincitore della Coppa d'Oceania"
+    ]
+  },
+  {
+    "letter": "T",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere brasiliano campione del mondo nel 1994, che in Italia giocò con Parma e Reggiana e poi in Turchia con il Galatasaray.",
+    "answer": "Taffarel",
+    "variants": [
+      "Cláudio Taffarel",
+      "Cláudio André Mergen Taffarel"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e statscrew.com (Internacional, Parma, Reggiana, Atlético Mineiro, Galatasaray; Mondiale 1994 vinto) e fourfourtwo.com (arrivo al Parma dopo Italia '90)",
+    "alternative": [
+      "Tostão: brasiliano con la T, ma attaccante campione nel 1970",
+      "Toldo: portiere italiano senza Galatasaray"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club ungherese di Budapest, finalista della Coppa delle Fiere 1969, battuto dal Newcastle United per 6-2 complessivo.",
+    "answer": "Újpest",
+    "variants": [
+      "Újpesti Dózsa",
+      "Ujpest Dozsa",
+      "Újpest FC",
+      "Újpesti TE"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1969 Inter-Cities Fairs Cup final: Newcastle-Újpesti Dózsa 3-0 e Újpesti Dózsa-Newcastle 2-3, 6-2 complessivo) e 11v11.com (schede delle due partite, 29 maggio e 11 giugno 1969)",
+    "alternative": [
+      "Ferencváros: altro club di Budapest, ma con iniziale F",
+      "Union Saint-Gilloise e Unirea: non ungheresi"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club giapponese che nel 2007 vinse la Champions League asiatica battendo gli iraniani del Sepahan e chiuse terzo il Mondiale per club dello stesso anno.",
+    "answer": "Urawa",
+    "variants": [
+      "Urawa Reds",
+      "Urawa Red Diamonds"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (2007 AFC Champions League final: Urawa-Sepahan 3-1 complessivo) e rsssf.org (Mondiale per club 2007: Urawa terzo, 2-2 e 4-2 ai rigori con l'Étoile du Sahel dopo la semifinale persa 1-0 col Milan)",
+    "alternative": [
+      "Ulsan: club sudcoreano, vincitore asiatico nel 2012 e 2020 e non nel 2007"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club rumeno dell'Oltenia che nel 1982-83 raggiunse la semifinale di Coppa UEFA, eliminato dal Benfica.",
+    "answer": "Universitatea Craiova",
+    "variants": [
+      "Craiova",
+      "FC Universitatea Craiova",
+      "U Craiova",
+      "Universitatea"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (Coppa UEFA 1982-83: semifinale Benfica-Craiova 0-0 e Craiova-Benfica 1-1, Benfica qualificato per i gol in trasferta, poi finale con l'Anderlecht)",
+    "alternative": [
+      "Universitatea Cluj (U Cluj): altro club rumeno con la U, mai in semifinale di Coppa UEFA",
+      "Unirea Urziceni: club rumeno con la U, ma non in semifinale di Coppa UEFA"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club di Bruxelles, vincitore di undici titoli belgi tra il 1904 e il 1935 e autore di una serie di 60 partite di campionato senza sconfitte.",
+    "answer": "Union Saint-Gilloise",
+    "variants": [
+      "Royale Union Saint-Gilloise",
+      "Union SG",
+      "USG",
+      "Union St-Gilloise"
+    ],
+    "cat": "club",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rusg.brussels (11 titoli belgi 1904-1935, club più vittorioso del Belgio prima della guerra) e rsssf.org (Union's series of 60 matches unbeaten in Eerste Klasse, 1933-1935)",
+    "alternative": [
+      "Anderlecht e altri club di Bruxelles: iniziale diversa e senza la serie di 60 partite"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere tedesco, campione d'Europa nel 1983 con l'Amburgo, escluso dalla nazionale dopo aver dato del «Suppenkasper» a Beckenbauer; giocò poi all'Eintracht Francoforte.",
+    "answer": "Uli Stein",
+    "variants": [
+      "Ulrich Stein"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e datencenter.dfb.de (Amburgo 1980-87 con Coppa dei Campioni 1983, Eintracht Francoforte 1987-94; 6 presenze in nazionale 1983-86) e sport1.de (pugno a Wegmann nel 1987; offesa a Beckenbauer che chiuse la carriera internazionale)",
+    "alternative": [
+      "Uli Hoeneß e Uli Stielike (risposta già presa): non portieri"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Dirigente che presiedeva la Lazio nell'anno del primo scudetto, il 1973-74 di Maestrelli e Chinaglia.",
+    "answer": "Umberto Lenzini",
+    "variants": [
+      "Lenzini"
+    ],
+    "cat": "dirigente",
+    "epoca": 1970,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org (stagione 1973-74 della Lazio, scudetto del 12 maggio 1974) e laziostories.com (Umberto Lenzini presidente dal 1965 e principale azionista, scudetto 1974 con Maestrelli e Chinaglia)",
+    "alternative": [
+      "Umberto Agnelli (risposta già presa): presidente della Juventus"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Difensore ceco, semifinalista all'Europeo 2004, che giocò per Amburgo e Fiorentina prima di vincere l'Europa League 2010 con l'Atlético Madrid.",
+    "answer": "Ujfaluši",
+    "variants": [
+      "Tomáš Ujfaluši"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (Amburgo, Fiorentina, Atlético Madrid con Europa League e Supercoppa UEFA 2010; bronzo a Euro 2004 con la Repubblica Ceca; poi Galatasaray)",
+    "alternative": [
+      "Upamecano (risposta già presa): francese, non ceco"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club rumeno campione nazionale nel 2009, alla sua terza stagione in massima serie, che l'anno dopo giocò la fase a gironi di Champions League.",
+    "answer": "Unirea Urziceni",
+    "variants": [
+      "Unirea",
+      "FC Unirea Urziceni",
+      "Urziceni"
+    ],
+    "cat": "club",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (campione di Romania 2008-09 alla terza stagione di prima divisione; Champions League 2009-10 nel gruppo con Siviglia, Stoccarda e Rangers, terzo con 8 punti)",
+    "alternative": [
+      "Universitatea Craiova: club rumeno con la U, ma non campione nel 2009"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante nato nella DDR, dalla Dynamo Dresda passato al Bayer Leverkusen, di cui divenne bandiera: tre volte capocannoniere della Bundesliga, la prima a pari merito con un attaccante ghanese.",
+    "answer": "Ulf Kirsten",
+    "variants": [
+      "Kirsten"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e bundesliga.com (capocannoniere 1992-93 con 20 gol a pari merito con Yeboah, 1996-97 e 1997-98 con 22 gol) e bayer04.de (Dynamo Dresda, 350 partite nel Leverkusen)",
+    "alternative": [
+      "Uwe Seeler (risposta già presa): nessun legame con Leverkusen"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio di Göteborg che ospitò la finale dell'Europeo 1992, vinta 2-0 dalla Danimarca sulla Germania.",
+    "answer": "Ullevi",
+    "variants": [
+      "Nya Ullevi",
+      "Ullevi Stadium"
+    ],
+    "cat": "stadio",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale di Euro 1992 disputata il 26 giugno 1992 al Nya Ullevi di Göteborg, Danimarca-Germania 2-0 con Jensen e Vilfort)",
+    "alternative": [
+      "Upton Park (risposta già presa): stadio londinese"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Esterno turco, terzo ai Mondiali 2002, che dopo la Coppa UEFA vinta con il Galatasaray giocò al Milan e poi vinse il double con il Werder Brema.",
+    "answer": "Ümit Davala",
+    "variants": [
+      "Davala"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (Galatasaray 1996-2001 con Coppa UEFA e Supercoppa UEFA; Milan 2001; Werder Brema, double Bundesliga e Coppa di Germania 2003-04; Turchia terza al Mondiale 2002)",
+    "alternative": [
+      "Ümit Karan: attaccante turco del Galatasaray, non esterno e senza il double con il Werder Brema"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere argentino detto «el Pato», campione del mondo nel 1978, bandiera del River Plate, che giocò poi in Spagna con l'Atlético Madrid.",
+    "answer": "Ubaldo Fillol",
+    "variants": [
+      "Fillol",
+      "Ubaldo Matildo Fillol"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e espndeportes.espn.com (Quilmes, Racing, River Plate 1973/74-83, Argentina campione del mondo 1978; Atlético Madrid e Supercoppa di Spagna 1985; soprannome «el Pato»)",
+    "alternative": [
+      "Uruguay (risposta già presa) o altri con la U: non portieri argentini"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore svizzero che vinse due titoli nazionali con il Basilea (2016 e 2017) e poi portò un club della Berlino orientale alla prima promozione in Bundesliga (2019) e alla prima qualificazione in Champions League.",
+    "answer": "Urs Fischer",
+    "variants": [
+      "Fischer"
+    ],
+    "cat": "allenatore",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e bundesliga.com (Basilea 2015-17 con due Super League; allenatore dell'Union Berlin da giugno 2018 a novembre 2023, prima promozione in Bundesliga nel 2019, qualificazione alla Champions League dal quarto posto 2022-23)",
+    "alternative": [
+      "Urs Meier (risposta già presa): arbitro svizzero, non allenatore"
+    ]
+  },
+  {
+    "letter": "U",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club sudcoreano che vinse la Champions League asiatica nel 2012, battendo 3-0 l'Al-Ahli in finale, e di nuovo nel 2020, battendo 2-1 il Persepolis a Doha.",
+    "answer": "Ulsan",
+    "variants": [
+      "Ulsan Hyundai",
+      "Ulsan HD",
+      "Ulsan Hyundai FC"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (2012 AFC Champions League final: Ulsan-Al-Ahli 3-0; 2020 final: Persepolis-Ulsan 1-2) e fifa.com (Ulsan campione d'Asia nel 2012 e nel 2020)",
+    "alternative": [
+      "Urawa: club giapponese, non sudcoreano e non vincitore sul Persepolis nel 2020"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista della «Crazy Gang» che vinse la FA Cup 1988 con il Wimbledon contro il Liverpool; giocò anche per Leeds, Sheffield United, Chelsea e Queens Park Rangers, e per il Galles.",
+    "answer": "Vinnie Jones",
+    "variants": [
+      "Vincent Jones",
+      "Jones"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e planetfootball.com (FA Cup 1988: Wimbledon-Liverpool 1-0, Jones titolare; Sheffield United, Leeds, Chelsea, Wimbledon e QPR nel 1998) e sporting-heroes.net (presenze con il Galles 1994-97, debutto il 14 dicembre 1994 contro la Bulgaria)",
+    "alternative": [
+      "Viduka e Vieira (già preso): non vincitori della FA Cup 1988 con il Wimbledon",
+      "Joey Jones: gallese del Liverpool, ma J e senza Wimbledon 1988"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Difensore detto «lo Zar», arcigno marcatore, scudettato con Roma e Sampdoria e vincitore della Champions League 1996 con la Juventus.",
+    "answer": "Vierchowod",
+    "variants": [
+      "Pietro Vierchowod"
+    ],
+    "cat": "giocatore",
+    "epoca": null,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e rsssf.org (Como, Fiorentina, Roma scudetto 1982-83, Sampdoria con scudetto 1991 e Coppa delle Coppe 1990, Juventus 1995-96 con Champions League, Milan 1996-97, Piacenza) e corrieredellosport.it (soprannome «lo Zar»)",
+    "alternative": [
+      "Vidic (risposta già presa): serbo, non scudettato con Roma e Sampdoria",
+      "Vierchowod resta l'unico V con quei due scudetti"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club olandese che nel 2017 vinse la sua prima Coppa d'Olanda, battendo 2-0 l'AZ con una doppietta di Van Wolfswinkel.",
+    "answer": "Vitesse",
+    "variants": [
+      "SBV Vitesse",
+      "Vitesse Arnhem"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: fourfourtwo.com e dutchnews.nl (finale di Coppa d'Olanda 2017 a De Kuip, Vitesse-AZ 2-0, due gol di Ricky van Wolfswinkel, primo trofeo importante del club) e en.wikipedia.org (2017 KNVB Cup final)",
+    "alternative": [
+      "Volendam e VVV-Venlo: club olandesi con la V, mai vincitori della Coppa d'Olanda in quell'anno"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club norvegese che vinse il campionato quattro volte di fila tra il 1972 e il 1975.",
+    "answer": "Viking",
+    "variants": [
+      "Viking FK",
+      "Viking Stavanger"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (campione di Norvegia nel 1972, 1973, 1974 e 1975, e in seguito anche nel 1979, 1982 e 1991) (la serie 1972-75 confermata da più pagine, tra cui la storia del club)",
+    "alternative": [
+      "Vålerenga: club norvegese con la V, ma senza una serie di quattro titoli consecutivi"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club ungherese che nel 1985 giocò la finale di Coppa UEFA contro il Real Madrid, perdendo 3-0 in casa all'andata e vincendo 1-0 al Bernabéu.",
+    "answer": "Videoton",
+    "variants": [
+      "Videoton FC",
+      "Fehérvár",
+      "Videoton Székesfehérvár",
+      "MOL Fehérvár"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e realmadrid.com (finale di Coppa UEFA 1985: Videoton-Real Madrid 0-3 l'8 maggio a Székesfehérvár, Real Madrid-Videoton 0-1 il 22 maggio, gol di Májer all'86') e uefa.com",
+    "alternative": [
+      "Vasas: club ungherese con la V, mai in una finale europea contro il Real Madrid"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore inglese che vinse la Liga con il Barcellona nel 1985 e la FA Cup 1991 con il Tottenham, e portò l'Inghilterra alla semifinale di Euro 96.",
+    "answer": "Venables",
+    "variants": [
+      "Terry Venables"
+    ],
+    "cat": "allenatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: fcbarcelona.com e en.wikipedia.org (Barcellona 1984-87, Liga 1985, finale di Coppa dei Campioni 1986; FA Cup 1990-91 con il Tottenham; Euro 96, semifinale persa ai rigori con la Germania) e theweek.com",
+    "alternative": [
+      "Vogts (risposta già presa) e Van Gaal (già presa): allenatori non inglesi"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante australiano: dopo il Croatia Zagreb giocò per Celtic, Leeds e Middlesbrough e fu capitano dell'Australia al Mondiale 2006.",
+    "answer": "Viduka",
+    "variants": [
+      "Mark Viduka"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e footballaustralia.com.au (Melbourne Knights, Croatia Zagreb 1995-98, Celtic, Leeds dal 2000, Middlesbrough dal 2004, Newcastle dal 2007; capitano ai Mondiali 2006) e newcastleunited.com",
+    "alternative": [
+      "Vieri (italiano, nato a Bologna ma cresciuto in Australia): non capitano dell'Australia nel 2006 e non al Leeds"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante belga, bandiera dell'Anderlecht e quattro volte vincitore del Gouden Schoen, poi commissario tecnico del Belgio ai Mondiali 1994.",
+    "answer": "Van Himst",
+    "variants": [
+      "Paul Van Himst"
+    ],
+    "cat": "giocatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (Anderlecht, otto titoli belgi; Gouden Schoen 1960, 1961, 1965 e 1974; CT del Belgio dal 1991 al 1996) e datencenter.dfb.de (Germania-Belgio 3-2, ottavi del Mondiale 1994, Van Himst allenatore)",
+    "alternative": [
+      "Van Hooijdonk, Van Hanegem: olandesi, non belgi",
+      "Vercauteren: belga dell'Anderlecht ma senza Mondiali 1994 da CT"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club veneto che nel 1997 vinse la Coppa Italia con Guidolin in panchina e nel 1997-98 arrivò in semifinale di Coppa delle Coppe, eliminato dal Chelsea.",
+    "answer": "Vicenza",
+    "variants": [
+      "LR Vicenza",
+      "Lanerossi Vicenza",
+      "Vicenza Calcio",
+      "L.R. Vicenza Virtus"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org (Coppa Italia 1996-97 vinta sul Napoli 3-1 complessivo; stagione 1997-98: semifinale di Coppa delle Coppe persa con il Chelsea, 1-0 e 1-3, 2-3 complessivo) e 11v11.com (Vicenza-Chelsea del 2 aprile 1998)",
+    "alternative": [
+      "Verona: scudetto 1985, mai Coppa Italia nel 1997",
+      "Venezia: non in Coppa delle Coppe nel 1997-98"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Difensore jugoslavo, capitano dell'Ajax nella finale di Coppa dei Campioni 1971 vinta 2-0 sul Panathinaikos a Wembley.",
+    "answer": "Vasović",
+    "variants": [
+      "Velibor Vasović"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale di Coppa dei Campioni 1970-71: Ajax-Panathinaikos 2-0 a Wembley il 2 giugno 1971, capitano Velibor Vasović; 32 presenze con la Jugoslavia)",
+    "alternative": [
+      "Vogts (risposta già presa): tedesco, non jugoslavo"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale sudamericana che nel 2011, guidata da César Farías, chiuse al quarto posto la Copa América, battuta 4-1 dal Perù nella finale per il terzo posto.",
+    "answer": "Venezuela",
+    "variants": [
+      "Vinotinto"
+    ],
+    "cat": "nazionale",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e foxsports.com (Copa América 2011: quarti vinti 2-1 sul Cile, prima semifinale nella storia, quarto posto dopo il 4-1 del Perù; allenatore César Farías)",
+    "alternative": [
+      "Uruguay, Paraguay: sudamericane ma con altre iniziali (Uruguay è risposta già presa)"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Bosniaco, ex attaccante di Velež Mostar, Nantes e Paris Saint-Germain, che da allenatore guidò Lille, Rennes, Algeria e Giappone.",
+    "answer": "Vahid Halilhodžić",
+    "variants": [
+      "Halilhodžić",
+      "Vahid"
+    ],
+    "cat": "allenatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fotmob.com (giocatore di Velež, Nantes, PSG fino al 1987; allenatore di Lille, Rennes, PSG, Trabzonspor, Algeria, Giappone, Marocco, Dinamo Zagabria, Costa d'Avorio)",
+    "alternative": [
+      "Vogts, Van Gaal, Villas-Boas: risposte già prese e senza un passato da attaccante bosniaco"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante montenegrino che dal Lecce passò alla Roma e nel 2011 alla Juventus, con cui vinse tre scudetti consecutivi.",
+    "answer": "Vučinić",
+    "variants": [
+      "Mirko Vučinić"
+    ],
+    "cat": "giocatore",
+    "epoca": 2010,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e uefa.com (Lecce 2000-06, Roma dal 2006, Juventus 2011-14 per 15 milioni; Montenegro 46 presenze) e calciomercato.com (tre scudetti consecutivi con la Juventus)",
+    "alternative": [
+      "Vialli e Vieri (Vialli già preso): italiani, non montenegrini"
+    ]
+  },
+  {
+    "letter": "V",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club di Rio de Janeiro che vinse la Copa Libertadores 1998 contro il Barcelona di Guayaquil e perse ai rigori col Corinthians la finale del Mondiale per club 2000.",
+    "answer": "Vasco da Gama",
+    "variants": [
+      "Vasco",
+      "CR Vasco da Gama",
+      "Club de Regatas Vasco da Gama"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org (1998 Copa Libertadores finals: Vasco da Gama 4-1 complessivo; 2000 FIFA Club World Championship final: Corinthians-Vasco 0-0, 4-3 ai rigori al Maracanã) e plus.fifa.com (Corinthians v Vasco da Gama)",
+    "alternative": [
+      "Vitória: club brasiliano con la V, mai vincitore della Libertadores"
+    ]
+  }
+]
