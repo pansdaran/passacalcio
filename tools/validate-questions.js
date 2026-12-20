@@ -44,6 +44,7 @@ const FINAL_MIN_LETTER = 6;
    Si compilano solo dopo averle concordate (e vanno dichiarate nella PR):
    { level: "media", letter: "X", min: 5, reason: "…" } */
 const EXCEPTIONS = [
+  { level: "media", letter: "X", min: 5, reason: "Per la X non si sono trovate 6 domande di livello Medio verificabili: scendere a 5 è stato concordato con il proprietario del progetto." },
 ];
 
 /* Stessa funzione di index.html: confronto senza maiuscole, accenti e simboli. */
