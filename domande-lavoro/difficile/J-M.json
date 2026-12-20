@@ -1,0 +1,745 @@
+[
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore della Germania Ovest dal 1978 al 1984, successore di Helmut Schön: vinse l'Europeo 1980 e perse la finale mondiale del 1982.",
+    "answer": "Jupp Derwall",
+    "variants": [
+      "Derwall",
+      "Josef Derwall"
+    ],
+    "cat": "allenatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (CT della Germania Ovest 1978-84 dopo Schön, Europeo 1980 vinto, secondo posto ai Mondiali 1982)",
+    "alternative": [
+      "Jupp Heynckes: mai CT della Germania Ovest",
+      "Helmut Schön: predecessore, iniziale S"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante scozzese, l'unico del suo Paese ad aver segnato in tre Mondiali consecutivi (1974, 1978, 1982); giocò anche nel Milan.",
+    "answer": "Jordan",
+    "variants": [
+      "Joe Jordan",
+      "Joseph Jordan"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: scottishfa.co.uk e plus.fifa.com (gol ai Mondiali 1974 con Zaire e Jugoslavia, 1978 con Perù, 1982 con URSS; unico scozzese a segnare in tre Mondiali; due stagioni al Milan)",
+    "alternative": [
+      "Jairzinho: brasiliano, segnò in tutte le partite del 1970 (voce a parte)",
+      "Jimmy Johnstone: scozzese del 1974, ma senza gol in tre Mondiali"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Portiere dell'Olanda, in campo nelle finali mondiali del 1974 e del 1978, perse entrambe.",
+    "answer": "Jongbloed",
+    "variants": [
+      "Jan Jongbloed"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e nos.nl (richiamato da Michels per il Mondiale 1974, titolare nei quattro anni seguenti; Olanda battuta in finale da Germania Ovest 1974 e Argentina 1978)",
+    "alternative": [
+      "Altri portieri olandesi con J: nessuno ai Mondiali 1974-78"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Imprenditore spagnolo, presidente dell'Atlético Madrid dal 1987 al 2003 e anche sindaco di Marbella.",
+    "answer": "Jesús Gil",
+    "variants": [
+      "Gil",
+      "Jesús Gil y Gil"
+    ],
+    "cat": "dirigente",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (28° presidente dell'Atlético dal 26/6/1987 al 28/5/2003; sindaco di Marbella: date della carica divergenti tra le fonti, non usate)",
+    "alternative": [
+      "Miguel Ángel Gil: figlio, dirigente poi, iniziale M",
+      "Florentino Pérez: Real Madrid, iniziale F"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club sudcoreano vincitore della Champions League asiatica sia nel 2006 sia nel 2016.",
+    "answer": "Jeonbuk Hyundai Motors",
+    "variants": [
+      "Jeonbuk",
+      "Jeonbuk Motors",
+      "Jeonbuk Hyundai",
+      "Jeonbuk FC"
+    ],
+    "cat": "club",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: fifa.com e en.wikipedia.org (finali ACL 2006 con Al-Karamah 3-2 complessivo e 2016 con Al Ain 3-2 complessivo)",
+    "alternative": [
+      "Altri club coreani campioni d'Asia (Pohang, Ulsan...) hanno iniziali diverse o non vinsero nel 2006 e 2016"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante jugoslavo che con 44 gol nel 1970-71 stabilì il record di reti in una stagione del massimo campionato francese, con la maglia del Marsiglia.",
+    "answer": "Josip Skoblar",
+    "variants": [
+      "Skoblar",
+      "Jozip Skoblar"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e guinnessworldrecords.com (44 gol in Division 1 1970-71, record stagionale; Scarpa d'oro 1971; om.fr: capocannoniere tre volte)",
+    "alternative": [
+      "Jean-Pierre Papin: giocò al Marsiglia, ma il record dei 44 gol è di Skoblar"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore del Liverpool che nel 1983-84, alla prima stagione, vinse campionato, Coppa di Lega e Coppa dei Campioni, battendo ai rigori la Roma.",
+    "answer": "Joe Fagan",
+    "variants": [
+      "Fagan",
+      "Joseph Fagan"
+    ],
+    "cat": "allenatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: liverpoolfc.com e en.wikipedia.org (successore di Paisley nel 1983; treble 1983-84; finale con la Roma 1-1, 4-2 ai rigori)",
+    "alternative": [
+      "Joe Mercer: allenatore inglese, mai al Liverpool",
+      "Bob Paisley: predecessore, iniziale P"
+    ]
+  },
+  {
+    "letter": "J",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Ala destra brasiliana dell'Inter, autore dell'unico gol della finale di Coppa dei Campioni 1965 contro il Benfica.",
+    "answer": "Jair",
+    "variants": [
+      "Jair da Costa",
+      "Jair Costa",
+      "Da Costa"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: uefa.com e inter.it (Inter-Benfica 1-0 a San Siro il 27/5/1965, gol di Jair da Costa; minuto 42' o 43' diverge, non citato)",
+    "alternative": [
+      "Jairzinho: ala brasiliana ma non dell'Inter (risposta già usata, definizione diversa)"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Fuoriclasse che vestì le maglie di tre Nazionali diverse — Cecoslovacchia, Ungheria e Spagna — e fu la grande stella del Barcellona negli anni '50.",
+    "answer": "Kubala",
+    "variants": [
+      "Ladislao Kubala",
+      "László Kubala",
+      "Ladislav Kubala"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rsssf.org (6 presenze con la Cecoslovacchia 1946-47, 3 con l'Ungheria 1948, 19 con la Spagna 1953-61)",
+    "alternative": [
+      "Kocsis: ungherese al Barcellona ma non in tre Nazionali"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Difensore tedesco che tra il 1972 e il 1991 giocò 602 partite di Bundesliga, tutte con l'Eintracht Francoforte: primato assoluto del campionato.",
+    "answer": "Körbel",
+    "variants": [
+      "Karl-Heinz Körbel",
+      "Charly Körbel"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: bundesliga.com e rsssf.org (602 presenze e 45 gol, tutte con l'Eintracht; Kaltz secondo con 581, Kahn terzo con 557)",
+    "alternative": [
+      "Kaltz: 581 presenze, con l'Amburgo",
+      "Kahn: 557 presenze, portiere (già usato)"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante bulgaro che il 17 novembre 1993, al Parc des Princes, segnò al 90' il gol del 2-1 che eliminò la Francia dalla corsa ai Mondiali del 1994.",
+    "answer": "Kostadinov",
+    "variants": [
+      "Emil Kostadinov"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: bta.bg e en.wikipedia.org (Francia-Bulgaria 1-2 il 17/11/1993, doppietta di Kostadinov, gol decisivo al 90')",
+    "alternative": [
+      "Nessun altro K compatibile con il dettaglio del 17/11/1993"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Difensore olandese, capitano dell'Ajax e finalista ai Mondiali sia nel 1974 sia nel 1978; dal 1980 al 1984 giocò nel Napoli.",
+    "answer": "Krol",
+    "variants": [
+      "Ruud Krol",
+      "Rudolf Krol"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e inside.fifa.com (finalista nel 1974 e nel 1978; Ajax 1968-80 con la fascia dal 1974; Napoli 1980-84)",
+    "alternative": [
+      "Altri finalisti 1974 e 1978 (Jongbloed, Neeskens, Rep...) non iniziano con K e non giocarono nel Napoli"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club scozzese che nel 1965 vinse il campionato battendo 2-0 l'Heart of Midlothian a Tynecastle all'ultima giornata, e superandolo per quoziente reti.",
+    "answer": "Kilmarnock",
+    "variants": [
+      "Killie",
+      "Kilmarnock FC"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: spfl.co.uk e en.wikipedia.org (1964-65: Hearts 0-2 Kilmarnock il 24/4/1965; quoziente reti 1,878 contro 1,836)",
+    "alternative": [
+      "Nessun altro club scozzese con K campione nel 1965"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club tedesco che vinse il primo campionato della storia della Bundesliga, nel 1963-64.",
+    "answer": "Köln",
+    "variants": [
+      "Colonia",
+      "1. FC Köln",
+      "FC Köln",
+      "FC Colonia",
+      "Cologne"
+    ],
+    "cat": "club",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: bundesliga.com e dfb.de (primi campioni della Bundesliga 1963-64, 45 punti, sei di vantaggio)",
+    "alternative": [
+      "Kaiserslautern: già usato come risposta, non fu campione nel 1963-64"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club giapponese che nel 2016 fu il primo club asiatico a raggiungere la finale del Mondiale per club, persa 4-2 ai supplementari contro il Real Madrid.",
+    "answer": "Kashima Antlers",
+    "variants": [
+      "Kashima",
+      "Antlers",
+      "Kashima Antlers FC"
+    ],
+    "cat": "club",
+    "epoca": 2010,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e laliga.com (finale Mondiale per club 18/12/2016 a Yokohama, Real Madrid-Kashima 4-2 d.t.s.; primo club asiatico in finale)",
+    "alternative": [
+      "Altri club giapponesi con K (Kawasaki Frontale, Kashiwa Reysol): non finalisti"
+    ]
+  },
+  {
+    "letter": "K",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante ungherese, capocannoniere del Mondiale 1954 con 11 gol, poi giocatore del Barcellona.",
+    "answer": "Kocsis",
+    "variants": [
+      "Sándor Kocsis",
+      "Kocsis Sándor"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e si.com (capocannoniere 1954 con 11 gol; Barcellona, finale di Coppa dei Campioni 1961)",
+    "alternative": [
+      "Kubala: al Barcellona ma non capocannoniere del 1954 (voce a parte)"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Ala polacca capocannoniere del Mondiale 1974 con 7 gol, con la Polonia terza classificata.",
+    "answer": "Lato",
+    "variants": [
+      "Grzegorz Lato"
+    ],
+    "cat": "giocatore",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: fifa.com e uefa.com (capocannoniere nel 1974 con 7 reti; gol decisivo nella finale per il terzo posto, Polonia-Brasile 1-0)",
+    "alternative": [
+      "Lewandowski: attaccante polacco già usato, altra epoca"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Dirigente svedese, presidente della UEFA dal 1990 al 2007, battuto da Blatter nell'elezione alla presidenza della FIFA del 1998.",
+    "answer": "Lennart Johansson",
+    "variants": [
+      "Johansson"
+    ],
+    "cat": "dirigente",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (presidente UEFA 1990-2007; elezione FIFA 1998: 111 voti a Blatter, 80 a Johansson)",
+    "alternative": [
+      "Nessun altro presidente UEFA con L; la voce usa il nome di battesimo per la lettera L"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club della Germania Est finalista della Coppa delle Coppe 1987, sconfitto 1-0 dall'Ajax ad Atene.",
+    "answer": "Lokomotive Leipzig",
+    "variants": [
+      "1. FC Lokomotive Leipzig",
+      "Lok Leipzig",
+      "Lokomotiv Lipsia",
+      "Lokomotive Lipsia",
+      "Lipsia"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: uefa.com e rsssf.org (finale CWC 13/5/1987 allo stadio Olimpico di Atene, Ajax-Lokomotive Leipzig 1-0, gol di Van Basten)",
+    "alternative": [
+      "Lokomotiv Mosca: club russo, mai finalista di Coppa delle Coppe"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Mediano nato in Argentina che giocò una finale mondiale con l'Argentina (1930) e una con l'Italia (1934), vincendola; vestì anche la maglia della Juventus.",
+    "answer": "Luis Monti",
+    "variants": [
+      "Monti",
+      "Luis Felipe Monti",
+      "Luisito Monti"
+    ],
+    "cat": "giocatore",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: inside.fifa.com e olympedia.org (finale 1930 persa con l'Argentina, finale 1934 vinta con l'Italia 2-1; Juventus)",
+    "alternative": [
+      "Luis Suárez (spagnolo, già usato): mai in finale mondiale"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante francese che il 13 luglio 1930, contro il Messico, segnò il primo gol nella storia dei Mondiali.",
+    "answer": "Lucien Laurent",
+    "variants": [
+      "Laurent"
+    ],
+    "cat": "giocatore",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: inside.fifa.com e guinnessworldrecords.com (Francia-Messico 4-1 del 13/7/1930 a Montevideo, primo gol dei Mondiali)",
+    "alternative": [
+      "Altri L: nessun altro autore del primo gol della storia dei Mondiali"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club inglese che nel 1988 vinse la sua prima grande coppa, la Coppa di Lega, battendo 3-2 l'Arsenal a Wembley.",
+    "answer": "Luton Town",
+    "variants": [
+      "Luton"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e fourfourtwo.com (finale di Coppa di Lega 1988 Luton-Arsenal 3-2 a Wembley; primo trofeo importante del club)",
+    "alternative": [
+      "Leicester City e Liverpool: non batterono l'Arsenal nella finale del 1988 (fu Luton-Arsenal)"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio spagnolo inaugurato nel 1957, sede di partite dei Mondiali 1982 e del torneo olimpico 1992, casa del Real Saragozza.",
+    "answer": "La Romareda",
+    "variants": [
+      "Romareda",
+      "Estadio de La Romareda"
+    ],
+    "cat": "stadio",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e laliga.com (inaugurato l'8/9/1957; tre partite del girone 5 nel 1982; sei partite e un quarto di finale ai Giochi 1992; casa del Real Saragozza)",
+    "alternative": [
+      "La Rosaleda (Málaga): stadio del 1982, ma casa del Málaga"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Nazionale che si qualificò all'Europeo 2004 superando la Turchia ai play-off e pareggiò 0-0 con la Germania nel girone.",
+    "answer": "Lettonia",
+    "variants": [
+      "Latvia",
+      "Latvija"
+    ],
+    "cat": "nazionale",
+    "epoca": 2000,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (play-off con la Turchia 1-0 e 2-2, 3-2 complessivo; Lettonia-Germania 0-0 a Porto il 19/6/2004, girone D)",
+    "alternative": [
+      "Lituania, Lussemburgo, Liechtenstein: non presenti all'Europeo 2004"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore olandese che guidò il Real Madrid a tre campionati consecutivi tra il 1987 e il 1989 e portò Trinidad e Tobago ai Mondiali 2006 e la Polonia all'Europeo 2008.",
+    "answer": "Leo Beenhakker",
+    "variants": [
+      "Beenhakker",
+      "Leonardus Beenhakker"
+    ],
+    "cat": "allenatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (Liga 1986-87, 1987-88, 1988-89 con il Real Madrid; Trinidad e Tobago ai Mondiali 2006; Polonia all'Europeo 2008)",
+    "alternative": [
+      "Louis van Gaal: olandese già usato (Van Gaal), mai al Real Madrid"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore che nel 1998 guidò l'Inter alla vittoria della Coppa UEFA a Parigi e in quella stagione vinse la Panchina d'oro.",
+    "answer": "Luigi Simoni",
+    "variants": [
+      "Gigi Simoni",
+      "Simoni"
+    ],
+    "cat": "allenatore",
+    "epoca": 1990,
+    "ita": true,
+    "verifica": "web: uefa.com e en.wikipedia.org (Coppa UEFA 1998 al Parc des Princes con l'Inter, Panchina d'oro 1998, unica stagione completa in nerazzurro)",
+    "alternative": [
+      "Marcello Lippi: allenò l'Inter solo dal 1999, senza Coppa UEFA"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Stadio di Dublino dove nel 1995 un'amichevole tra Irlanda e Inghilterra fu sospesa dopo 27 minuti per i disordini dei tifosi ospiti.",
+    "answer": "Lansdowne Road",
+    "variants": [
+      "Lansdowne",
+      "Lansdowne Road Stadium"
+    ],
+    "cat": "stadio",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e rte.ie (15/2/1995, Irlanda-Inghilterra abbandonata al 27' sull'1-0 per l'Irlanda per i disordini dei tifosi inglesi)",
+    "alternative": [
+      "Nessun altro stadio con L ha ospitato quella partita"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante brasiliano soprannominato «Diamante Nero», capocannoniere del Mondiale 1938, poi stella del San Paolo.",
+    "answer": "Leônidas",
+    "variants": [
+      "Leônidas da Silva"
+    ],
+    "cat": "giocatore",
+    "epoca": 1930,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e inside.fifa.com (capocannoniere 1938, numero di gol non citato perché divergente; soprannome Diamante Negro; Flamengo e São Paulo)",
+    "alternative": [
+      "Lato: capocannoniere del 1974, polacco (voce a parte)"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club francese del Nord che vinse il suo primo campionato nel 1997-98, davanti al Metz per differenza reti, con Daniel Leclercq in panchina.",
+    "answer": "Lens",
+    "variants": [
+      "RC Lens",
+      "Racing Club de Lens",
+      "Racing Lens"
+    ],
+    "cat": "club",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e uefa.com (Ligue 1 1997-98 vinta dal Lens sul Metz per differenza reti all'ultima giornata, tecnico Leclercq)",
+    "alternative": [
+      "Lille, Lorient, Le Havre: non campioni nel 1997-98"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centravanti del Bolton Wanderers soprannominato «Leone di Vienna» per la sua prestazione, con due gol, nella vittoria dell'Inghilterra sull'Austria nel 1952.",
+    "answer": "Lofthouse",
+    "variants": [
+      "Nat Lofthouse",
+      "Nathaniel Lofthouse"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: uefa.com e bwfc.co.uk (25/5/1952 Austria-Inghilterra, vittoria inglese 3-2, due gol di Lofthouse, soprannome «Lion of Vienna»)",
+    "alternative": [
+      "Altri L inglesi con quel soprannome: nessuno"
+    ]
+  },
+  {
+    "letter": "L",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante che con 24 gol e la maglia del Livorno fu capocannoniere della Serie A 2004-05.",
+    "answer": "Lucarelli",
+    "variants": [
+      "Cristiano Lucarelli"
+    ],
+    "cat": "giocatore",
+    "epoca": 2000,
+    "ita": true,
+    "verifica": "web: sky.it e rsssf.org (classifica marcatori Serie A 2004-05: 24 gol, Livorno)",
+    "alternative": [
+      "Luca Toni: capocannoniere 2005-06 con la Fiorentina, altra stagione"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Attaccante algerino del Porto, autore del celebre gol di tacco che pareggiò la finale di Coppa dei Campioni 1987 contro il Bayern.",
+    "answer": "Madjer",
+    "variants": [
+      "Rabah Madjer"
+    ],
+    "cat": "giocatore",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale 1987 a Vienna, Porto-Bayern 2-1, tacco di Madjer; Juary segnò il 2-1)",
+    "alternative": [
+      "Juary: autore del gol vittoria, iniziale J"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centravanti del Blackpool che segnò una tripletta nella finale di FA Cup 1953, vinta 4-3 contro il Bolton.",
+    "answer": "Mortensen",
+    "variants": [
+      "Stan Mortensen",
+      "Stanley Mortensen"
+    ],
+    "cat": "giocatore",
+    "epoca": 1950,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e nationalfootballmuseum.com (finale 2/5/1953 a Wembley, Blackpool-Bolton 4-3, tripletta di Mortensen)",
+    "alternative": [
+      "Lofthouse: segnò per il Bolton, ma non tre gol"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Ala del Torino detta «la farfalla granata», morta nel 1967 investita da un'auto guidata da un tifoso poi diventato presidente del club.",
+    "answer": "Meroni",
+    "variants": [
+      "Gigi Meroni",
+      "Luigi Meroni"
+    ],
+    "cat": "giocatore",
+    "epoca": 1960,
+    "ita": true,
+    "verifica": "web: en.wikipedia.org e ilpost.it (morto il 15/10/1967 a Torino; alla guida Attilio Romero, tifoso granata, presidente del Torino nel 2000)",
+    "alternative": [
+      "Altri granata con M: nessuno morto nel 1967 in quel modo"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club della Germania Est che nel 1974 vinse la Coppa delle Coppe battendo 2-0 il Milan a Rotterdam.",
+    "answer": "Magdeburgo",
+    "variants": [
+      "1. FC Magdeburg",
+      "Magdeburg",
+      "FC Magdeburg"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: uefa.com e en.wikipedia.org (finale 8/5/1974 a Rotterdam, Magdeburgo-Milan 2-0; unico club della RDT vincitore di un trofeo europeo importante)",
+    "alternative": [
+      "Nessun altro M vinse la Coppa delle Coppe 1974"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club svedese che nel 1979 raggiunse la finale di Coppa dei Campioni, persa 1-0 a Monaco di Baviera contro il Nottingham Forest.",
+    "answer": "Malmö",
+    "variants": [
+      "Malmö FF"
+    ],
+    "cat": "club",
+    "epoca": 1970,
+    "ita": false,
+    "verifica": "web: uefa.com e 11v11.com (finale 30/5/1979 all'Olympiastadion, Nottingham Forest-Malmö 1-0, gol di Francis)",
+    "alternative": [
+      "Nessun altro club con M finalista nel 1979"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Club belga che nel 1988 vinse la Coppa delle Coppe battendo 1-0 l'Ajax a Strasburgo.",
+    "answer": "Mechelen",
+    "variants": [
+      "KV Mechelen",
+      "Malines",
+      "Malinas",
+      "KV Malines"
+    ],
+    "cat": "club",
+    "epoca": 1980,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e datencenter.dfb.de (finale 11/5/1988 allo stadio della Meinau, KV Mechelen-Ajax 1-0, gol di Piet den Boer)",
+    "alternative": [
+      "Nessun altro M vinse la Coppa delle Coppe 1988"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Petroliere e presidente della Sampdoria fino alla morte, nell'ottobre 1993; nel 1982 portò in blucerchiato Roberto Mancini dal Bologna.",
+    "answer": "Mantovani",
+    "variants": [
+      "Paolo Mantovani"
+    ],
+    "cat": "dirigente",
+    "epoca": 1980,
+    "ita": true,
+    "verifica": "web: sampdoria.it e gentlemanultra.com (morto il 14/10/1993; Mancini dal Bologna nel 1982; anno di inizio presidenza divergente, non usato)",
+    "alternative": [
+      "Enrico Mantovani: figlio, succedette al padre dopo il 1993, non morì in quella data"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore serbo, il primo a portare cinque Nazionali diverse ai Mondiali, dal Messico del 1986 alla Cina del 2002.",
+    "answer": "Milutinović",
+    "variants": [
+      "Bora Milutinović"
+    ],
+    "cat": "allenatore",
+    "epoca": null,
+    "ita": false,
+    "verifica": "web: guinnessworldrecords.com e en.wikipedia.org (Messico 1986, Costa Rica 1990, Stati Uniti 1994, Nigeria 1998, Cina 2002)",
+    "alternative": [
+      "Nessun altro M con cinque Nazionali ai Mondiali"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Allenatore austriaco, campione di Germania con due club diversi (1966 e 1968) e di Spagna con l'Atlético Madrid nel 1973.",
+    "answer": "Max Merkel",
+    "variants": [
+      "Merkel"
+    ],
+    "cat": "allenatore",
+    "epoca": 1960,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e austria-forum.org (Bundesliga 1965-66 col 1860 Monaco, 1967-68 col Norimberga; Liga 1972-73 con l'Atlético)",
+    "alternative": [
+      "Nessun altro M con titoli in due Paesi"
+    ]
+  },
+  {
+    "letter": "M",
+    "type": "inizia",
+    "level": "difficile",
+    "definition": "Centrocampista belga che partecipò a quattro Mondiali, vinse la Coppa UEFA 1997 con lo Schalke 04 e fu CT del Belgio dal 2012 al 2016.",
+    "answer": "Marc Wilmots",
+    "variants": [
+      "Wilmots"
+    ],
+    "cat": "giocatore",
+    "epoca": 1990,
+    "ita": false,
+    "verifica": "web: en.wikipedia.org e worldsoccertalk.com (Schalke Coppa UEFA 1997; quattro Mondiali 1990-2002; CT del Belgio maggio 2012-luglio 2016)",
+    "alternative": []
+  }
+]
