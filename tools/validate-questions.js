@@ -30,26 +30,25 @@ const ROOT = path.join(__dirname, "..");
 const INDEX_HTML = path.join(ROOT, "index.html");
 const WORK_DIR = path.join(ROOT, "lavoro", "lotti");
 
-const LEVELS = ["facile", "media", "difficile", "molto-difficile"];
+const LEVELS = ["facile", "media", "difficile"];
 const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 const GAME_FIELDS = ["letter", "type", "difficulty", "definition", "answer", "variants"];
-const OPTIONAL_GAME_FIELDS = ["seriea"];               // true: gancio da Serie A (solo difficulty 9-10)
+const OPTIONAL_GAME_FIELDS = [];
 const WORK_FIELDS = ["cat", "epoca", "ita", "verifica", "alternative",
                      "p1", "mod", "passo2", "motivo", "stima_pct", "diff2", "gancio", "nota", "rivista"];
 
 /* livello derivato da difficulty (stessa regola di index.html) */
-const levelOf = d => d <= 3 ? "facile" : d <= 5 ? "media" : d <= 8 ? "difficile" : "molto-difficile";
-const lvl = q => (q && Number.isInteger(q.difficulty) && q.difficulty >= 1 && q.difficulty <= 10) ? levelOf(q.difficulty) : null;
+const levelOf = d => d <= 3 ? "facile" : d <= 5 ? "media" : "difficile";
+const lvl = q => (q && Number.isInteger(q.difficulty) && q.difficulty >= 1 && q.difficulty <= 8) ? levelOf(q.difficulty) : null;
 /* quota teorica dei punteggi dentro ogni livello (CLAUDE.md: facile 1-3 pari parti; medio 4/5 pari parti;
-   difficile 6/7/8 pari parti; molto difficile 9:10 = 2:1) */
-const SCORE_SHARE = { 1: 1/3, 2: 1/3, 3: 1/3, 4: 1/2, 5: 1/2, 6: 1/3, 7: 1/3, 8: 1/3, 9: 2/3, 10: 1/3 };
+   difficile 6/7/8 pari parti) */
+const SCORE_SHARE = { 1: 1/3, 2: 1/3, 3: 1/3, 4: 1/2, 5: 1/2, 6: 1/3, 7: 1/3, 8: 1/3 };
 const MIN_SHARE_RATIO = 0.5;      // un punteggio deve avere almeno il 50% della sua quota teorica
-const MAX_SERIEA_SHARE = 1 / 3;   // domande seriea: al massimo un terzo di «molto difficile»
 const CATEGORIES = ["giocatore", "allenatore", "club", "stadio", "nazionale", "competizione",
                     "dirigente", "arbitro", "record", "curiosita"];
 
-const FINAL_MIN_LEVEL  = { "facile": 150, "media": 200, "difficile": 200, "molto-difficile": 200 };
-const FINAL_MIN_LETTER = { "facile": 3,   "media": 6,   "difficile": 6,   "molto-difficile": 6 };
+const FINAL_MIN_LEVEL  = { "facile": 150, "media": 200, "difficile": 200 };
+const FINAL_MIN_LETTER = { "facile": 3,   "media": 6,   "difficile": 6 };
 
 /* Eccezioni accettate alla soglia per lettera sull'index.html finale.
    Si compilano solo dopo averle concordate (e vanno dichiarate nella PR):
@@ -57,14 +56,10 @@ const FINAL_MIN_LETTER = { "facile": 3,   "media": 6,   "difficile": 6,   "molto
 const EXCEPTIONS = [
   { level: "facile", letter: "Q", min: 0, reason: "Nessuna domanda Facile verificata per la Q: il gioco ripiega sulle più vicine per difficoltà e avvisa in console." },
   { level: "facile", letter: "X", min: 2, reason: "Solo Xavi e Xabi Alonso sono abbastanza noti; Xhaka e Shaqiri sono Medio." },
-  { level: "media", letter: "X", min: 3, reason: "Esauriti i nomi con la X noti a un appassionato regolare; gli altri sono già Facile o Difficile." },
-  { level: "molto-difficile", letter: "F", min: 5, reason: "Candidati con fatti non confermabili (limite di ricerche web esaurito)." },
-  { level: "molto-difficile", letter: "O", min: 5, reason: "Candidati con fatti non confermabili (limite di ricerche web esaurito)." },
-  { level: "molto-difficile", letter: "X", min: 3, reason: "Nessun giocatore con la X in Serie A e nessun club/stadio con la X abbastanza noto: la X resta a 3." }
+  { level: "media", letter: "X", min: 3, reason: "Esauriti i nomi con la X noti a un appassionato regolare; gli altri sono già Facile o Difficile." }
 ];
 /* Eccezioni sul livello intero: { level, total: minimo accettato } oppure { level, score, min: minimo accettato per quel punteggio } */
 const LEVEL_EXCEPTIONS = [
-  { level: "molto-difficile", total: 178, reason: "178 invece di 200: le domande verificate e valutate in modo indipendente sono finite con il limite di ricerche web del turno." },
   { level: "facile", score: 1, min: 26, reason: "Le valutazioni indipendenti hanno dato 2 a molte icone troppo ovvie: restano 26 domande a punteggio 1 invece di 38." }
 ];
 
@@ -167,7 +162,7 @@ function check(q, ctx) {
   if (!isObj) { E.push("la voce non è un oggetto"); return { E, W }; }
 
   for (const f of GAME_FIELDS) if (!(f in q)) E.push(`manca il campo «${f}»`);
-  if ("level" in q) E.push("il campo «level» non esiste più: usa «difficulty» (intero 1-10)");
+  if ("level" in q) E.push("il campo «level» non esiste più: usa «difficulty» (intero 1-8)");
   const extra = Object.keys(q).filter(k => k !== "level" && !GAME_FIELDS.includes(k) && !OPTIONAL_GAME_FIELDS.includes(k) && !WORK_FIELDS.includes(k));
   if (extra.length) E.push(`campi sconosciuti: ${extra.join(", ")}`);
   if (ctx.gameOnly) {
@@ -187,11 +182,8 @@ function check(q, ctx) {
 
   if (!/^[A-Z]$/.test(q.letter)) E.push(`lettera non valida: ${JSON.stringify(q.letter)}`);
   if (q.type !== "inizia") E.push(`type deve essere "inizia" (trovato ${JSON.stringify(q.type)}): le risposte iniziano sempre con la lettera`);
-  if (!Number.isInteger(q.difficulty) || q.difficulty < 1 || q.difficulty > 10) E.push(`difficulty deve essere un intero da 1 a 10, trovato ${JSON.stringify(q.difficulty)}`);
-  if ("seriea" in q) {
-    if (q.seriea !== true) E.push("«seriea», se presente, deve essere true");
-    else if (Number.isInteger(q.difficulty) && q.difficulty < 9) E.push(`una domanda «seriea» vale 9 o 10, mai meno (difficulty ${q.difficulty})`);
-  }
+  if (!Number.isInteger(q.difficulty) || q.difficulty < 1 || q.difficulty > 8) E.push(`difficulty deve essere un intero da 1 a 8, trovato ${JSON.stringify(q.difficulty)}`);
+  if ("seriea" in q) E.push("il campo «seriea» non esiste più (il livello Molto difficile è stato eliminato)");
   if (!ctx.gameOnly && Number.isInteger(q.diff2) && Number.isInteger(q.difficulty) && Math.abs(q.diff2 - q.difficulty) >= 2) {
     // «rivista: true» + nota: il punteggio finale è stato deciso a mano dopo il confronto fra le due valutazioni
     if (q.rivista === true && typeof q.nota === "string" && q.nota.trim()) { /* accettata */ } else
@@ -310,9 +302,9 @@ function validate(inputs, context, opts) {
       if (!ids.has(id)) ids.set(id, { where: `${c.name}${c.lineOf ? c.lineOf(i) : "#" + (i + 1)}`, level: lvl(q), answer: q.answer });
     }
   });
-  const counts = {}, scores = {}, seriea = {};
-  for (const lv of LEVELS) { counts[lv] = { total: 0 }; for (const L of LETTERS) counts[lv][L] = 0; seriea[lv] = 0; }
-  for (let d = 1; d <= 10; d++) scores[d] = 0;
+  const counts = {}, scores = {};
+  for (const lv of LEVELS) { counts[lv] = { total: 0 }; for (const L of LETTERS) counts[lv][L] = 0; }
+  for (let d = 1; d <= 8; d++) scores[d] = 0;
   const buckets = [];
 
   for (const inp of inputs) {
@@ -333,7 +325,6 @@ function validate(inputs, context, opts) {
         } else ids.set(id, { where, level: lvl(q), answer: q.answer });
         if (lvl(q) && LETTERS.includes(q.letter)) {
           counts[lvl(q)][q.letter]++; counts[lvl(q)].total++; scores[q.difficulty]++;
-          if (q.seriea === true) seriea[lvl(q)]++;
         }
         bucket.items.push(q);
       }
@@ -398,13 +389,13 @@ function validate(inputs, context, opts) {
     }
   }
 
-  /* distribuzione dei punteggi dentro ogni livello e tetto delle domande seriea (solo con le soglie finali) */
+  /* distribuzione dei punteggi dentro ogni livello (solo con le soglie finali) */
   if (opts.minLevel === "final") {
     for (const lv of LEVELS) {
       const tot = counts[lv].total;
       if (!tot) continue;
       const bad = [];
-      for (let d = 1; d <= 10; d++) {
+      for (let d = 1; d <= 8; d++) {
         if (levelOf(d) !== lv) continue;
         const want = SCORE_SHARE[d] * tot;
         const sex = LEVEL_EXCEPTIONS.find(e => e.level === lv && e.score === d);
@@ -413,10 +404,6 @@ function validate(inputs, context, opts) {
         if (scores[d] < minSc) bad.push(`${d}: ${scores[d]} (attese circa ${Math.round(want)}, minimo ${Math.ceil(MIN_SHARE_RATIO * want)})`);
       }
       if (bad.length) errors.push({ where: "conteggi", tag: `[${lv}]`, msg: `distribuzione dei punteggi troppo sbilanciata, punteggi sotto il 50% della quota: ${bad.join("; ")}` });
-    }
-    const md = counts["molto-difficile"].total;
-    if (seriea["molto-difficile"] > MAX_SERIEA_SHARE * md) {
-      errors.push({ where: "conteggi", tag: "[molto-difficile]", msg: `le domande «seriea» sono ${seriea["molto-difficile"]} su ${md}: al massimo un terzo (${Math.floor(MAX_SERIEA_SHARE * md)})` });
     }
   }
 
@@ -438,7 +425,7 @@ function validate(inputs, context, opts) {
     if (maxCat && maxCat[1] / n > 0.5) warnings.push({ where: b.name, tag: "[varietà]", msg: `categoria «${maxCat[0]}» troppo frequente: ${maxCat[1]}/${n}` });
     if (Object.keys(cat).length < 5) warnings.push({ where: b.name, tag: "[varietà]", msg: `solo ${Object.keys(cat).length} categorie diverse: servono giocatori, allenatori, club, stadi, nazionali, competizioni, dirigenti, arbitri, record…` });
   }
-  return { errors, warnings, counts, scores, seriea, applied: [...new Set(applied)], mix };
+  return { errors, warnings, counts, scores, applied: [...new Set(applied)], mix };
 }
 
 /* -------------------------------------------------------------------- CLI */
@@ -475,7 +462,7 @@ function lettersFromSpec(spec) {
 
 function pad(s, n) { s = String(s); return s.length >= n ? s : " ".repeat(n - s.length) + s; }
 
-function printCounts(counts, scores, seriea) {
+function printCounts(counts, scores) {
   console.log("\nConteggi per livello e lettera");
   console.log("                 tot " + LETTERS.map(L => pad(L, 3)).join(""));
   for (const lv of LEVELS) {
@@ -484,8 +471,8 @@ function printCounts(counts, scores, seriea) {
   if (scores) {
     console.log("\nPunteggi (difficulty) per livello");
     for (const lv of LEVELS) {
-      const ds = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].filter(d => levelOf(d) === lv);
-      console.log(lv.padEnd(16) + ds.map(d => `${d}:${scores[d]}`).join("  ") + (lv === "molto-difficile" ? `   (seriea: ${seriea[lv]})` : ""));
+      const ds = [1, 2, 3, 4, 5, 6, 7, 8].filter(d => levelOf(d) === lv);
+      console.log(lv.padEnd(16) + ds.map(d => `${d}:${scores[d]}`).join("  "));
     }
   }
 }
@@ -537,7 +524,7 @@ function main() {
   if (!o.quiet) {
     console.log(`Controllo di: ${inputs.map(x => x.name).join(", ")}${context.length ? `  (contesto: ${context.length} file)` : ""}`);
     console.log(`Domande lette: ${inputs.reduce((s, x) => s + x.arr.length, 0)}`);
-    printCounts(r.counts, r.scores, r.seriea);
+    printCounts(r.counts, r.scores);
     if (r.mix.length) {
       console.log("\nVarietà per lotto (voci italiane, fatto prima del 1990, categorie)");
       for (const m of r.mix) {

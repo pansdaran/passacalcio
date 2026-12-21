@@ -28,15 +28,13 @@ function sources(args) {
 
 function line(q) {
   return `  { letter: ${JSON.stringify(q.letter)}, type: ${JSON.stringify(q.type)}, difficulty: ${q.difficulty}, ` +
-    `definition: ${JSON.stringify(q.definition)}, answer: ${JSON.stringify(q.answer)}, variants: ${JSON.stringify(q.variants)}` +
-    `${q.seriea === true ? ", seriea: true" : ""} },`;
+    `definition: ${JSON.stringify(q.definition)}, answer: ${JSON.stringify(q.answer)}, variants: ${JSON.stringify(q.variants)} },`;
 }
 
 function build(arr) {
   const clean = arr.map(q => {
     const o = { letter: q.letter, type: q.type, difficulty: q.difficulty,
       definition: q.definition.trim(), answer: q.answer.trim(), variants: q.variants.map(v => v.trim()) };
-    if (q.seriea === true) o.seriea = true;
     return o;
   });
   clean.sort((a, b) =>
