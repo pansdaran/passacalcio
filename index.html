@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
-<title>Passacalcio</title>
+<title>Giropalla</title>
 <script>
 /* tema e dimensione del testo salvati dall'utente, applicati subito (prima del disegno della pagina) */
 (function(){var d=document.documentElement,t,z;
@@ -12,7 +12,7 @@
  d.dataset.theme=["dark","light","contrast"].indexOf(t)>-1?t:"dark";
  d.dataset.size=["normal","large","xlarge"].indexOf(z)>-1?z:"normal";})();
 </script>
-<meta name="claude:search" content="Passacalcio è un gioco a quiz a tema calcio ispirato al Passaparola: 26 lettere in cerchio, una definizione per ciascuna e un tempo che dipende dal livello scelto. Si digita la risposta, si può passare una lettera e riprenderla al giro dopo. Lettere azzurre, verdi, rosse o gialle su sfondo blu notte; funziona da computer e telefono.">
+<meta name="claude:search" content="Giropalla è un gioco a quiz a tema calcio ispirato al Passaparola: 26 lettere in cerchio, una definizione per ciascuna e un tempo che dipende dal livello scelto. Si digita la risposta, si può passare una lettera e riprenderla al giro dopo. Lettere azzurre, verdi, rosse o gialle su sfondo blu notte; funziona da computer e telefono.">
 
 <!-- ============================================================
      1) DOMANDE  (struttura dati separata dal codice del gioco)
@@ -26,11 +26,9 @@
        type       -> sempre "inizia": la risposta esatta INIZIA sempre con la lettera
                      (per le persone si può usare il nome: es. "Xabi Alonso" con
                      variante "Alonso")
-       difficulty -> difficoltà, intero da 1 a 10 (scala e criteri: vedi CLAUDE.md).
-                     Il livello deriva da qui: 1-3 Facile, 4-5 Medio, 6-8 Difficile,
-                     9-10 Molto difficile ("Mista" le usa tutte)
-       seriea     -> (facoltativo) true se il gancio è una presenza in Serie A;
-                     in una partita non ne escono più di 8 su 26
+       difficulty -> difficoltà, intero da 1 a 8 (scala e criteri: vedi CLAUDE.md).
+                     Il livello deriva da qui: 1-3 Facile, 4-5 Medio, 6-8 Difficile
+                     ("Mista" le usa tutte)
        definition -> testo mostrato al giocatore
        answer     -> risposta esatta (per le persone: solo il COGNOME)
        variants   -> altre risposte accettate (es. nome e cognome)
@@ -931,184 +929,6 @@ const QUESTIONS = [
   { letter: "Y", type: "inizia", difficulty: 8, definition: "Centrocampista gallese del Leeds degli anni Settanta, in seguito CT del Galles, la cui squadra mancò il Mondiale 1994 perdendo in casa con la Romania.", answer: "Yorath", variants: ["Terry Yorath","Terence Yorath"] },
   { letter: "Y", type: "inizia", difficulty: 8, definition: "Centrocampista russo che di testa, al 12', segnò il primo gol del Mondiale 2018, nel 5-0 all'Arabia Saudita a Mosca.", answer: "Yuri Gazinsky", variants: ["Gazinsky","Gazinskiy","Yury Gazinsky","Jurij Gazinskij","Yuri Gazinskiy"] },
   { letter: "Z", type: "inizia", difficulty: 8, definition: "Club ucraino orientale (all'epoca di Voroshilovgrad) il cui nome significa «alba»: nel 1972 vinse il campionato sovietico, primo titolo per una squadra non proveniente da una capitale repubblicana.", answer: "Zorya", variants: ["Zarya","Zorja","Zorya Luhansk"] },
-  { letter: "A", type: "inizia", difficulty: 9, definition: "Segretario della Football Association che nel 1871 propose la Coppa d'Inghilterra e, da capitano dei Wanderers, ne vinse la prima edizione nel 1872.", answer: "Alcock", variants: ["Charles Alcock","Charles W. Alcock","C. W. Alcock","Charles William Alcock"] },
-  { letter: "A", type: "inizia", difficulty: 9, definition: "Fondatore e primo presidente del Galatasaray nel 1905; il suo nome fu dato allo stadio di Istanbul in cui il club giocò fino all'apertura di un nuovo impianto nel 2011.", answer: "Ali Sami Yen", variants: ["Ali Sami Yen Stadium","Ali Sami Yen Stadyumu","Ali Sami Yen Stadı","Ali Sami"] },
-  { letter: "A", type: "inizia", difficulty: 9, definition: "Club cipriota che nel 2008, eliminato l'Olympiacos al terzo turno preliminare, fu il primo del suo Paese a raggiungere la fase a gironi della Champions League, nello stesso gruppo di Inter, Werder Brema e Panathinaikos.", answer: "Anorthosis", variants: ["Anorthosis Famagosta","Anorthosis Famagusta","Anortosis","Anorthosis Ammochostou"] },
-  { letter: "A", type: "inizia", difficulty: 9, definition: "Club belga che nel 1993 perse a Wembley la finale di Coppa delle Coppe per 3-1 contro il Parma, con gol del solo Severeyns.", answer: "Antwerp", variants: ["Royal Antwerp","Royal Antwerp FC","Anversa"] },
-  { letter: "A", type: "inizia", difficulty: 9, definition: "Club della capitale armena che nel 1973 conquistò il campionato e la Coppa dell'URSS (finale 2-1 sulla Dinamo Kiev), unica squadra armena campione sovietica.", answer: "Ararat Erevan", variants: ["Ararat Yerevan","Ararat","FC Ararat Yerevan","Ararat Erevan"] },
-  { letter: "A", type: "inizia", difficulty: 9, definition: "Arbitro brasiliano che diresse la finale dei Mondiali 1986 allo Stadio Azteca, vinta dall'Argentina per 3-2 sulla Germania Ovest: il secondo brasiliano di fila a dirigere una finale iridata.", answer: "Arppi Filho", variants: ["Romualdo Arppi Filho","Arppi","Arpi Filho","Romualdo Arpi Filho"] },
-  { letter: "A", type: "inizia", difficulty: 9, definition: "Club svedese campione nazionale nel 1972 e nel 1973, da cui partì per il PSV l'attaccante Ralf Edström.", answer: "Atvidaberg", variants: ["Åtvidaberg","Åtvidabergs FF","Atvidabergs FF","Atvidabergs"] },
-  { letter: "A", type: "inizia", difficulty: 9, definition: "Club neozelandese che nel dicembre 2014 fu il primo dell'Oceania a salire sul podio al Mondiale per club, battendo ai rigori il Cruz Azul nella finale per il terzo posto.", answer: "Auckland City", variants: ["Auckland","Auckland City FC"] },
-  { letter: "B", type: "inizia", difficulty: 9, definition: "Club di una città ceca del carbone e dell'acciaio, in Moravia-Slesia: fu campione di Cecoslovacchia nel 1976, nel 1980 e nel 1981.", answer: "Banik Ostrava", variants: ["Baník Ostrava","Banik","Baník","FC Baník Ostrava"] },
-  { letter: "B", type: "inizia", difficulty: 9, definition: "Arbitro marocchino della finale dei Mondiali 1998 tra Francia e Brasile, primo africano a dirigere una finale iridata; espulse Desailly.", answer: "Belqola", variants: ["Said Belqola"] },
-  { letter: "B", type: "inizia", difficulty: 9, definition: "Centrocampista islandese che in Serie A giocò nel Pescara nel 2012-13 e nella Sampdoria nel 2013-14.", answer: "Bjarnason", variants: ["Birkir Bjarnason","Birkir"], seriea: true },
-  { letter: "B", type: "inizia", difficulty: 9, definition: "Storico impianto tedesco inaugurato nel 1919, casa del Borussia Mönchengladbach fino all'apertura del Borussia-Park nel 2004.", answer: "Bokelberg", variants: ["Bökelberg","Bökelbergstadion","Stadion am Bökelberg"] },
-  { letter: "B", type: "inizia", difficulty: 9, definition: "Difensore olandese che in Olanda-Italia 2-1 del Mondiale 1978 segnò sia un'autorete sia il gol del pareggio.", answer: "Brandts", variants: ["Ernie Brandts","Erny Brandts"] },
-  { letter: "C", type: "inizia", difficulty: 9, definition: "Terzino sinistro neozelandese che dall'Empoli, dove giocava in Serie A, è passato al Wrexham nel 2025.", answer: "Cacace", variants: ["Liberato Cacace"], seriea: true },
-  { letter: "C", type: "inizia", difficulty: 9, definition: "Allenatore jugoslavo campione di Germania nel 1962 con il Colonia e poi, con il Bayern Monaco, vincitore della Coppa di Germania 1966 e della Coppa delle Coppe 1967.", answer: "Cajkovski", variants: ["Čajkovski","Zlatko Čajkovski","Zlatko Cajkovski","Tschik Cajkovski","Čik Čajkovski"] },
-  { letter: "C", type: "inizia", difficulty: 9, definition: "Allenatore della Juventus che vinse quattro scudetti di fila a inizio anni '30 e lasciò la panchina nel dicembre 1934, prima del quinto titolo consecutivo.", answer: "Carcano", variants: ["Carlo Carcano"] },
-  { letter: "C", type: "inizia", difficulty: 9, definition: "Attaccante cileno che il 14 giugno 1974, nella sconfitta 1-0 contro la Germania Ovest, fu il primo giocatore espulso con il cartellino rosso nella storia dei Mondiali.", answer: "Caszely", variants: ["Carlos Caszely"] },
-  { letter: "C", type: "inizia", difficulty: 9, definition: "Attaccante uruguaiano che con il Lecce, nel 2003-04, segnò 19 gol in Serie A prima di passare al Monaco.", answer: "Chevanton", variants: ["Chevantón","Javier Chevantón","Ernesto Javier Chevantón","Javier Chevanton"], seriea: true },
-  { letter: "C", type: "inizia", difficulty: 9, definition: "Club cileno del deserto che perse due finali consecutive di Copa Libertadores: nel 1981 contro il Flamengo e nel 1982 contro il Peñarol.", answer: "Cobreloa", variants: ["CD Cobreloa"] },
-  { letter: "D", type: "inizia", difficulty: 9, definition: "Centrocampista ungherese passato dall'Olympiacos (1988-90) alla Serie A, dove giocò con il Bologna (1990-91) e con l'Ancona (1992-93).", answer: "Détári", variants: ["Detari","Lajos Détári","Lajos Detari"], seriea: true },
-  { letter: "D", type: "inizia", difficulty: 9, definition: "Attaccante tedesco che nel 1977, con la maglia del Colonia, segnò sei gol in una sola partita di Bundesliga: primato del campionato.", answer: "Dieter Müller", variants: ["Dieter Mueller","Müller","Mueller"] },
-  { letter: "D", type: "inizia", difficulty: 9, definition: "Club del Lussemburgo che nel 2018-19 fu sorteggiato nel girone di Europa League con Milan, Betis e Olympiacos.", answer: "Dudelange", variants: ["F91 Dudelange","Dudelange F91"] },
-  { letter: "D", type: "inizia", difficulty: 9, definition: "Club scozzese campione nazionale nel 1961-62 che l'anno seguente raggiunse la semifinale di Coppa dei Campioni, eliminato dal Milan (5-1 a San Siro, 1-0 in casa).", answer: "Dundee", variants: ["Dundee FC","Dundee F.C."] },
-  { letter: "D", type: "inizia", difficulty: 9, definition: "Club scozzese della cittadina del Fife dove nacque Andrew Carnegie, che nel 1968-69 raggiunse la semifinale di Coppa delle Coppe, fermato dallo Slovan Bratislava poi vincitore.", answer: "Dunfermline", variants: ["Dunfermline Athletic","Dunfermline Athletic FC"] },
-  { letter: "E", type: "inizia", difficulty: 9, definition: "Difensore centrale brasiliano, ex Fluminense, presente con la Seleção ai Mondiali 1982 e 1986 e in Serie A con l'Udinese negli anni Ottanta.", answer: "Edinho", variants: ["Edino Nazareth Filho","Edino"], seriea: true },
-  { letter: "E", type: "inizia", difficulty: 9, definition: "Ala olandese con un passato a Twente, Amburgo e Werder Brema (più un prestito al Southampton), nel 2011-12 giocò anche in Serie A, con la Juventus del primo scudetto di Conte.", answer: "Elia", variants: ["Eljero Elia","Eljero"], seriea: true },
-  { letter: "E", type: "inizia", difficulty: 9, definition: "Esterno olandese cresciuto nel vivaio dell'Ajax, al Milan dal 2011 e prestato al Fulham nel 2013.", answer: "Emanuelson", variants: ["Urby Emanuelson"], seriea: true },
-  { letter: "E", type: "inizia", difficulty: 9, definition: "Club di Guayaquil fondato nel 1929 dal dirigente americano George Capwell: il nome è l'acronimo dell'azienda elettrica di cui era capo, ed è rivale cittadino del Barcelona Sporting Club.", answer: "Emelec", variants: ["CS Emelec","Club Sport Emelec"] },
-  { letter: "E", type: "inizia", difficulty: 9, definition: "Club nigeriano di Aba, primo del suo Paese a vincere la Champions League africana (2003, contro l'Ismaily), poi bissata nel 2004.", answer: "Enyimba", variants: ["Enyimba International","Enyimba FC","Enyimba International FC"] },
-  { letter: "E", type: "inizia", difficulty: 9, definition: "Club di Teheran che, con il precedente nome di Taj, vinse nel 1970 la Coppa dei Campioni d'Asia e la rivinse nel 1990-91 battendo in finale i cinesi del Liaoning.", answer: "Esteghlal", variants: ["Esteghlal FC","Esteghlal F.C."] },
-  { letter: "E", type: "inizia", difficulty: 9, definition: "Club belga di una cittadina della Comunità germanofona, rilevato nel 2012 dalla fondazione qatariota Aspire Zone.", answer: "Eupen", variants: ["KAS Eupen","K.A.S. Eupen"] },
-  { letter: "F", type: "inizia", difficulty: 9, definition: "Attaccante olandese di Xerxes, Inter, Torino e Valencia, che dal 1959 al 1998 detenne il primato di gol con la nazionale.", answer: "Faas Wilkes", variants: ["Wilkes","Servaas Wilkes"] },
-  { letter: "F", type: "inizia", difficulty: 9, definition: "Centrocampista del Bayern Monaco soprannominato «Bulle», autore di un gol in tre finali europee: Coppa delle Coppe 1967 e Coppa dei Campioni 1975 e 1976.", answer: "Franz Roth", variants: ["Roth"] },
-  { letter: "F", type: "inizia", difficulty: 9, definition: "Club bavarese il cui più illustre tifoso e socio onorario, nato nella stessa città, fu l'ex segretario di Stato americano Henry Kissinger.", answer: "Fürth", variants: ["Greuther Fürth","SpVgg Fürth","SpVgg Greuther Fürth","Furth","Greuther Furth"] },
-  { letter: "G", type: "inizia", difficulty: 9, definition: "Attaccante nato ad Haiti, autore dell'unico gol di Stati Uniti-Inghilterra 1-0 ai Mondiali 1950 a Belo Horizonte.", answer: "Gaetjens", variants: ["Joe Gaetjens"] },
-  { letter: "G", type: "inizia", difficulty: 9, definition: "Allenatore noto per il calcio offensivo, conquistò quattro promozioni in Serie A: due con il Pescara (1987 e 1992), una con l'Udinese e una con il Perugia.", answer: "Galeone", variants: ["Giovanni Galeone"], seriea: true },
-  { letter: "G", type: "inizia", difficulty: 9, definition: "Club portoghese di Barcelos, fondato nel 1924, che prende il nome da un drammaturgo rinascimentale considerato il padre del teatro portoghese.", answer: "Gil Vicente", variants: ["Gil Vicente FC","Gil Vicente F.C."] },
-  { letter: "G", type: "inizia", difficulty: 9, definition: "Commissario tecnico della Polonia, oro olimpico a Monaco 1972 e terzo posto ai Mondiali 1974.", answer: "Górski", variants: ["Kazimierz Górski"] },
-  { letter: "G", type: "inizia", difficulty: 9, definition: "Cognome del terzino sinistro slovacco, bravo nei cross, che giocò nell'Inter dal 2000 al 2002 e fu scambiato con il Parma per Matías Almeyda.", answer: "Gresko", variants: ["Vratislav Gresko"], seriea: true },
-  { letter: "G", type: "inizia", difficulty: 9, definition: "Club scozzese di un paese al confine con l'Inghilterra che, militando in terza serie, nel 2006 raggiunse la finale di Scottish Cup, persa ai rigori contro l'Hearts.", answer: "Gretna", variants: [] },
-  { letter: "H", type: "inizia", difficulty: 9, definition: "Club ebraico della capitale austriaca, primo campione d'Austria dell'era professionistica, nel 1925.", answer: "Hakoah Vienna", variants: ["Hakoah","Hakoah Wien"] },
-  { letter: "H", type: "inizia", difficulty: 9, definition: "Cognome del centrocampista islandese che giocò cinque stagioni all'Hellas Verona, poi all'Udinese dal 2016 e fu convocato per Euro 2016.", answer: "Hallfredsson", variants: ["Hallfreðsson","Emil Hallfredsson","Emil Hallfreðsson"], seriea: true },
-  { letter: "H", type: "inizia", difficulty: 9, definition: "Impianto del Rapid Vienna, aperto nel 1977 come Weststadion e poi intitolato al suo architetto, ex capitano del club.", answer: "Hanappi", variants: ["Stadio Hanappi","Gerhard Hanappi"] },
-  { letter: "H", type: "inizia", difficulty: 9, definition: "Centrocampista offensivo inglese del Fulham che nel 1961, dopo l'abolizione del tetto agli ingaggi, fu il primo calciatore britannico a guadagnare 100 sterline a settimana.", answer: "Haynes", variants: ["Johnny Haynes","John Haynes"] },
-  { letter: "H", type: "inizia", difficulty: 9, definition: "Cognome del centrocampista finlandese di origine kosovara, nato a Skenderaj, primo finlandese a segnare in Serie A, il 22 settembre 2010 alla Roma con il Brescia.", answer: "Hetemaj", variants: ["Përparim Hetemaj"], seriea: true },
-  { letter: "H", type: "inizia", difficulty: 9, definition: "Club tedesco del Nord, campione di Germania nel 1912 grazie al 1-0 in finale sul Karlsruher FV e sconfitto dall'Hertha nella finale del 1930.", answer: "Holstein Kiel", variants: ["Holstein","Kieler"] },
-  { letter: "H", type: "inizia", difficulty: 9, definition: "La nazionalità del centrocampista Julio César de León, detto «Rambo», ex Reggina e Genoa.", answer: "Honduras", variants: ["Honduregna","Honduregno"], seriea: true },
-  { letter: "I", type: "inizia", difficulty: 9, definition: "Ala colombiana arrivata al Cagliari nel 2011 dall'Atlético Nacional e prestata alla Roma nel 2015.", answer: "Ibarbo", variants: ["Víctor Ibarbo","Victor Ibarbo"], seriea: true },
-  { letter: "I", type: "inizia", difficulty: 9, definition: "Cognome dell'attaccante italiano, miglior marcatore del Chievo in Serie A 2017-18 con 12 gol, poi al Parma; il cognome indica una nazionalità britannica.", answer: "Inglese", variants: ["Roberto Inglese"], seriea: true },
-  { letter: "I", type: "inizia", difficulty: 9, definition: "Allenatore croato che ha vinto il campionato con Hajduk Spalato, Ajax, Anderlecht e Porto.", answer: "Ivic", variants: ["Tomislav Ivić","Tomislav Ivic","Ivić"] },
-  { letter: "I", type: "inizia", difficulty: 9, definition: "Attaccante austriaco che a 38 anni, nel 2008, segnò su rigore nel recupero contro la Polonia, diventando all'epoca il marcatore più anziano nella storia degli Europei.", answer: "Ivica Vastic", variants: ["Vastic"] },
-  { letter: "I", type: "inizia", difficulty: 9, definition: "Portiere cecoslovacco campione d'Europa nel 1976 e terzo al Pallone d'Oro di quell'anno, fatto raro per un portiere.", answer: "Ivo Viktor", variants: ["Viktor"] },
-  { letter: "J", type: "inizia", difficulty: 9, definition: "Attaccante svedese del terzo posto ai Mondiali 1950, poi in Serie A con Atalanta e Napoli, dove i tifosi lo soprannominarono «o' banco 'e Napule» per il costo del suo trasferimento.", answer: "Jeppson", variants: ["Hasse Jeppson","Hans Jeppson"], seriea: true },
-  { letter: "J", type: "inizia", difficulty: 9, definition: "Club del Granducato più titoli nazionali di ogni altro: ha sede in una città mineraria del sud, la seconda del Paese, a ridosso del confine francese, da cui il nome del primo club, fondato nel 1907.", answer: "Jeunesse Esch", variants: ["Jeunesse d'Esch","Jeunesse Esch-sur-Alzette","Jeunesse d'Esch-sur-Alzette","Jeunesse"] },
-  { letter: "J", type: "inizia", difficulty: 9, definition: "Tecnico inglese pioniere del calcio danubiano: allenò l'MTK Budapest, fu al fianco dell'Austria all'Olimpiade di Berlino 1936 e poi portò l'Aston Villa a vincere la Seconda Divisione nel 1937-38.", answer: "Jimmy Hogan", variants: ["Hogan","James Hogan"] },
-  { letter: "J", type: "inizia", difficulty: 9, definition: "Attaccante danese della Juventus, capocannoniere della Serie A 1951-52 con 30 gol.", answer: "John Hansen", variants: ["Hansen","John Hansen Danimarca"], seriea: true },
-  { letter: "J", type: "inizia", difficulty: 9, definition: "Attaccante jugoslavo che con 44 gol nel 1970-71 stabilì il record di reti in una stagione del massimo campionato francese, con la maglia del Marsiglia.", answer: "Josip Skoblar", variants: ["Skoblar","Jozip Skoblar"] },
-  { letter: "J", type: "inizia", difficulty: 9, definition: "Allenatore slovacco che guidò la Cecoslovacchia ai quarti dei Mondiali 1990 e nello stesso anno diventò il primo tecnico non britannico né irlandese a sedere sulla panchina di un club della massima serie inglese.", answer: "Jozef Vengloš", variants: ["Vengloš","Venglos","Josef Venglos","Jozef Venglos"] },
-  { letter: "J", type: "inizia", difficulty: 9, definition: "Attaccante polacco, capocannoniere con 7 gol del torneo olimpico di Barcellona 1992, chiuso dalla sua nazionale con l'argento dopo la sconfitta in finale con la Spagna.", answer: "Juskowiak", variants: ["Andrzej Juskowiak","Jusko"] },
-  { letter: "K", type: "inizia", difficulty: 9, definition: "Nazionale che nell'aprile 2002, al congresso UEFA di Stoccolma, fu ammessa come membro dopo aver lasciato la confederazione asiatica.", answer: "Kazakistan", variants: ["Kazakhstan"] },
-  { letter: "K", type: "inizia", difficulty: 9, definition: "Attaccante ungherese, subentrato dalla panchina nel 10-1 all'El Salvador ai Mondiali 1982: segnò una tripletta, la prima di un subentrato in una partita di un Mondiale.", answer: "Kiss", variants: ["László Kiss","Laszlo Kiss"] },
-  { letter: "K", type: "inizia", difficulty: 9, definition: "Difensore tedesco che tra il 1972 e il 1991 giocò 602 partite di Bundesliga, tutte con l'Eintracht Francoforte: primato assoluto del campionato.", answer: "Körbel", variants: ["Karl-Heinz Körbel","Charly Körbel"] },
-  { letter: "K", type: "inizia", difficulty: 9, definition: "Arbitro tedesco di Stoccarda che nei quarti di finale dei Mondiali 1966 a Wembley, tra Inghilterra e Argentina, espulse il capitano argentino Rattín.", answer: "Kreitlein", variants: ["Rudolf Kreitlein"] },
-  { letter: "L", type: "inizia", difficulty: 9, definition: "Stadio nazionale della capitale più settentrionale d'Europa, dove il 18 agosto 2004 i padroni di casa batterono 2-0 l'Italia in amichevole, con gol di Gudjohnsen e Einarsson.", answer: "Laugardalsvöllur", variants: ["Laugardalsvollur","Laugardalsvöllur Stadium","Laugardalur"] },
-  { letter: "L", type: "inizia", difficulty: 9, definition: "Stadio di Trondheim, casa del Rosenborg, dove il 25 settembre 1996 la squadra di casa perse 1-4 con il Milan nella prima fase della Champions League.", answer: "Lerkendal", variants: ["Lerkendal Stadium"] },
-  { letter: "L", type: "inizia", difficulty: 9, definition: "Nazionale che nel 1982 organizzò la Coppa d'Africa e perse la finale di Tripoli contro il Ghana, ai rigori dopo l'1-1 ai supplementari.", answer: "Libia", variants: ["Libya"] },
-  { letter: "L", type: "inizia", difficulty: 9, definition: "Centravanti del Bolton Wanderers soprannominato «Leone di Vienna» per la sua prestazione, con due gol, nella vittoria dell'Inghilterra sull'Austria nel 1952.", answer: "Lofthouse", variants: ["Nat Lofthouse","Nathaniel Lofthouse"] },
-  { letter: "L", type: "inizia", difficulty: 9, definition: "Attaccante tedesco del Borussia Dortmund, capocannoniere con 14 gol della Coppa delle Coppe 1965-66, vinta dal club in finale sul Liverpool a Glasgow.", answer: "Lothar Emmerich", variants: ["Emmerich"] },
-  { letter: "L", type: "inizia", difficulty: 9, definition: "Attaccante polacco che segnò 48 gol in 75 presenze con la nazionale tra il 1963 e il 1980, primato di reti per la Polonia fino al 5 ottobre 2017.", answer: "Lubanski", variants: ["Włodzimierz Lubański","Wlodzimierz Lubanski","Lubański"] },
-  { letter: "M", type: "inizia", difficulty: 9, definition: "Club israeliano che nel 1969 e nel 1971, quando Israele faceva parte della confederazione asiatica, vinse il torneo continentale per club campioni, dopo il successo di un altro club della stessa città nel 1967.", answer: "Maccabi Tel Aviv", variants: ["Maccabi","Maccabi Tel-Aviv","Maccabi Tel Aviv FC"] },
-  { letter: "M", type: "inizia", difficulty: 9, definition: "Club sudafricano della periferia di Pretoria, primo successo continentale nella Champions League africana nel 2016 (3-1 totale in finale sullo Zamalek) e finalista battuto nel 2025.", answer: "Mamelodi Sundowns", variants: ["Mamelodi","Sundowns","Mamelodi Sundowns FC"] },
-  { letter: "M", type: "inizia", difficulty: 9, definition: "Allenatore jugoslavo della Stella Rossa tra il 1966 e il 1974, poi del Real Madrid dal 1974 al 1977 e ct della Jugoslavia ai Mondiali 1974 e 1982.", answer: "Miljanić", variants: ["Miljan Miljanić","Miljanic","Miljan Miljanic"] },
-  { letter: "M", type: "inizia", difficulty: 9, definition: "Club ungherese della capitale che nel 1964 fu il primo del suo Paese a giocare una finale europea: pareggiò 3-3 con lo Sporting Lisbona in Coppa delle Coppe e perse la ripetizione 1-0 ad Anversa, dopo aver eliminato il Celtic in semifinale.", answer: "MTK Budapest", variants: ["MTK","MTK Hungária","Budapest MTK"] },
-  { letter: "N", type: "inizia", difficulty: 9, definition: "Primo commissario tecnico della nazionale tedesca, esonerato dopo l'eliminazione alle Olimpiadi di Berlino del 1936 e sostituito da Sepp Herberger.", answer: "Nerz", variants: ["Otto Nerz"] },
-  { letter: "N", type: "inizia", difficulty: 9, definition: "Attaccante della Macedonia del Nord, in Italia dal 2016 al Palermo e dal 2019 all'Udinese, dopo un'ottima stagione all'Inter Zaprešić in Croazia.", answer: "Nestorovski", variants: ["Ilija Nestorovski"], seriea: true },
-  { letter: "N", type: "inizia", difficulty: 9, definition: "Club di Terza Divisione inglese, vincitore della Coppa del Galles, che nel 1980-81 arrivò ai quarti di Coppa delle Coppe: eliminato 3-2 nel totale dal Carl Zeiss Jena, poi finalista.", answer: "Newport County", variants: ["Newport","Newport County AFC"] },
-  { letter: "N", type: "inizia", difficulty: 9, definition: "Difensore francese, scudetto 1998-99 con il Milan; nel 2000 in prestito al Venezia, poi per anni al Bolton.", answer: "N'Gotty", variants: ["Bruno N'Gotty","Bruno Ngotty","Ngotty"], seriea: true },
-  { letter: "N", type: "inizia", difficulty: 9, definition: "Attaccante nato in Francia da genitori ungheresi, capocannoniere della Serie A 1948-49 con l'Inter.", answer: "Nyers", variants: ["István Nyers","Stefano Nyers","Etienne Nyers"] },
-  { letter: "N", type: "inizia", difficulty: 9, definition: "Centrocampista ungherese, bandiera del Ferencváros fino al 1983 e poi dell'Austria Vienna, con 70 presenze e 32 gol in nazionale tra il 1975 e il 1985.", answer: "Nyilasi", variants: ["Tibor Nyilasi"] },
-  { letter: "O", type: "inizia", difficulty: 9, definition: "Club danese che ha vinto il campionato nazionale nel 1977 e nel 1989.", answer: "Odense", variants: ["OB","Odense BK","Odense Boldklub"] },
-  { letter: "O", type: "inizia", difficulty: 9, definition: "Club di ex allievi di una celebre scuola inglese che nel 1881 vinse la FA Cup battendo 3-0 gli ex allievi di Eton e conquistò la FA Amateur Cup nel 1894 e nel 1897.", answer: "Old Carthusians", variants: ["Carthusians","Old Carthusian","Old Carthusians FC"] },
-  { letter: "O", type: "inizia", difficulty: 9, definition: "Mediano nigeriano campione d'Africa nel 2013 (giocò la finale), vinse la Coppa Italia 2013 con la Lazio e nel 2016 passò al Trabzonspor.", answer: "Onazi", variants: ["Ogenyi Onazi","Ogenyi"], seriea: true },
-  { letter: "O", type: "inizia", difficulty: 9, definition: "Attaccante svedese che nella finale di Coppa dei Campioni 1970 a San Siro segnò nei supplementari il gol decisivo del Feyenoord sul Celtic.", answer: "Ove Kindvall", variants: ["Kindvall","Ove Kindvall"] },
-  { letter: "P", type: "inizia", difficulty: 9, definition: "Attaccante argentino che giocò in Serie A con il Lecce e che nel 1986 segnò l'unico gol di Argentina-Uruguay, ottavi di finale del Mondiale.", answer: "Pasculli", variants: ["Pedro Pasculli"], seriea: true },
-  { letter: "P", type: "inizia", difficulty: 9, definition: "Allenatore tedesco girovago che guidò le nazionali di Ruanda, Ghana, Bangladesh, Arabia Saudita e Camerun, e nel 2006 una squadra africana al suo primo Mondiale.", answer: "Pfister", variants: ["Otto Pfister"] },
-  { letter: "P", type: "inizia", difficulty: 9, definition: "Attaccante cileno che ha giocato in Serie A con Palermo, Cagliari, Genoa e Atalanta.", answer: "Pinilla", variants: ["Mauricio Pinilla"], seriea: true },
-  { letter: "P", type: "inizia", difficulty: 9, definition: "Attaccante austriaco, Scarpa d'Oro 1987 con 39 gol per l'Austria Vienna, poi una stagione in Serie A con il Torino (1987-88).", answer: "Polster", variants: ["Toni Polster","Anton Polster"], seriea: true },
-  { letter: "P", type: "inizia", difficulty: 9, definition: "Regista austriaco in Serie A con Inter (dal 1980) e Roma, con cui vinse lo scudetto 1982-83; tornò all'Austria Vienna nel 1983.", answer: "Prohaska", variants: ["Herbert Prohaska"], seriea: true },
-  { letter: "Q", type: "inizia", difficulty: 9, definition: "Stadio nazionale della capitale albanese, inaugurato nel 1946 e demolito nel 2016 per far posto all'Arena Kombëtare.", answer: "Qemal Stafa", variants: ["Qemal Stafa Stadium","Stadiumi Qemal Stafa","Stadiumi Kombëtar Qemal Stafa","Stafa"] },
-  { letter: "Q", type: "inizia", difficulty: 9, definition: "Attaccante svedese di padre ghanese, nato a Stoccolma e cresciuto nell'AIK, che nel 2014 passò al Palermo e dal 2017 giocò in Bundesliga con il Mainz.", answer: "Quaison", variants: ["Robin Quaison"], seriea: true },
-  { letter: "Q", type: "inizia", difficulty: 9, definition: "Club normanno della terza serie francese, finalista di Coupe de France nel 2012, sconfitto 1-0 dal Lione allo Stade de France.", answer: "Quevilly", variants: ["Quevilly-Rouen","US Quevilly"] },
-  { letter: "Q", type: "inizia", difficulty: 9, definition: "Club colombiano di Armenia, capoluogo dell'omonimo dipartimento da cui il club prende il nome, che nel 1956 vinse l'unico campionato nazionale della sua storia.", answer: "Quindío", variants: ["Deportes Quindío","Atlético Quindío","Quindio"] },
-  { letter: "Q", type: "inizia", difficulty: 9, definition: "Arbitro francese che al Mondiale 1986 espulse dopo meno di un minuto l'uruguaiano Batista contro la Scozia, record del torneo, e che nel 1994 diresse la semifinale Bulgaria-Italia.", answer: "Quiniou", variants: ["Joël Quiniou","Joel Quiniou"] },
-  { letter: "R", type: "inizia", difficulty: 9, definition: "Attaccante romeno che con una doppietta battè la Colombia ai Mondiali 1994 (3-1) e in quella stagione era al Milan, vincitore della Champions League.", answer: "Raducioiu", variants: ["Răducioiu","Florin Raducioiu","Florin Răducioiu"], seriea: true },
-  { letter: "R", type: "inizia", difficulty: 9, definition: "Centrocampista finlandese, di origine russa, che dal 2005 all'Udinese esordì in Serie A nel 2006-07 e fu poi in prestito al Siena.", answer: "Roman Eremenko", variants: ["Eremenko","Roman"], seriea: true },
-  { letter: "R", type: "inizia", difficulty: 9, definition: "Club russo che nel 1995 eliminò il Manchester United al primo turno di Coppa UEFA per la regola dei gol in trasferta: 0-0 in casa, 2-2 a Old Trafford.", answer: "Rotor", variants: ["Rotor Volgograd","FC Rotor"] },
-  { letter: "R", type: "inizia", difficulty: 9, definition: "Club della Ruhr che vinse la prima Coppa di Germania del dopoguerra nel 1953, 2-1 all'Alemannia Aachen, e due anni dopo il titolo tedesco, 4-3 al Kaiserslautern a Hannover.", answer: "Rot-Weiss Essen", variants: ["Rot Weiss Essen","RWE","Rot-Weiß Essen","Rot Weiß Essen"] },
-  { letter: "R", type: "inizia", difficulty: 9, definition: "Stadio di una capitale asiatica costruito su un'isola del fiume Taedong e inaugurato nel 1989, tra i più capienti del mondo.", answer: "Rungrado", variants: ["Rungrado 1st of May","Rungrado May Day Stadium","Rungrado 1st of May Stadium","May Day Stadium","Rungnado"] },
-  { letter: "S", type: "inizia", difficulty: 9, definition: "Attaccante austriaco di Leoben, soprannominato «Schoko», che negli anni Ottanta giocò in Serie A con Cesena, Torino e Avellino.", answer: "Schachner", variants: ["Walter Schachner"], seriea: true },
-  { letter: "S", type: "inizia", difficulty: 9, definition: "Attaccante svedese degli anni Cinquanta, primo giocatore ad aver segnato nel derby di Roma sia con la maglia della Lazio sia con quella della Roma.", answer: "Selmosson", variants: ["Arne Selmosson"], seriea: true },
-  { letter: "S", type: "inizia", difficulty: 9, definition: "Cognome di una famiglia di fratelli calciatori distinti da numeri romani: il quarto, portiere di Modena, Juventus e Lazio, noto come portiere rigorista.", answer: "Sentimenti", variants: ["Sentimenti IV","Sentimenti 4","Lucidio Sentimenti"], seriea: true },
-  { letter: "S", type: "inizia", difficulty: 9, definition: "Attaccante jugoslavo che nel 1970-71, con l'Olympique Marsiglia, segnò 44 gol in campionato: record in una stagione di prima divisione francese.", answer: "Skoblar", variants: ["Josip Skoblar"] },
-  { letter: "S", type: "inizia", difficulty: 9, definition: "Club della Slovacchia, allora parte della Cecoslovacchia, che nel 1968-69 raggiunse le semifinali di Coppa dei Campioni: dopo lo 0-3 di Amsterdam vinse 2-0 il ritorno, ma fu eliminato dall'Ajax.", answer: "Spartak Trnava", variants: ["Trnava","FC Spartak Trnava","TJ Spartak Trnava"] },
-  { letter: "S", type: "inizia", difficulty: 9, definition: "Stadio di Praga costruito nel 1926 per le adunate ginniche dei Sokol, sulla collina di un celebre monastero, e considerato il più vasto mai costruito dopo il Circo Massimo.", answer: "Strahov", variants: ["Stadio Strahov","Strahov Stadium","Great Strahov Stadium","Strahovský stadion"] },
-  { letter: "T", type: "inizia", difficulty: 9, definition: "Centrocampista di nazionale algerina, formato in Francia: arrivò a Bologna nel 2011, nel 2013 passò all'Inter e giocò anche in Serie A con il Sassuolo prima di trasferirsi a Montréal nel 2018.", answer: "Taider", variants: ["Saphir Taïder","Saphir Taider","Taïder"], seriea: true },
-  { letter: "T", type: "inizia", difficulty: 9, definition: "Club finlandese campione nazionale nel 2006 e nel 2007, che nell'estate 2007 eliminò il Levski Sofia ai preliminari di Champions League con due vittorie per 1-0.", answer: "Tampere United", variants: ["Tampere","Tampereen Palloseura","Tampere Utd"] },
-  { letter: "T", type: "inizia", difficulty: 9, definition: "Attaccante francese passato per Anderlecht e Steaua Bucarest, che in Serie A ha vestito le maglie di Chievo, Udinese, Fiorentina e, in prestito nel 2019, Cagliari.", answer: "Thereau", variants: ["Théréau","Cyril Théréau","Cyril Thereau"], seriea: true },
-  { letter: "T", type: "inizia", difficulty: 9, definition: "Centrocampista della Germania Est, formato al Dynamo Berlino: nel 1991 passò dall'Amburgo alla Lazio e chiuse la carriera italiana al Bari tra il 1996 e il 1998.", answer: "Thomas Doll", variants: ["Doll"], seriea: true },
-  { letter: "T", type: "inizia", difficulty: 9, definition: "Attaccante del Borussia Dortmund che il 24 agosto 1963 a Brema firmò, dopo meno di un minuto, il primo gol nella storia della Bundesliga.", answer: "Timo Konietzka", variants: ["Konietzka","Friedhelm Konietzka","Friedhelm Timo Konietzka"] },
-  { letter: "T", type: "inizia", difficulty: 9, definition: "Club della capitale russa, legato a una fabbrica di automobili, con cui nel 1965 tornò a giocare Eduard Streltsov dopo il carcere e la lunga squalifica: in quella stagione vinse il titolo sovietico.", answer: "Torpedo Mosca", variants: ["Torpedo Moscow","Torpedo Moskva","Torpedo"] },
-  { letter: "U", type: "inizia", difficulty: 9, definition: "Difensore della Roma dal 1980 al 1987: vinse lo Scudetto 1982-83 e nella finale di Coppa dei Campioni 1984 segnò il suo rigore nella lotteria contro il Liverpool; giocò poi anche con Udinese, Lecce, Bari e Pescara.", answer: "Ubaldo Righetti", variants: ["Righetti"], seriea: true },
-  { letter: "U", type: "inizia", difficulty: 9, definition: "Club di Krefeld che il 26 maggio 1985 vinse la sua prima Coppa di Germania battendo 2-1 il Bayern a Berlino.", answer: "Uerdingen", variants: ["Bayer Uerdingen","KFC Uerdingen","Bayer 05 Uerdingen"] },
-  { letter: "U", type: "inizia", difficulty: 9, definition: "Allenatore nato nel 1941 e presidente dell'Associazione Italiana Allenatori, in Serie A con Bologna, Napoli (1998-99) e Parma (2001).", answer: "Ulivieri", variants: ["Renzo Ulivieri"], seriea: true },
-  { letter: "U", type: "inizia", difficulty: 9, definition: "Stadio nazionale della Norvegia, a Oslo, inaugurato il 26 settembre 1926: casa della Nazionale e sede della finale di Coppa di Norvegia.", answer: "Ullevaal", variants: ["Ullevaal Stadion","Ullevål","Ullevål Stadion"] },
-  { letter: "U", type: "inizia", difficulty: 9, definition: "Club di Santiago del Cile finalista della Copa Libertadores 1975: vinse 1-0 la prima partita contro l'Independiente, ma perse lo spareggio di Asunción per 2-0.", answer: "Union Espanola", variants: ["Unión Española","Union Española","Union Espanola"] },
-  { letter: "U", type: "inizia", difficulty: 9, definition: "Club algerino che nel 2023 vinse la Coppa della Confederazione CAF, il suo primo trofeo continentale, superando lo Young Africans grazie ai gol in trasferta.", answer: "USM Alger", variants: ["USMA","USM Algiers"] },
-  { letter: "U", type: "inizia", difficulty: 9, definition: "Club rumeno di una città sul fiume Mureș, campione nazionale nel 1969-70, che al primo turno della Coppa dei Campioni 1970-71 eliminò il Feyenoord, vincitore della competizione l'anno prima, con un 1-1 e uno 0-0.", answer: "UTA Arad", variants: ["UTA","Uta","FC UTA Arad"] },
-  { letter: "V", type: "inizia", difficulty: 9, definition: "Club della capitale di un principato alpino che gioca nei campionati svizzeri: nel 2008 vinse la Challenge League conquistando la prima promozione in Super League e nel 2022 eliminò il Rapid Vienna nei playoff di Conference League.", answer: "Vaduz", variants: ["FC Vaduz"] },
-  { letter: "V", type: "inizia", difficulty: 9, definition: "Arbitro russo che il 25 giugno 2006 a Norimberga estrasse 16 cartellini gialli e 4 rossi in Portogallo-Olanda; la FIFA non gli affidò altre partite del torneo.", answer: "Valentin Ivanov", variants: ["Ivanov"] },
-  { letter: "V", type: "inizia", difficulty: 9, definition: "Esterno sinistro peruviano soprannominato «El Loco», in Serie A con Catania, Fiorentina e, in prestito nel 2012, Genoa.", answer: "Vargas", variants: ["Juan Manuel Vargas","Juan Vargas"], seriea: true },
-  { letter: "V", type: "inizia", difficulty: 9, definition: "Club norvegese che vinse il campionato quattro volte di fila tra il 1972 e il 1975.", answer: "Viking", variants: ["Viking FK","Viking Stavanger"] },
-  { letter: "V", type: "inizia", difficulty: 9, definition: "Arbitro ungherese che nel maggio 2011 diresse a Wembley la finale di Champions League, il più giovane di sempre in una finale (35 anni).", answer: "Viktor Kassai", variants: ["Kassai"] },
-  { letter: "W", type: "inizia", difficulty: 9, definition: "Club irlandese della città nota per il suo cristallo, che vinse sei campionati nazionali tra il 1966 e il 1973 (1966, 1968, 1969, 1970, 1972, 1973).", answer: "Waterford", variants: ["Waterford United","Waterford FC","Waterford F.C."] },
-  { letter: "W", type: "inizia", difficulty: 9, definition: "Club belga del Limburgo, vincitore della Coppa del Belgio 1982, che l'anno dopo raggiunse la semifinale di Coppa delle Coppe, battuto dall'Aberdeen poi vincitore.", answer: "Waterschei", variants: ["Waterschei Thor","KSV Waterschei","Thor Waterschei","Waterschei SV Thor","K. Waterschei SV Thor Genk"] },
-  { letter: "W", type: "inizia", difficulty: 9, definition: "Primo manager della storia del Celtic: guidò il club per 43 anni, dal 1897 al 1940, vincendo 16 campionati e 14 Scottish Cup.", answer: "Willie Maley", variants: ["Maley","William Maley"] },
-  { letter: "W", type: "inizia", difficulty: 9, definition: "Club austriaco della Carinzia che nel settembre 2019 vinse 4-0 sul campo del Borussia Mönchengladbach all'esordio nel girone di Europa League.", answer: "Wolfsberger", variants: ["Wolfsberger AC","WAC","RZ Pellets WAC","Wolfsberg"] },
-  { letter: "W", type: "inizia", difficulty: 9, definition: "Attaccante liberiano, ex Monaco di Wenger, nel 1998 segnò l'unico gol della semifinale di FA Cup che portò l'Arsenal verso il «double».", answer: "Wreh", variants: ["Christopher Wreh","Chris Wreh"] },
-  { letter: "X", type: "inizia", difficulty: 9, definition: "Allenatore spagnolo dei baffi che portò la Bolivia al Mondiale 1994, unica qualificazione sul campo del paese", answer: "Xabier", variants: ["Azkargorta","Xabier Azkargorta","Xavier Azkargorta","Azcargorta"] },
-  { letter: "X", type: "inizia", difficulty: 9, definition: "Club messicano di una città di confine con gli Stati Uniti, il cui soprannome richiama un cane azteco senza pelo.", answer: "Xolos", variants: ["Xolos de Tijuana","Club Tijuana","Tijuana","Xoloitzcuintles","Xolos Tijuana"] },
-  { letter: "Y", type: "inizia", difficulty: 9, definition: "Attaccante cresciuto nel Caen, arrivato all'Inter nel 2017 con un prestito biennale con obbligo di riscatto e debuttato in Serie A contro il Genoa; nel 2018 fu poi prestato al Bordeaux.", answer: "Yann Karamoh", variants: ["Karamoh"], seriea: true },
-  { letter: "Y", type: "inizia", difficulty: 9, definition: "Centrocampista giapponese, primo calciatore del suo Paese a giocare in Bundesliga: dal 1977 al Colonia, poi all'Hertha Berlino e al Werder Brema.", answer: "Yasuhiko Okudera", variants: ["Okudera"] },
-  { letter: "Y", type: "inizia", difficulty: 9, definition: "Centrocampista giapponese, primatista di presenze con la nazionale del suo Paese: 152 gettoni tra il 2002 e il 2015.", answer: "Yasuhito Endo", variants: ["Endo"] },
-  { letter: "Y", type: "inizia", difficulty: 9, definition: "Attaccante della Sierra Leone nato nel 2001, arrivato in Italia dopo un viaggio durato otto mesi, esordì in Serie A con il Genoa nel maggio 2021.", answer: "Yayah Kallon", variants: ["Kallon"], seriea: true },
-  { letter: "Y", type: "inizia", difficulty: 9, definition: "Club inglese non professionistico che nel 1949 eliminò il Sunderland in FA Cup, 2-1 al quarto turno", answer: "Yeovil", variants: ["Yeovil Town"] },
-  { letter: "Y", type: "inizia", difficulty: 9, definition: "Difensore francese che in Serie A vestì le maglie di Cesena, Parma e Atalanta prima di passare al Leicester nel 2015.", answer: "Yohan Benalouane", variants: ["Benalouane"], seriea: true },
-  { letter: "Y", type: "inizia", difficulty: 9, definition: "Club inglese di terza serie che il 20 settembre 1995 vinse 3-0 a Old Trafford contro il Manchester United nella Coppa di Lega, passando poi il turno 4-3 complessivo.", answer: "York City", variants: ["York"] },
-  { letter: "Y", type: "inizia", difficulty: 9, definition: "Centrocampista marocchino nato in Italia nel 1998 e cresciuto nel Cesena, passò alla Fiorentina nel 2021 e giocò in Serie A anche con Lecce ed Empoli.", answer: "Youssef Maleh", variants: ["Maleh"], seriea: true },
-  { letter: "Z", type: "inizia", difficulty: 9, definition: "Club polacco del bacino del rame, di proprietà del gruppo minerario KGHM, campione di Polonia nel 2006-07.", answer: "Zaglebie Lubin", variants: ["Zagłębie Lubin","Zagłębie","Zaglebie","Zaglebie"] },
-  { letter: "Z", type: "inizia", difficulty: 9, definition: "Fantasista sloveno, autore a Euro 2000 contro la Spagna del gol numero 300 nella storia delle fasi finali degli Europei.", answer: "Zahovic", variants: ["Zlatko Zahovič"] },
-  { letter: "Z", type: "inizia", difficulty: 9, definition: "Club della capitale lituana il cui nome è il termine lituano per Grunwald, la battaglia del 1410 contro i Cavalieri Teutonici.", answer: "Zalgiris", variants: ["Žalgiris","Zalgiris Vilnius","FK Žalgiris","Žalgiris Vilnius","FK Zalgiris"] },
-  { letter: "Z", type: "inizia", difficulty: 9, definition: "Club moravo che vinse il suo unico campionato cecoslovacco nel 1977-78, con Karel Kroupa capocannoniere con 20 gol.", answer: "Zbrojovka Brno", variants: ["Zbrojovka","FC Zbrojovka Brno"] },
-  { letter: "Z", type: "inizia", difficulty: 9, definition: "Centrocampista serbo nato in Svizzera nel 1987, in Serie A con la Fiorentina (2007-09) e con l'Inter dal 2013, dopo lo Stoccarda.", answer: "Zdravko Kuzmanovic", variants: ["Kuzmanovic","Kuzmanović","Zdravko Kuzmanović"], seriea: true },
-  { letter: "Z", type: "inizia", difficulty: 9, definition: "Allenatore croato, ex nazionale jugoslavo, che nel 1968-69 portò il Bayern Monaco alla vittoria in campionato e in coppa nazionale.", answer: "Zebec", variants: ["Branko Zebec"] },
-  { letter: "Z", type: "inizia", difficulty: 9, definition: "Club di Sarajevo il cui nome significa «ferroviere»: campione jugoslavo nel 1971-72 e semifinalista di Coppa UEFA nel 1984-85, fermato dal Videoton.", answer: "Zeljeznicar", variants: ["FK Željezničar","Zeljo"] },
-  { letter: "Z", type: "inizia", difficulty: 9, definition: "Cognome di due fratelli argentini centrocampisti, compagni nell'Hellas Verona nel 2017-18: il maggiore era già passato per Genoa e Bologna, il minore per il Manchester City.", answer: "Zuculini", variants: ["Franco Zuculini","Bruno Zuculini"], seriea: true },
-  { letter: "Z", type: "inizia", difficulty: 9, definition: "Difensore bosniaco nato a Sarajevo nel 1987, in Serie A con Chievo (dal 2014), Sampdoria (2015) e Roma (gennaio 2016).", answer: "Zukanovic", variants: ["Zukanović","Ervin Zukanović","Ervin Zukanovic"], seriea: true },
-  { letter: "Z", type: "inizia", difficulty: 9, definition: "Club belga vincitore della Coppa del Belgio nel 2006 (contro il Mouscron) e nel 2017 (ai rigori contro l'Ostenda).", answer: "Zulte Waregem", variants: ["SV Zulte Waregem","Zulte","Waregem"] },
-  { letter: "B", type: "inizia", difficulty: 10, definition: "Nazionale himalayana che il 30 giugno 2002, giorno della finale mondiale, batté 4-0 il Montserrat nella partita «The Other Final» tra le due peggiori squadre del ranking FIFA di quell'anno.", answer: "Bhutan", variants: ["Buthan"] },
-  { letter: "B", type: "inizia", difficulty: 10, definition: "Attaccante dello Zambia autore di una tripletta nel 4-0 all'Italia ai Giochi olimpici di Seul 1988.", answer: "Bwalya", variants: ["Kalusha Bwalya","Kalusha"] },
-  { letter: "C", type: "inizia", difficulty: 10, definition: "Club inglese di quarta serie che il 13 febbraio 1971 eliminò il Leeds di Don Revie per 3-2 nel quinto turno di FA Cup, con una doppietta di Ray Crawford.", answer: "Colchester United", variants: ["Colchester"] },
-  { letter: "D", type: "inizia", difficulty: 10, definition: "Club irlandese che il 29 settembre 2016, battendo 1-0 il Maccabi Tel Aviv in Europa League (gol di Kilduff), fu il primo del suo Paese a vincere una partita nella fase a gironi di una coppa europea.", answer: "Dundalk", variants: ["Dundalk FC","Dundalk F.C."] },
-  { letter: "F", type: "inizia", difficulty: 10, definition: "Attaccante sudafricano nato a Città del Capo, ex Charlton Athletic, che giocò in Serie A con Sampdoria, Inter e Genoa tra il 1955 e il 1963.", answer: "Firmani", variants: ["Eddie Firmani","Edwing Firmani"], seriea: true },
-  { letter: "F", type: "inizia", difficulty: 10, definition: "Club di Valona, in Albania, che nel 1987-88 batté 1-0 in casa il Barcellona in Coppa UEFA, dopo il 4-1 subito all'andata.", answer: "Flamurtari", variants: ["FK Flamurtari","Flamurtari FC"] },
-  { letter: "I", type: "inizia", difficulty: 10, definition: "Stadio di Istanbul del Beşiktaş, aperto nel 1947 con il nome di Dolmabahçe e demolito nel 2013 per far posto a un nuovo impianto.", answer: "Inonu", variants: ["Stadio Inonu"] },
-  { letter: "J", type: "inizia", difficulty: 10, definition: "Club della Baviera orientale che porta il nome del «padre della ginnastica» tedesca, fondatore del movimento dei Turner nell'Ottocento.", answer: "Jahn Regensburg", variants: ["SSV Jahn Regensburg","Jahn"] },
-  { letter: "K", type: "inizia", difficulty: 10, definition: "Allenatore dell'Unione Sovietica che vinse il primo campionato europeo per nazionali nel 1960 a Parigi, dopo aver già guidato la squadra all'oro olimpico del 1956.", answer: "Kachalin", variants: ["Gavriil Kachalin","Gavril Kachalin","Khachalin","Gavriil Khachalin","Katchalin","Gavriil Katchalin"] },
-  { letter: "K", type: "inizia", difficulty: 10, definition: "Club della seconda città delle Isole Fær Øer che nel 2023-24 giocò la fase a gironi della Conference League, primo del suo arcipelago in un girone europeo, e pareggiò 0-0 con il Lille.", answer: "KÍ Klaksvík", variants: ["Klaksvik","KÍ","KI","Klaksvíkar Ítróttarfelag"] },
-  { letter: "K", type: "inizia", difficulty: 10, definition: "Club della capitale islandese che il 17 agosto 1964 fu il primo avversario del Liverpool di Shankly in una partita europea: perse 0-5 in casa e 1-6 ad Anfield nel turno preliminare di Coppa dei Campioni.", answer: "KR Reykjavik", variants: ["KR","KR Reykjavík","Knattspyrnufélag Reykjavíkur","Knattspyrnufelag Reykjavikur","K.R. Reykjavik"] },
-  { letter: "L", type: "inizia", difficulty: 10, definition: "Portiere tedesco girovago, primo calciatore a giocare in tutte e sei le confederazioni FIFA, con inserimento nel Guinness dei primati.", answer: "Lutz Pfannenstiel", variants: ["Pfannenstiel"] },
-  { letter: "M", type: "inizia", difficulty: 10, definition: "Esterno sinistro algerino, 36 presenze in nazionale tra il 2010 e il 2017, in Serie A con Lecce (dal 2009), Milan (gennaio 2012), Livorno e Sampdoria.", answer: "Mesbah", variants: ["Djamel Mesbah"], seriea: true },
-  { letter: "M", type: "inizia", difficulty: 10, definition: "Esterno belga nato a Kinshasa che nel 2015 scelse la Nazionale della RD Congo; in Serie A con Cagliari (prestito nel 2015) e Chievo.", answer: "M'Poku", variants: ["Paul-José M'Poku","Paul-Jose M'Poku","Mpoku","Paul-José Mpoku"], seriea: true },
-  { letter: "O", type: "inizia", difficulty: 10, definition: "Centrocampista nigeriano con passato in Serie A nell'Udinese (2005-2012, con prestiti a Torino e Lecce), dopo Perugia e Fiorentina.", answer: "Obodo", variants: ["Christian Obodo","Chris Obodo"], seriea: true },
-  { letter: "P", type: "inizia", difficulty: 10, definition: "Club sudcoreano legato all'acciaieria POSCO, primo a vincere tre volte il titolo asiatico per club (1997, 1998 e 2009), l'ultimo nella finale di Tokyo contro l'Al-Ittihad.", answer: "Pohang Steelers", variants: ["Pohang","Pohang Steelers FC","Steelers"] },
-  { letter: "Q", type: "inizia", difficulty: 10, definition: "Club azero di una città del Caucaso che nel 2015-16 giocò la fase a gironi dell'Europa League, perdendo in casa 0-3 col Krasnodar e 4-0 a Dortmund, nel girone con PAOK.", answer: "Qabala", variants: ["Qäbälä","Gabala","Qəbələ","Gabala FK","Qabala FK","Qəbələ FK","FK Qäbälä"] },
-  { letter: "Q", type: "inizia", difficulty: 10, definition: "Attaccante brasiliano che con oltre 300 gol è il miglior marcatore nella storia del Botafogo, dove giocò dal 1954 al 1964 anche accanto a Garrincha.", answer: "Quarentinha", variants: ["Waldir Cardoso Lebrêgo","Waldir Cardoso Lebrego","Waldir Lebrêgo"] },
-  { letter: "R", type: "inizia", difficulty: 10, definition: "Arbitro uzbeko che diresse la partita inaugurale del Mondiale 2010 e una semifinale di quell'edizione, e con 11 gare in tre Mondiali detiene il primato di presenze per un arbitro.", answer: "Ravshan Irmatov", variants: ["Irmatov","Irmatow","Ravshan Irmatow"] },
-  { letter: "R", type: "inizia", difficulty: 10, definition: "Club della Slesia polacca con 14 titoli nazionali, l'ultimo nel 1988-89, stagione in cui il capocannoniere fu un suo giocatore locale, Krzysztof Warzycha, con 24 gol.", answer: "Ruch Chorzow", variants: ["Ruch Chorzów","Ruch","Ruch Chorzów SA"] },
-  { letter: "R", type: "inizia", difficulty: 10, definition: "Allenatore tedesco che, secondo il Guinness, guidò 55 squadre in 32 paesi.", answer: "Rudi Gutendorf", variants: ["Gutendorf","Rudolf Gutendorf"] },
-  { letter: "S", type: "inizia", difficulty: 10, definition: "Club della Lettonia che vinse 14 campionati nazionali consecutivi, dal 1991 al 2004.", answer: "Skonto", variants: ["Skonto Riga","FK Skonto","BK Skonto","Skonto FC"] },
-  { letter: "T", type: "inizia", difficulty: 10, definition: "Nazionale oceanica che il 9 aprile 2001, a Coffs Harbour, perse 22-0 con l'Australia nelle qualificazioni mondiali.", answer: "Tonga", variants: [] },
-  { letter: "T", type: "inizia", difficulty: 10, definition: "Esterno offensivo macedone, nel Palermo dall'estate 2015 (32 presenze in Serie A nel 2015-16), poi tra i protagonisti del primo Europeo disputato dalla Macedonia del Nord.", answer: "Trajkovski", variants: ["Aleksandar Trajkovski"], seriea: true },
-  { letter: "U", type: "inizia", difficulty: 10, definition: "Club del Baden-Württemberg che, promosso in Bundesliga con lo svizzero Martin Andermatt in panchina, nel 1999-2000 chiuse al 16º posto con 35 punti e retrocesse subito.", answer: "Ulm", variants: ["SSV Ulm","Ulm 1846","SSV Ulm 1846"] },
-  { letter: "V", type: "inizia", difficulty: 10, definition: "Regista dell'Empoli 2014-15 che nel 2015 seguì Sarri al Napoli: nello stesso anno ebbe la sua unica presenza in Nazionale e dal 2016 giocò nel Torino.", answer: "Valdifiori", variants: ["Mirko Valdifiori"], seriea: true },
-  { letter: "V", type: "inizia", difficulty: 10, definition: "Club di Budapest che vinse la Coppa Mitropa nel 1956, nel 1957, nel 1962 e nel 1965.", answer: "Vasas", variants: ["Vasas SC"] },
-  { letter: "V", type: "inizia", difficulty: 10, definition: "Club erzegovese della città dello Stari Most, vincitore della Coppa di Jugoslavia nel 1981 (3-2 allo Željezničar) e nel 1986 (3-1 alla Dinamo Zagabria).", answer: "Velez Mostar", variants: ["Velež","Velez","Velež Mostar","FK Velež Mostar","FK Velez Mostar"] },
-  { letter: "W", type: "inizia", difficulty: 10, definition: "Club della capitale austriaca che inflisse alla Juventus la sua più pesante sconfitta europea: 7-0 il 1° ottobre 1958 nel ritorno del primo turno di Coppa dei Campioni.", answer: "Wiener Sport-Club", variants: ["Wiener SC","Wiener Sportklub","WSC"] },
-  { letter: "X", type: "inizia", difficulty: 10, definition: "Club della seconda città del Guatemala, detto «Superchivos»: il suo nome è quello indigeno con cui gli abitanti chiamano la città, che ufficialmente ha un nome di origine nahuatl.", answer: "Xelajú", variants: ["Xelajú MC","Xela","Club Xelajú Mario Camposeco"] },
-  { letter: "Y", type: "inizia", difficulty: 10, definition: "Club svizzero della cittadina termale in fondo al lago di Neuchâtel, promosso in Super League nel 2023 e retrocesso nel 2025.", answer: "Yverdon", variants: ["Yverdon-Sport","Yverdon Sport","Yverdon-Sport FC"] },
 ];
 </script>
 
@@ -1159,8 +979,13 @@ const QUESTIONS = [
   /* ---------- intestazione + contatori ---------- */
   header{position:relative;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px}
   .hright{display:flex;align-items:center;gap:8px}
-  h1{margin:0;font-size:clamp(20px,5vw,28px);letter-spacing:.5px;font-weight:800}
-  h1 span{color:var(--base)}
+  h1{margin:0;font-size:clamp(20px,5.4vw,28px);font-weight:900;line-height:1}
+  .logo{display:inline-flex;align-items:center;gap:8px;color:inherit;text-decoration:none;border-radius:10px;padding:2px 4px 2px 0}
+  .logo:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+  .logo .mark{width:1.25em;height:1.25em;flex:none;transition:transform .5s}
+  .logo:hover .mark{transform:rotate(60deg)}
+  .logo .wm{display:inline-flex;align-items:center;gap:.05em;letter-spacing:.06em;white-space:nowrap}
+  .logo .wm .b{color:var(--base)}
   .counters{display:flex;gap:6px}
   .chip{min-width:44px;text-align:center;padding:4px 9px;border-radius:99px;font-weight:700;font-size:calc(14px*var(--ts));
         background:var(--soft);border:1px solid var(--line)}
@@ -1231,7 +1056,7 @@ const QUESTIONS = [
   .center.shake{animation:shake .35s}
   @keyframes shake{25%{transform:translate(-52%,-50%)}75%{transform:translate(-48%,-50%)}}
 
-  .timer{font-size:11cqw;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:.2cqw}
+  .timer{font-size:16cqw;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:.2cqw}
   .timer.warn{color:var(--warn)}
   .timer.danger{color:var(--ko);animation:blink 1s steps(2) infinite}
   @keyframes blink{50%{opacity:.55}}
@@ -1239,7 +1064,7 @@ const QUESTIONS = [
   .bar i{display:block;height:100%;width:100%;background:var(--base);transform-origin:left}
   .timer.warn~.bar i{background:var(--pass)} .timer.danger~.bar i{background:var(--ko)}
 
-  .kind{font-size:3cqw;text-transform:uppercase;letter-spacing:.35cqw;color:var(--muted);font-weight:700}
+  .kind{font-size:3.6cqw;text-transform:uppercase;letter-spacing:.35cqw;color:var(--muted);font-weight:700}
   .kind b{color:#fff;background:var(--base);border-radius:1.2cqw;padding:0 1.4cqw;margin-left:.6cqw}
   .def{font-size:3.7cqw;line-height:1.25;margin:0;text-wrap:balance;max-height:21cqw;overflow:auto}
 
@@ -1258,10 +1083,13 @@ const QUESTIONS = [
   .intro p{margin:0;font-size:calc(3.4cqw*var(--tsi));line-height:1.3;color:var(--muted)}
 
   /* scelta del livello di difficoltà: griglia a 2 colonne (Mista su tutta la riga), un po' più larga del testo sopra
-     (sta comunque dentro il cerchio) perché "Molto difficile" non vada a capo né si tronchi */
+     (sta comunque dentro il cerchio) */
   .intro{width:100%}
   .levels{display:grid;grid-template-columns:1fr 1fr;gap:1.2cqw;width:68cqw;margin:2cqw 0 0 calc((100% - 68cqw) / 2)}
   .lv[data-level=mista]{grid-column:1 / -1}
+  .levels[hidden]{display:none}
+  .lvbtn{background:var(--soft);border:1px solid var(--line);color:var(--txt);font-size:calc(3.6cqw*var(--tsi));padding:1.2cqw 3.4cqw;min-height:36px;margin:1.4cqw 0 0}
+  .lvbtn b{font-weight:800}
   .lv{font:700 3.1cqw inherit;font-size:calc(3.1cqw*var(--tsi));font-family:inherit;cursor:pointer;color:var(--txt);padding:1.3cqw 1cqw;border-radius:99px;
       white-space:nowrap;min-width:0;
       background:var(--soft);border:.35cqw solid var(--line);transition:background .15s,border-color .15s}
@@ -1292,7 +1120,7 @@ const QUESTIONS = [
   .opp label{font-weight:700;font-size:calc(15px*var(--ts));color:var(--muted)}
   .opp select{flex:1;min-width:0;min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--field);color:var(--txt);
               font-family:inherit;font-weight:600;font-size:max(16px,calc(16px*var(--ts)));padding:0 10px}
-  html[data-play="1"] .opp{display:none}
+  html[data-play="1"] .opp,html[data-play="1"] .rules{display:none}
   .botpanel{width:min(100%,440px);border:1px solid var(--line);border-radius:14px;padding:8px 10px;background:var(--soft)}
   .botpanel[hidden]{display:none}
   .bothead{display:flex;justify-content:space-between;gap:8px;font-size:calc(14px*var(--ts));margin-bottom:6px}
@@ -1334,15 +1162,34 @@ const QUESTIONS = [
 
   /* testo grande: definizione e casella di risposta passano SOTTO il cerchio, dove c'è più spazio */
   .qaslot{display:none;width:100%;max-width:560px}
-  html[data-play="1"]:not([data-size=normal]) .qaslot{display:block}
-  .qaslot .qa{gap:10px}
-  .qaslot .def{font-size:calc(18px*var(--ts));line-height:1.3;max-height:none}
+  html[data-play="1"] .qaslot{display:block}
+  .qaslot .qa{gap:8px;align-items:stretch;background:var(--soft2);border:1px solid var(--line);border-radius:16px;padding:12px 12px 10px}
+  .qaslot .def{text-align:left;text-wrap:pretty;overflow:auto;max-height:var(--defmax,none)}
+  .qaslot .actions{display:flex;gap:8px;margin:0;width:100%}
+  .qaslot .actions .btn{flex:1;min-height:44px;font-size:16px;padding:8px 6px}
+  html[data-play="1"] .under .status{display:none}
+  header{flex-wrap:wrap;row-gap:6px}
+  .hright{margin-left:auto}
+  .chip{min-width:0;white-space:nowrap}
+  html[data-play="1"] .board{width:var(--bw,min(100%,calc(100dvh - 150px),640px));min-width:0}
+  /* tastiera aperta (poco spazio visibile): campo + ✓ + Passaparola sulla stessa riga, solo il segno del logo, ruota ridotta */
+  html[data-compact="1"] .logo .t{display:none}
+  html[data-compact="1"] header{justify-content:space-between;flex-wrap:nowrap}
+  html[data-compact="1"] .app{gap:6px;padding-top:6px;padding-bottom:6px}
+  html[data-compact="1"] .qaslot .qa{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px;row-gap:6px;padding:8px 10px}
+  html[data-compact="1"] .qaslot .def{grid-column:1 / -1;font-size:15px;line-height:1.3}
+  html[data-compact="1"] .qaslot .actions{width:auto}
+  html[data-compact="1"] .qaslot .actions .btn{flex:none}
+  html[data-compact="1"] .qaslot .actions .btn.send{width:48px;font-size:0;padding:0}
+  html[data-compact="1"] .qaslot .actions .btn.send::before{content:"✓";font-size:22px}
+  html[data-compact="1"] .qaslot .actions .btn.pass{font-size:15px;padding:0 12px}
+  .qaslot .def{font-size:calc(16px*var(--ts));line-height:1.35}
   .qaslot input[type=text]{height:auto;min-height:0;padding:.5em 1em;font-size:calc(18px*var(--ts));border-width:2px}
-  html:not([data-size=normal]) .timer{font-size:14cqw}
+  html:not([data-size=normal]) .timer{font-size:17cqw}
   html:not([data-size=normal]) .kind{font-size:4.2cqw}
 
   /* telefoni bassi / tastiera aperta: più spazio al tabellone (il titolo sparisce, restano punteggio e impostazioni) */
-  @media (max-height:640px){ h1{display:none} header{justify-content:flex-end} .board{width:min(100%,calc(100dvh - 130px),640px)} }
+  @media (max-height:640px){ .logo .t{display:none} .board{width:min(100%,calc(100dvh - 130px),640px)} }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -1350,7 +1197,20 @@ const QUESTIONS = [
 <body>
 <div class="app">
   <header>
-    <h1>⚽ Passa<span>calcio</span></h1>
+    <h1><a class="logo" id="logo" href="#" aria-label="Giropalla: torna alla schermata iniziale">
+        <span class="wm"><span class="t">GIR</span><svg class="mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+          <g fill="var(--base)">
+            <circle cx="22" cy="3.5" r="3"/><circle cx="35.1" cy="8.9" r="3"/><circle cx="40.5" cy="22" r="3"/><circle cx="35.1" cy="35.1" r="3"/>
+            <circle cx="22" cy="40.5" r="3"/><circle cx="8.9" cy="35.1" r="3"/><circle cx="3.5" cy="22" r="3"/><circle cx="8.9" cy="8.9" r="3"/>
+          </g>
+          <circle cx="22" cy="22" r="12.5" fill="#fff"/>
+          <polygon points="22,16.2 27.5,20.2 25.4,26.6 18.6,26.6 16.5,20.2" fill="#0b1220"/>
+          <g stroke="#0b1220" stroke-width="1.6" stroke-linecap="round">
+            <line x1="22" y1="16.2" x2="22" y2="10.8"/><line x1="27.5" y1="20.2" x2="32.6" y2="18.5"/><line x1="25.4" y1="26.6" x2="28.6" y2="31"/>
+            <line x1="18.6" y1="26.6" x2="15.4" y2="31"/><line x1="16.5" y1="20.2" x2="11.4" y2="18.5"/>
+          </g>
+        </svg><span class="t b">PALLA</span></span>
+      </a></h1>
     <div class="hright">
       <div class="counters" role="group" aria-label="Punteggio">
         <div class="chip ok"   id="cOk">✓ 0</div>
@@ -1384,12 +1244,12 @@ const QUESTIONS = [
       <div class="intro" id="intro">
         <h2>Pronto?</h2>
         <p><span id="introTime">26 lettere, 150 secondi.</span><br>Non la sai? «Passaparola»!</p>
-        <div class="levels" id="levels" role="group" aria-label="Difficoltà">
+        <button class="btn lvbtn" id="lvToggle" type="button" aria-expanded="false" aria-controls="levels">Livello: <b id="lvName">Mista</b> <span aria-hidden="true">▾</span></button>
+        <div class="levels" id="levels" role="group" aria-label="Difficoltà" hidden>
           <button class="lv" type="button" data-level="mista">Mista</button>
           <button class="lv" type="button" data-level="facile">Facile</button>
           <button class="lv" type="button" data-level="media">Media</button>
           <button class="lv" type="button" data-level="difficile">Difficile</button>
-          <button class="lv" type="button" data-level="molto-difficile">Molto difficile</button>
         </div>
         <p style="margin-top:2.2cqw"><button class="btn go" id="btnStart" type="button">Gioca</button></p>
       </div>
@@ -1431,6 +1291,18 @@ const QUESTIONS = [
 
   <div class="under">
     <div class="status" id="status" role="status" aria-live="polite"></div>
+    <details class="rules" id="rules">
+      <summary>Regole</summary>
+      <ul>
+        <li>Ogni lettera ha una definizione: la risposta <b>inizia con quella lettera</b>.</li>
+        <li>Scrivi la risposta e premi Invio (o ✓). Giusta: la lettera diventa verde. Sbagliata: rossa, e si passa alla successiva.</li>
+        <li><b>Passaparola</b> salta la lettera: tornerà al giro dopo.</li>
+        <li>Un solo refuso in una risposta di 7 o più lettere dà «Quasi!»: puoi riprovare senza penalità.</li>
+        <li>Maiuscole, accenti e spazi non contano.</li>
+        <li>Il tempo è unico per tutta la partita e dipende dal livello. Finisce quando scade o quando chiudi tutte le lettere.</li>
+        <li>Con <b>Sfida</b> il computer gioca la stessa ruota: vince chi indovina più lettere.</li>
+      </ul>
+    </details>
     <div class="opp" id="oppRow">
       <label for="opp">Sfida</label>
       <select id="opp">
@@ -1440,7 +1312,7 @@ const QUESTIONS = [
         <option value="fuoriclasse">Computer: Fuoriclasse</option>
       </select>
     </div>
-    <div class="actions">
+    <div class="actions" id="actions">
       <button class="btn send" id="btnSend" type="button" disabled>Rispondi</button>
       <button class="btn pass" id="btnPass" type="button" disabled>Passaparola</button>
     </div>
@@ -1458,17 +1330,15 @@ const QUESTIONS = [
    ============================================================ */
 const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 /* Livelli: nome, durata della partita in secondi. Il livello di una domanda deriva dal suo
-   `difficulty` (1-10): 1-3 facile, 4-5 media, 6-8 difficile, 9-10 molto difficile. */
+   `difficulty` (1-8): 1-3 facile, 4-5 media, 6-8 difficile. */
 const LEVELS = {
   mista:             { name:"Mista",          seconds:180 },
   facile:            { name:"Facile",         seconds:150 },
   media:             { name:"Media",          seconds:150 },
-  difficile:         { name:"Difficile",      seconds:200 },
-  "molto-difficile": { name:"Molto difficile", seconds:240 }
+  difficile:         { name:"Difficile",      seconds:200 }
 };
-const levelOf = q => q.difficulty <= 3 ? "facile" : q.difficulty <= 5 ? "media" : q.difficulty <= 8 ? "difficile" : "molto-difficile";
-const LEVEL_MID = { facile:2, media:4.5, difficile:7, "molto-difficile":9.5 };   // punteggio centrale, per il ripiego di buildDeck()
-const MAX_SERIEA = 8;    // al massimo 8 domande con gancio da Serie A (`seriea:true`) su 26
+const levelOf = q => q.difficulty <= 3 ? "facile" : q.difficulty <= 5 ? "media" : "difficile";
+const LEVEL_MID = { facile:2, media:4.5, difficile:7 };   // punteggio centrale, per il ripiego di buildDeck()
 let level = "mista";     // livello scelto: una chiave di LEVELS
 // un valore salvato non valido → resta "mista"
 try { const v = localStorage.getItem("passacalcio-level"); if (Object.prototype.hasOwnProperty.call(LEVELS, v)) level = v; } catch(e){}
@@ -1485,7 +1355,7 @@ const lastPicked = {};   // ultima domanda uscita per lettera (per non ripeterla
 
 /* ---- Pesca UNA domanda a caso per ogni lettera: il "mazzo" di questa partita.
         Se per la lettera ci sono più domande, evita quella uscita nella partita prima. ---- */
-function pickFor(L, noSeriea){
+function pickFor(L){
   // solo domande del livello scelto ("mista" = tutte); se per la lettera non ce ne sono, usa tutte (e lo segnala)
   let pool = QUESTIONS.filter(q => q.letter === L && (level === "mista" || levelOf(q) === level));
   if (!pool.length){
@@ -1495,7 +1365,6 @@ function pickFor(L, noSeriea){
     const best = Math.min(...all.map(q => Math.abs(q.difficulty - mid)));
     pool = all.filter(q => Math.abs(q.difficulty - mid) <= best + 1);
   }
-  if (noSeriea){ const alt = pool.filter(q => !q.seriea); if (alt.length) pool = alt; }
 
   // 1) pesca tra le domande MAI viste; 2) se sono finite, azzera la memoria di questo gruppo
   //    e ricomincia (evitando comunque l'ultima uscita)
@@ -1508,18 +1377,7 @@ function pickFor(L, noSeriea){
   return lastPicked[L] = list[Math.floor(Math.random() * list.length)];
 }
 function buildDeck(){
-  const deck = [...ALPHABET].map(L => pickFor(L, false));
-  // al massimo MAX_SERIEA domande con gancio da Serie A: le altre si sostituiscono, se la lettera ha alternative
-  let extra = deck.filter(q => q.seriea).length - MAX_SERIEA;
-  if (extra > 0){
-    const idx = deck.map((q, i) => q.seriea ? i : -1).filter(i => i >= 0).sort(() => Math.random() - .5);
-    for (const i of idx){
-      if (extra <= 0) break;
-      const r = pickFor(ALPHABET[i], true);
-      if (!r.seriea){ deck[i] = r; extra--; }
-    }
-  }
-  return deck;
+  return [...ALPHABET].map(L => pickFor(L));
 }
 
 /* ---- Normalizzazione: ignora maiuscole, accenti, spazi e punteggiatura ----
@@ -1572,7 +1430,7 @@ function matchAnswer(input, q){
     if (!ALPHABET.includes(q.letter)) console.warn("Lettera non valida:", q.letter);
     // la risposta esatta deve SEMPRE iniziare con la lettera
     if (!a.startsWith(L)) console.warn(`La risposta "${q.answer}" non inizia con la lettera ${q.letter}`);
-    if (!Number.isInteger(q.difficulty) || q.difficulty < 1 || q.difficulty > 10) console.warn(`"${q.answer}": difficulty non valida (${q.difficulty})`);
+    if (!Number.isInteger(q.difficulty) || q.difficulty < 1 || q.difficulty > 8) console.warn(`"${q.answer}": difficulty non valida (${q.difficulty})`);
   });
 })();
 
@@ -1659,6 +1517,7 @@ function showQuestion(){
   $("def").textContent = q.definition;
   input.value = "";
   paint();
+  fit();
   input.focus({preventScroll:true});
 }
 
@@ -1843,6 +1702,7 @@ function endGame(title){
   st.over = true; clearInterval(st.timerId);
   $("btnPass").disabled = true; $("btnSend").disabled = true;
   document.documentElement.dataset.play = "";
+  fit();
   input.blur(); paint();
 
   const c = k => st.status.filter(s => s === k).length;
@@ -1889,12 +1749,18 @@ function endGame(title){
 /* ---- Scelta del livello (ricordata nel browser) ---- */
 function paintLevels(){
   document.querySelectorAll(".lv").forEach(b => b.setAttribute("aria-pressed", b.dataset.level === level));
+  $("lvName").textContent = LEVELS[level].name;
   $("introTime").textContent = `26 lettere, ${LEVELS[level].seconds} secondi.`;
 }
 document.querySelectorAll(".lv").forEach(b => b.addEventListener("click", () => {
   level = b.dataset.level; paintLevels();
   try { localStorage.setItem("passacalcio-level", level); } catch(e){}
+  toggleLevels(false);      // scelto il livello, il pannello si chiude
 }));
+function toggleLevels(open){
+  $("levels").hidden = !open; $("lvToggle").setAttribute("aria-expanded", String(open));
+}
+$("lvToggle").addEventListener("click", () => toggleLevels($("levels").hidden));
 paintLevels();
 
 /* ---- Scelta dell'avversario (ricordata nel browser) ---- */
@@ -1904,6 +1770,7 @@ $("opp").addEventListener("change", () => { try { localStorage.setItem("passacal
 /* ---- Torna alla schermata iniziale (per cambiare livello) ---- */
 function showMenu(){
   document.documentElement.dataset.play = "";
+  fit();
   if (st) clearInterval(st.timerId);
   st = null; paint(); setStatus("");
   $("summary").classList.remove("show");
@@ -1912,6 +1779,8 @@ function showMenu(){
   $("btnPass").disabled = true; $("btnSend").disabled = true;
 }
 $("btnMenu").addEventListener("click", showMenu);
+// il logo riporta subito alla schermata iniziale, anche durante la partita
+$("logo").addEventListener("click", e => { e.preventDefault(); showMenu(); toggleLevels(false); window.scrollTo(0, 0); });
 
 /* ---- Accessibilità: tema e dimensione del testo (salvati nel browser) ---- */
 const PREFS = { theme:["dark","light","contrast"], size:["normal","large","xlarge"] };
@@ -1920,10 +1789,34 @@ function paintPrefs(){
     b.setAttribute("aria-pressed", b.dataset.v === document.documentElement.dataset[seg.dataset.pref])));
 }
 // con il testo grande, definizione e casella di risposta stanno sotto il cerchio (più spazio)
+function fit(){
+  const root = document.documentElement;
+  if (root.dataset.play !== "1"){ root.style.removeProperty("--bw"); root.style.removeProperty("--defmax"); root.dataset.compact = ""; return; }
+  const vv = window.visualViewport ? window.visualViewport.height : window.innerHeight;   // altezza davvero visibile (tastiera esclusa)
+  root.dataset.compact = vv < 600 ? "1" : "";
+  $("answer").placeholder = vv < 600 ? "Risposta…" : "Scrivi la risposta…";
+  const app = document.querySelector(".app"), cs = getComputedStyle(app);
+  const gap = parseFloat(cs.rowGap) || 10, pad = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+  root.style.removeProperty("--defmax");
+  const hdr = document.querySelector("header").offsetHeight, card = $("qaSlot").offsetHeight;
+  const free = vv - pad - hdr - card - gap * 2;
+  const W = app.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  const MIN = 150;
+  root.style.setProperty("--bw", Math.max(MIN, Math.min(W, free, 640)) + "px");
+  if (free < MIN){                          // non basta lo spazio: è la definizione a scorrere
+    const over = MIN - free;
+    root.style.setProperty("--defmax", Math.max(3.2 * 16 * 1.35, $("def").offsetHeight - over) + "px");
+  }
+}
+if (window.visualViewport) visualViewport.addEventListener("resize", () => { fit(); window.scrollTo(0, 0); });
+window.addEventListener("resize", fit);
 function placeQA(){
-  const big = document.documentElement.dataset.size !== "normal";
+  const big = true;
   const target = big ? $("qaSlot") : $("play");
   if ($("qa").parentNode !== target) target.appendChild($("qa"));
+  // Rispondi / Passaparola stanno nella scheda, subito sotto il campo: restano sopra la tastiera
+  const act = $("actions"); if (act.parentNode !== $("qa")) $("qa").appendChild(act);
+  fit();
 }
 function setPref(k, v){
   if (!PREFS[k].includes(v)) return;
