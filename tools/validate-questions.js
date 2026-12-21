@@ -35,7 +35,7 @@ const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 const GAME_FIELDS = ["letter", "type", "difficulty", "definition", "answer", "variants"];
 const OPTIONAL_GAME_FIELDS = ["seriea"];               // true: gancio da Serie A (solo difficulty 9-10)
 const WORK_FIELDS = ["cat", "epoca", "ita", "verifica", "alternative",
-                     "p1", "mod", "passo2", "motivo", "stima_pct", "diff2", "gancio", "nota"];
+                     "p1", "mod", "passo2", "motivo", "stima_pct", "diff2", "gancio", "nota", "rivista"];
 
 /* livello derivato da difficulty (stessa regola di index.html) */
 const levelOf = d => d <= 3 ? "facile" : d <= 5 ? "media" : d <= 8 ? "difficile" : "molto-difficile";
@@ -182,6 +182,8 @@ function check(q, ctx) {
     else if (Number.isInteger(q.difficulty) && q.difficulty < 9) E.push(`una domanda «seriea» vale 9 o 10, mai meno (difficulty ${q.difficulty})`);
   }
   if (!ctx.gameOnly && Number.isInteger(q.diff2) && Number.isInteger(q.difficulty) && Math.abs(q.diff2 - q.difficulty) >= 2) {
+    // «rivista: true» + nota: il punteggio finale è stato deciso a mano dopo il confronto fra le due valutazioni
+    if (q.rivista === true && typeof q.nota === "string" && q.nota.trim()) { /* accettata */ } else
     E.push(`le due valutazioni indipendenti differiscono di ${Math.abs(q.diff2 - q.difficulty)} punti (${q.difficulty} / ${q.diff2}): riformula o scarta`);
   }
 
