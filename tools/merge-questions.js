@@ -3,20 +3,17 @@
    Passacalcio — unisce i lotti di domande in index.html (Node, nessuna dipendenza)
 
    Uso
-     node tools/merge-questions.js              unisce esistenti.json + tutti i lotti e riscrive index.html
+     node tools/merge-questions.js              unisce tutti i lotti di lavoro/lotti/ e riscrive index.html
      node tools/merge-questions.js --dry-run    mostra cosa farebbe, senza scrivere
      node tools/merge-questions.js --check      esce con 1 se index.html non coincide con il risultato dell'unione
-     node tools/merge-questions.js --final      applica anche le soglie finali (300 per livello, 6 per lettera)
+     node tools/merge-questions.js --final      applica anche le soglie finali (150 facile / 200 gli altri; 3 o 6 per lettera)
      node tools/merge-questions.js FILE|CARTELLA …   usa solo queste sorgenti al posto di quelle di default
 
-   Sorgenti di default: domande-lavoro/esistenti.json e tutti i .json nelle cartelle
-   domande-lavoro/media, domande-lavoro/difficile, domande-lavoro/molto-difficile
-   (i file *.dubbi.json non sono domande).
+   Sorgenti di default: tutti i .json sotto lavoro/lotti/ (cartella ignorata da git).
 
    Cosa fa: controlla tutto con il validatore (se c'è un errore non scrive nulla), toglie i campi di
-   lavoro (cat, epoca, ita, verifica, alternative), ordina per livello (media → difficile →
-   molto-difficile), lettera e risposta, e riscrive SOLO il contenuto dell'array QUESTIONS in index.html,
-   una voce per riga.
+   lavoro (cat, epoca, ita, verifica, alternative, punteggi…), ordina per difficulty, lettera e
+   risposta, e riscrive SOLO il contenuto dell'array QUESTIONS in index.html, una voce per riga.
    ============================================================================ */
 "use strict";
 
@@ -24,33 +21,26 @@ const fs = require("fs");
 const path = require("path");
 const V = require("./validate-questions.js");
 
-const FINAL_MIN_LEVEL = 300, FINAL_MIN_LETTER = 6;
-
 function sources(args) {
   if (args.length) return args.flatMap(V.expand);
-  const out = [];
-  const esistenti = path.join(V.WORK_DIR, "esistenti.json");
-  if (fs.existsSync(esistenti)) out.push(esistenti);
-  for (const lv of V.LEVELS) {
-    const dir = path.join(V.WORK_DIR, lv);
-    if (fs.existsSync(dir)) out.push(...V.expand(dir));
-  }
-  return out;
+  return fs.existsSync(V.WORK_DIR) ? V.expand(V.WORK_DIR) : [];
 }
 
 function line(q) {
-  return `  { letter: ${JSON.stringify(q.letter)}, type: ${JSON.stringify(q.type)}, level: ${JSON.stringify(q.level)}, ` +
-    `definition: ${JSON.stringify(q.definition)}, answer: ${JSON.stringify(q.answer)}, variants: ${JSON.stringify(q.variants)} },`;
+  return `  { letter: ${JSON.stringify(q.letter)}, type: ${JSON.stringify(q.type)}, difficulty: ${q.difficulty}, ` +
+    `definition: ${JSON.stringify(q.definition)}, answer: ${JSON.stringify(q.answer)}, variants: ${JSON.stringify(q.variants)}` +
+    `${q.seriea === true ? ", seriea: true" : ""} },`;
 }
 
 function build(arr) {
-  const clean = arr.map(q => ({
-    letter: q.letter, type: q.type, level: q.level,
-    definition: q.definition.trim(), answer: q.answer.trim(), variants: q.variants.map(v => v.trim()),
-  }));
-  const rank = lv => V.LEVELS.indexOf(lv);
+  const clean = arr.map(q => {
+    const o = { letter: q.letter, type: q.type, difficulty: q.difficulty,
+      definition: q.definition.trim(), answer: q.answer.trim(), variants: q.variants.map(v => v.trim()) };
+    if (q.seriea === true) o.seriea = true;
+    return o;
+  });
   clean.sort((a, b) =>
-    rank(a.level) - rank(b.level) ||
+    a.difficulty - b.difficulty ||
     (a.letter < b.letter ? -1 : a.letter > b.letter ? 1 : 0) ||
     (V.norm(a.answer) < V.norm(b.answer) ? -1 : V.norm(a.answer) > V.norm(b.answer) ? 1 : 0) ||
     (a.answer < b.answer ? -1 : a.answer > b.answer ? 1 : 0));
@@ -73,8 +63,8 @@ function main() {
 
   const r = V.validate(inputs, [], {
     gameOnly: false,
-    minLevel: flags.has("--final") ? FINAL_MIN_LEVEL : 0,
-    minLetter: flags.has("--final") ? FINAL_MIN_LETTER : 0,
+    minLevel: flags.has("--final") ? "final" : 0,
+    minLetter: flags.has("--final") ? "final" : 0,
   });
   if (r.errors.length) {
     console.log(`ERRORI (${r.errors.length}) — non scrivo nulla:`);
@@ -96,7 +86,7 @@ function main() {
   const next = html.slice(0, start) + body + html.slice(end);
 
   const tot = {};
-  merged.forEach(q => { tot[q.level] = (tot[q.level] || 0) + 1; });
+  merged.forEach(q => { const l = V.levelOf(q.difficulty); tot[l] = (tot[l] || 0) + 1; });
   console.log(`Sorgenti: ${files.length} file → ${merged.length} domande (${V.LEVELS.map(l => `${l}: ${tot[l] || 0}`).join(", ")})`);
 
   if (flags.has("--check")) {

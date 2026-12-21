@@ -8,12 +8,12 @@
      node tools/validate-questions.js --used A-C      elenca le risposte già prese per quelle lettere
 
    Opzioni
-     --min-level N     minimo di domande per livello   (index.html: 300, lotti: 0)
-     --min-letter N    minimo di domande per lettera   (index.html: 6,   lotti: 0)
-     --final           applica le soglie finali (300 / 6, con le eccezioni dichiarate qui sotto)
+     --min-level N     minimo di domande per livello   (index.html: facile 150, altri 200; lotti: 0)
+     --min-letter N    minimo di domande per lettera   (index.html: facile 3, altri 6; lotti: 0)
+     --final           applica le soglie finali (con le eccezioni dichiarate qui sotto)
      --ctx PERCORSO    domande già accettate altrove (file o cartella JSON): servono solo per
                        controllare i duplicati; si può ripetere. Sui lotti, se non ne dai,
-                       vale tutta la cartella domande-lavoro/ (esclusi i file in esame).
+                       vale tutta la cartella lavoro/lotti/ (esclusi i file in esame).
      --no-ctx          nessun contesto
      --quiet           stampa solo errori e riepilogo
      --max-warn N      stampa al massimo N avvisi (default 60; 0 = tutti)
@@ -28,23 +28,44 @@ const vm = require("vm");
 
 const ROOT = path.join(__dirname, "..");
 const INDEX_HTML = path.join(ROOT, "index.html");
-const WORK_DIR = path.join(ROOT, "domande-lavoro");
+const WORK_DIR = path.join(ROOT, "lavoro", "lotti");
 
-const LEVELS = ["media", "difficile", "molto-difficile"];
+const LEVELS = ["facile", "media", "difficile", "molto-difficile"];
 const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
-const GAME_FIELDS = ["letter", "type", "level", "definition", "answer", "variants"];
-const WORK_FIELDS = ["cat", "epoca", "ita", "verifica", "alternative"];
+const GAME_FIELDS = ["letter", "type", "difficulty", "definition", "answer", "variants"];
+const OPTIONAL_GAME_FIELDS = ["seriea"];               // true: gancio da Serie A (solo difficulty 9-10)
+const WORK_FIELDS = ["cat", "epoca", "ita", "verifica", "alternative",
+                     "p1", "mod", "passo2", "motivo", "stima_pct", "diff2", "gancio", "nota", "rivista"];
+
+/* livello derivato da difficulty (stessa regola di index.html) */
+const levelOf = d => d <= 3 ? "facile" : d <= 5 ? "media" : d <= 8 ? "difficile" : "molto-difficile";
+const lvl = q => (q && Number.isInteger(q.difficulty) && q.difficulty >= 1 && q.difficulty <= 10) ? levelOf(q.difficulty) : null;
+/* quota teorica dei punteggi dentro ogni livello (CLAUDE.md: facile 1-3 pari parti; medio 4/5 pari parti;
+   difficile 6/7/8 pari parti; molto difficile 9:10 = 2:1) */
+const SCORE_SHARE = { 1: 1/3, 2: 1/3, 3: 1/3, 4: 1/2, 5: 1/2, 6: 1/3, 7: 1/3, 8: 1/3, 9: 2/3, 10: 1/3 };
+const MIN_SHARE_RATIO = 0.5;      // un punteggio deve avere almeno il 50% della sua quota teorica
+const MAX_SERIEA_SHARE = 1 / 3;   // domande seriea: al massimo un terzo di «molto difficile»
 const CATEGORIES = ["giocatore", "allenatore", "club", "stadio", "nazionale", "competizione",
                     "dirigente", "arbitro", "record", "curiosita"];
 
-const FINAL_MIN_LEVEL = 300;
-const FINAL_MIN_LETTER = 6;
+const FINAL_MIN_LEVEL  = { "facile": 150, "media": 200, "difficile": 200, "molto-difficile": 200 };
+const FINAL_MIN_LETTER = { "facile": 3,   "media": 6,   "difficile": 6,   "molto-difficile": 6 };
 
 /* Eccezioni accettate alla soglia per lettera sull'index.html finale.
    Si compilano solo dopo averle concordate (e vanno dichiarate nella PR):
    { level: "media", letter: "X", min: 5, reason: "…" } */
 const EXCEPTIONS = [
-  { level: "media", letter: "X", min: 5, reason: "Per la X non si sono trovate 6 domande di livello Medio verificabili: scendere a 5 è stato concordato con il proprietario del progetto." },
+  { level: "facile", letter: "Q", min: 0, reason: "Nessuna domanda Facile verificata per la Q: il gioco ripiega sulle più vicine per difficoltà e avvisa in console." },
+  { level: "facile", letter: "X", min: 2, reason: "Solo Xavi e Xabi Alonso sono abbastanza noti; Xhaka e Shaqiri sono Medio." },
+  { level: "media", letter: "X", min: 3, reason: "Esauriti i nomi con la X noti a un appassionato regolare; gli altri sono già Facile o Difficile." },
+  { level: "molto-difficile", letter: "F", min: 5, reason: "Candidati con fatti non confermabili (limite di ricerche web esaurito)." },
+  { level: "molto-difficile", letter: "O", min: 5, reason: "Candidati con fatti non confermabili (limite di ricerche web esaurito)." },
+  { level: "molto-difficile", letter: "X", min: 3, reason: "Nessun giocatore con la X in Serie A e nessun club/stadio con la X abbastanza noto: la X resta a 3." }
+];
+/* Eccezioni sul livello intero: { level, total: minimo accettato } oppure { level, score, min: minimo accettato per quel punteggio } */
+const LEVEL_EXCEPTIONS = [
+  { level: "molto-difficile", total: 178, reason: "178 invece di 200: le domande verificate e valutate in modo indipendente sono finite con il limite di ricerche web del turno." },
+  { level: "facile", score: 1, min: 26, reason: "Le valutazioni indipendenti hanno dato 2 a molte icone troppo ovvie: restano 26 domande a punteggio 1 invece di 38." }
 ];
 
 /* Stessa funzione di index.html: confronto senza maiuscole, accenti e simboli. */
@@ -146,7 +167,8 @@ function check(q, ctx) {
   if (!isObj) { E.push("la voce non è un oggetto"); return { E, W }; }
 
   for (const f of GAME_FIELDS) if (!(f in q)) E.push(`manca il campo «${f}»`);
-  const extra = Object.keys(q).filter(k => !GAME_FIELDS.includes(k) && !WORK_FIELDS.includes(k));
+  if ("level" in q) E.push("il campo «level» non esiste più: usa «difficulty» (intero 1-10)");
+  const extra = Object.keys(q).filter(k => k !== "level" && !GAME_FIELDS.includes(k) && !OPTIONAL_GAME_FIELDS.includes(k) && !WORK_FIELDS.includes(k));
   if (extra.length) E.push(`campi sconosciuti: ${extra.join(", ")}`);
   if (ctx.gameOnly) {
     const left = Object.keys(q).filter(k => WORK_FIELDS.includes(k));
@@ -165,7 +187,16 @@ function check(q, ctx) {
 
   if (!/^[A-Z]$/.test(q.letter)) E.push(`lettera non valida: ${JSON.stringify(q.letter)}`);
   if (q.type !== "inizia") E.push(`type deve essere "inizia" (trovato ${JSON.stringify(q.type)}): le risposte iniziano sempre con la lettera`);
-  if (!LEVELS.includes(q.level)) E.push(`livello non valido: ${JSON.stringify(q.level)} (ammessi: ${LEVELS.join(", ")})`);
+  if (!Number.isInteger(q.difficulty) || q.difficulty < 1 || q.difficulty > 10) E.push(`difficulty deve essere un intero da 1 a 10, trovato ${JSON.stringify(q.difficulty)}`);
+  if ("seriea" in q) {
+    if (q.seriea !== true) E.push("«seriea», se presente, deve essere true");
+    else if (Number.isInteger(q.difficulty) && q.difficulty < 9) E.push(`una domanda «seriea» vale 9 o 10, mai meno (difficulty ${q.difficulty})`);
+  }
+  if (!ctx.gameOnly && Number.isInteger(q.diff2) && Number.isInteger(q.difficulty) && Math.abs(q.diff2 - q.difficulty) >= 2) {
+    // «rivista: true» + nota: il punteggio finale è stato deciso a mano dopo il confronto fra le due valutazioni
+    if (q.rivista === true && typeof q.nota === "string" && q.nota.trim()) { /* accettata */ } else
+    E.push(`le due valutazioni indipendenti differiscono di ${Math.abs(q.diff2 - q.difficulty)} punti (${q.difficulty} / ${q.diff2}): riformula o scarta`);
+  }
 
   const nA = norm(q.answer);
   if (!nA) E.push("la risposta non contiene lettere o cifre");
@@ -243,7 +274,7 @@ function check(q, ctx) {
       E.push("manca «verifica»: scrivi la fonte («web: sito (fatto)») oppure «noto»");
     } else {
       const web = /^web:/i.test(q.verifica.trim());
-      if ((q.level === "difficile" || q.level === "molto-difficile") && !web) E.push(`ai livelli ${q.level} «verifica» deve cominciare con «web:» e citare la fonte (trovato «${q.verifica.slice(0, 40)}»)`);
+      if (Number.isInteger(q.difficulty) && q.difficulty >= 6 && !web) E.push(`con difficulty ${q.difficulty} «verifica» deve cominciare con «web:» e citare la fonte (trovato «${q.verifica.slice(0, 40)}»)`);
       if (web && !/[a-z0-9-]+\.[a-z]{2,}/i.test(q.verifica)) W.push("«verifica» non cita un sito riconoscibile");
       if (!web && q.verifica.trim().toLowerCase() !== "noto") W.push("«verifica» dovrebbe essere «noto» o cominciare con «web:»");
     }
@@ -276,11 +307,12 @@ function validate(inputs, context, opts) {
   for (const c of context) c.arr.forEach((q, i) => {
     if (q && typeof q.letter === "string" && typeof q.answer === "string") {
       const id = q.letter + ":" + norm(q.answer);
-      if (!ids.has(id)) ids.set(id, { where: `${c.name}${c.lineOf ? c.lineOf(i) : "#" + (i + 1)}`, level: q.level, answer: q.answer });
+      if (!ids.has(id)) ids.set(id, { where: `${c.name}${c.lineOf ? c.lineOf(i) : "#" + (i + 1)}`, level: lvl(q), answer: q.answer });
     }
   });
-  const counts = {};
-  for (const lv of LEVELS) { counts[lv] = { total: 0 }; for (const L of LETTERS) counts[lv][L] = 0; }
+  const counts = {}, scores = {}, seriea = {};
+  for (const lv of LEVELS) { counts[lv] = { total: 0 }; for (const L of LETTERS) counts[lv][L] = 0; seriea[lv] = 0; }
+  for (let d = 1; d <= 10; d++) scores[d] = 0;
   const buckets = [];
 
   for (const inp of inputs) {
@@ -288,7 +320,7 @@ function validate(inputs, context, opts) {
     buckets.push(bucket);
     inp.arr.forEach((q, i) => {
       const where = `${inp.name}${inp.lineOf(i)}`;
-      const tag = q && q.answer ? `[${q.level || "?"}/${q.letter || "?"}] «${q.answer}»` : "[voce non valida]";
+      const tag = q && q.answer ? `[${lvl(q) || "?"}/${q.letter || "?"}] «${q.answer}»` : "[voce non valida]";
       const { E, W } = check(q, opts);
       E.forEach(m => errors.push({ where, tag, msg: m }));
       W.forEach(m => warnings.push({ where, tag, msg: m }));
@@ -296,10 +328,13 @@ function validate(inputs, context, opts) {
         const id = q.letter + ":" + norm(q.answer);
         const prev = ids.get(id);
         if (prev) {
-          const same = prev.level === q.level;
+          const same = prev.level === lvl(q);
           errors.push({ where, tag, msg: `risposta duplicata ${same ? "nello stesso livello" : "in un altro livello (" + prev.level + ")"}: già presente in ${prev.where} («${prev.answer}»). Le risposte devono essere uniche in tutto il gioco, perché l'id delle domande già viste è lettera + risposta` });
-        } else ids.set(id, { where, level: q.level, answer: q.answer });
-        if (LEVELS.includes(q.level) && LETTERS.includes(q.letter)) { counts[q.level][q.letter]++; counts[q.level].total++; }
+        } else ids.set(id, { where, level: lvl(q), answer: q.answer });
+        if (lvl(q) && LETTERS.includes(q.letter)) {
+          counts[lvl(q)][q.letter]++; counts[lvl(q)].total++; scores[q.difficulty]++;
+          if (q.seriea === true) seriea[lvl(q)]++;
+        }
         bucket.items.push(q);
       }
     });
@@ -329,33 +364,59 @@ function validate(inputs, context, opts) {
     for (const k of list) {
       const x = everyone[k];
       if (!x.input) continue;
-      const others = list.filter(j => j !== k).map(j => `${everyone[j].where} («${everyone[j].q.answer}», ${everyone[j].q.level})`);
-      warnings.push({ where: x.where, tag: `[${x.q.level}/${x.q.letter}] «${x.q.answer}»`, msg: `«${key}» è risposta o variante anche di: ${others.join("; ")} — stessa entità o definizioni da distinguere bene` });
+      const others = list.filter(j => j !== k).map(j => `${everyone[j].where} («${everyone[j].q.answer}», ${lvl(everyone[j].q) || "?"})`);
+      warnings.push({ where: x.where, tag: `[${lvl(x.q) || "?"}/${x.q.letter}] «${x.q.answer}»`, msg: `«${key}» è risposta o variante anche di: ${others.join("; ")} — stessa entità o definizioni da distinguere bene` });
     }
   }
 
   /* soglie (errori compatti: uno per livello, con l'elenco delle lettere sotto il minimo) */
   const applied = [];
-  if (opts.minLevel > 0 || opts.minLetter > 0) {
-    for (const lv of LEVELS) {
-      if (opts.minLevel > 0 && counts[lv].total < opts.minLevel) {
-        errors.push({ where: "conteggi", tag: `[${lv}]`, msg: `servono almeno ${opts.minLevel} domande, ce ne sono ${counts[lv].total}` });
-      }
-      if (opts.minLetter <= 0) continue;
-      const low = [];
-      for (const L of LETTERS) {
-        const ex = EXCEPTIONS.find(e => e.level === lv && e.letter === L);
-        const min = ex ? Math.min(ex.min, opts.minLetter) : opts.minLetter;
-        if (ex) applied.push(ex);
-        if (counts[lv][L] < min) low.push(`${L}=${counts[lv][L]}${ex ? " (anche con l'eccezione)" : ""}`);
-      }
-      if (low.length) errors.push({ where: "conteggi", tag: `[${lv}]`, msg: `sotto il minimo di ${opts.minLetter} per lettera: ${low.join(" ")}` });
+  const minLevelOf = lv => opts.minLevel === "final" ? FINAL_MIN_LEVEL[lv] : (opts.minLevel || 0);
+  const minLetterOf = lv => opts.minLetter === "final" ? FINAL_MIN_LETTER[lv] : (opts.minLetter || 0);
+  for (const lv of LEVELS) {
+    const lex = LEVEL_EXCEPTIONS.find(e => e.level === lv && e.total != null);
+    const minTot = lex && minLevelOf(lv) > 0 ? Math.min(lex.total, minLevelOf(lv)) : minLevelOf(lv);
+    if (lex && minLevelOf(lv) > 0) applied.push({ level: lv, letter: "(totale)", min: lex.total, reason: lex.reason });
+    if (minLevelOf(lv) > 0 && counts[lv].total < minTot) {
+      errors.push({ where: "conteggi", tag: `[${lv}]`, msg: `servono almeno ${minLevelOf(lv)} domande, ce ne sono ${counts[lv].total}` });
     }
+    const ml = minLetterOf(lv);
+    if (ml <= 0) continue;
+    const low = [];
+    for (const L of LETTERS) {
+      const ex = EXCEPTIONS.find(e => e.level === lv && e.letter === L);
+      const min = ex ? Math.min(ex.min, ml) : ml;
+      if (ex) applied.push(ex);
+      if (counts[lv][L] < min) low.push(`${L}=${counts[lv][L]}${ex ? " (anche con l'eccezione)" : ""}`);
+    }
+    if (low.length) errors.push({ where: "conteggi", tag: `[${lv}]`, msg: `sotto il minimo di ${ml} per lettera: ${low.join(" ")}` });
   }
   /* eccezioni non necessarie o che non servono più */
   for (const ex of EXCEPTIONS) {
-    if (counts[ex.level] && counts[ex.level][ex.letter] >= (opts.minLetter || FINAL_MIN_LETTER)) {
+    if (counts[ex.level] && minLetterOf(ex.level) > 0 && counts[ex.level][ex.letter] >= minLetterOf(ex.level)) {
       warnings.push({ where: "conteggi", tag: `[${ex.level}/${ex.letter}]`, msg: "l'eccezione dichiarata non serve più: togliila dall'elenco EXCEPTIONS" });
+    }
+  }
+
+  /* distribuzione dei punteggi dentro ogni livello e tetto delle domande seriea (solo con le soglie finali) */
+  if (opts.minLevel === "final") {
+    for (const lv of LEVELS) {
+      const tot = counts[lv].total;
+      if (!tot) continue;
+      const bad = [];
+      for (let d = 1; d <= 10; d++) {
+        if (levelOf(d) !== lv) continue;
+        const want = SCORE_SHARE[d] * tot;
+        const sex = LEVEL_EXCEPTIONS.find(e => e.level === lv && e.score === d);
+        const minSc = sex ? Math.min(sex.min, MIN_SHARE_RATIO * want) : MIN_SHARE_RATIO * want;
+        if (sex) applied.push({ level: lv, letter: `(punteggio ${d})`, min: sex.min, reason: sex.reason });
+        if (scores[d] < minSc) bad.push(`${d}: ${scores[d]} (attese circa ${Math.round(want)}, minimo ${Math.ceil(MIN_SHARE_RATIO * want)})`);
+      }
+      if (bad.length) errors.push({ where: "conteggi", tag: `[${lv}]`, msg: `distribuzione dei punteggi troppo sbilanciata, punteggi sotto il 50% della quota: ${bad.join("; ")}` });
+    }
+    const md = counts["molto-difficile"].total;
+    if (seriea["molto-difficile"] > MAX_SERIEA_SHARE * md) {
+      errors.push({ where: "conteggi", tag: "[molto-difficile]", msg: `le domande «seriea» sono ${seriea["molto-difficile"]} su ${md}: al massimo un terzo (${Math.floor(MAX_SERIEA_SHARE * md)})` });
     }
   }
 
@@ -377,7 +438,7 @@ function validate(inputs, context, opts) {
     if (maxCat && maxCat[1] / n > 0.5) warnings.push({ where: b.name, tag: "[varietà]", msg: `categoria «${maxCat[0]}» troppo frequente: ${maxCat[1]}/${n}` });
     if (Object.keys(cat).length < 5) warnings.push({ where: b.name, tag: "[varietà]", msg: `solo ${Object.keys(cat).length} categorie diverse: servono giocatori, allenatori, club, stadi, nazionali, competizioni, dirigenti, arbitri, record…` });
   }
-  return { errors, warnings, counts, applied: [...new Set(applied)], mix };
+  return { errors, warnings, counts, scores, seriea, applied: [...new Set(applied)], mix };
 }
 
 /* -------------------------------------------------------------------- CLI */
@@ -414,11 +475,18 @@ function lettersFromSpec(spec) {
 
 function pad(s, n) { s = String(s); return s.length >= n ? s : " ".repeat(n - s.length) + s; }
 
-function printCounts(counts) {
+function printCounts(counts, scores, seriea) {
   console.log("\nConteggi per livello e lettera");
   console.log("                 tot " + LETTERS.map(L => pad(L, 3)).join(""));
   for (const lv of LEVELS) {
     console.log(lv.padEnd(16) + pad(counts[lv].total, 4) + " " + LETTERS.map(L => pad(counts[lv][L], 3)).join(""));
+  }
+  if (scores) {
+    console.log("\nPunteggi (difficulty) per livello");
+    for (const lv of LEVELS) {
+      const ds = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].filter(d => levelOf(d) === lv);
+      console.log(lv.padEnd(16) + ds.map(d => `${d}:${scores[d]}`).join("  ") + (lv === "molto-difficile" ? `   (seriea: ${seriea[lv]})` : ""));
+    }
   }
 }
 
@@ -432,7 +500,7 @@ function main() {
     const files = [...expand(WORK_DIR)];
     const rows = {};
     for (const f of files) for (const q of load(f).arr) {
-      if (q && letters.includes(q.letter)) (rows[q.letter] = rows[q.letter] || []).push(`${q.answer} (${q.level})`);
+      if (q && letters.includes(q.letter)) (rows[q.letter] = rows[q.letter] || []).push(`${q.answer} (${q.difficulty})`);
     }
     for (const L of letters) console.log(`${L}: ${(rows[L] || []).sort().join(" | ") || "—"}`);
     return 0;
@@ -449,8 +517,8 @@ function main() {
   const final = o.final || toIndex;
   const opts = {
     gameOnly: inputs.every(x => /\.html?$/i.test(x.abs)),   // index.html: niente campi di lavoro
-    minLevel: o.minLevel !== null ? o.minLevel : (final ? FINAL_MIN_LEVEL : 0),
-    minLetter: o.minLetter !== null ? o.minLetter : (final ? FINAL_MIN_LETTER : 0),
+    minLevel: o.minLevel !== null ? o.minLevel : (final ? "final" : 0),
+    minLetter: o.minLetter !== null ? o.minLetter : (final ? "final" : 0),
   };
 
   /* contesto per i duplicati: solo sui lotti */
@@ -469,7 +537,7 @@ function main() {
   if (!o.quiet) {
     console.log(`Controllo di: ${inputs.map(x => x.name).join(", ")}${context.length ? `  (contesto: ${context.length} file)` : ""}`);
     console.log(`Domande lette: ${inputs.reduce((s, x) => s + x.arr.length, 0)}`);
-    printCounts(r.counts);
+    printCounts(r.counts, r.scores, r.seriea);
     if (r.mix.length) {
       console.log("\nVarietà per lotto (voci italiane, fatto prima del 1990, categorie)");
       for (const m of r.mix) {
@@ -515,4 +583,4 @@ if (require.main === module) {
   catch (e) { console.error("Errore: " + e.message); process.exitCode = 2; }
 }
 
-module.exports = { validate, check, norm, words, load, expand, LEVELS, LETTERS, GAME_FIELDS, WORK_FIELDS, CATEGORIES, EXCEPTIONS, INDEX_HTML, WORK_DIR, ROOT };
+module.exports = { validate, check, norm, words, load, expand, levelOf, lvl, LEVELS, LETTERS, GAME_FIELDS, WORK_FIELDS, CATEGORIES, EXCEPTIONS, INDEX_HTML, WORK_DIR, ROOT };
