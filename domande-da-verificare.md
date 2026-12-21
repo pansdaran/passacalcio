@@ -931,3 +931,225 @@ Candidati scartati perché non confermati (o con fonti in conflitto). Nessuno è
 - **Zamparini** (Z, presidente del Palermo) — verificato, ma il nome compare già nella definizione di Zeman (media/U-Z.json): scartato per evitare che una domanda sveli l'altra.
 - **Wanderers, William McGregor, Zlatko Čajkovski, Real Zaragoza** — fatti verificati ma già coperti da altri lotti (FA Cup in D-F, Oval in N-P, Alcock in A-C; Football League in D-F; Čajkovski in A-C; Real Saragozza in Q-S): rimossi dopo il controllo del validatore.
 
+---
+
+## Scala 1–10: nuove domande (PR `scala-difficolta`)
+Questa sezione raccoglie i dubbi emersi scrivendo e valutando le domande nuove e rivalutando le esistenti con la scala 1–10. Valgono le stesse regole: **nessuno di questi fatti è nel gioco**; le voci elencate sotto «Tolti da domande presenti» sono dettagli rimossi da definizioni che restano nel gioco con la sola parte confermata.
+Le verifiche sono ricerche web (WebSearch: sintesi con link, non pagine intere). Durante il lavoro il limite di ricerche del turno si è esaurito più volte: i candidati che non si sono potuti confermare per questo motivo sono marcati «non verificato».
+
+### Scartate o tolte dopo la valutazione indipendente
+- **Max Merkel** (scartata): il titolo con l'Atlético Madrid 1972-73 non è stato riconfermato e quello con il Norimberga è dubbio.
+- **Gamper** (esistente, scartata): anno 1966 non confermato.
+- **Diamanti «Alino»** (esistente, scartata): soprannome non confermato.
+- **Lussemburgo** (nuova, scartata): fatto errato, il 8/10/1961 il Portogallo vinse 4-2 in Lussemburgo (debutto di Eusébio).
+- **Hellas Verona** (nuova, scartata): «unica non capoluogo di regione a vincere lo Scudetto» è falso (Pro Vercelli, Casale, Novese).
+- **Neville** (nuova, scartata): il record di presenze di un terzino destro inglese è stato superato da Kyle Walker.
+- **Zbrojovka Brno** (nuova, scartata): il significato ceco non è un gancio; non verificato che Kroupa sia stato capocannoniere 1977-78 con 20 gol.
+- **Quadruplete** (nuova, scartata): il «quadruple» del Manchester City 2018-19 conta solo con la Community Shield, quindi è contestabile.
+- **Xeka** (nuova, tolta): «cresciuto nel Braga» non confermato (budget di ricerca esaurito) — non verificato.
+- **Xavier Gravelaine** (nuova, scartata): definizione non unica.
+- **Qadsia**, **Quashie**, **Odd Iversen**, **Quartouomo**, **Liverpool** (facile, definizione che regala la risposta): scartate dalla valutazione indipendente per mancanza di gancio o di valore.
+
+### Tolti da domande presenti (dettaglio non confermato, definizione ridotta alla parte confermata)
+- **Zulte Waregem**: il 2-1 sul Mouscron nella finale 2006 non è confermato; la definizione dice solo «contro il Mouscron».
+- **Sentimenti**: «unico dei fratelli a vestire la maglia azzurra» non confermato; la definizione dice «noto come portiere rigorista».
+- **Eremenko**: «fratello di mezzo di tre calciatori» non confermato.
+- **Hetemaj**: il gol del 22 settembre 2010 alla Roma fu segnato con il Brescia (non con il Chievo, dove passò nel 2011).
+- **Kindvall**: il minuto del gol decisivo (117') non confermato; la definizione dice «nei supplementari».
+- **Pafos**: il 3-2 sulla Stella Rossa nei preliminari non è stato confermato; resta la vittoria 1-0 sul Villarreal (5 novembre 2025).
+- **Linfield** (numero di titoli), **Yverdon** (anno di nascita 1948), **Quarta** (contratto di cinque anni), **Quarentinha** (cifra esatta, le fonti danno 306-316): dettagli rimossi o arrotondati.
+- **Guingamp**: gli anni esatti di Drogba al club non concordano nelle fonti; la definizione dice solo «prima di passare al Marsiglia nel 2003».
+- **Oblak**: la definizione dice «sei premi Zamora» (confermato per il 2024-25).
+
+### Note dei generatori (copiate senza riscriverle)
+
+#### File di lavoro `facile/giro2.dubbi.md`
+
+#### Dubbi Facile giro 2
+- **X facile: nessuna domanda consegnata.** Tutti i grandi nomi con la X (Xavi, Xabi Alonso, Xhaka, Shaqiri, Xavi Simons, Xabier, Xeneize...) sono già nel gioco; non c'è un'alternativa con difficulty ≤3.
+- **Quadruplete (Q)**: il Manchester City 2018-19 è definito «quadruple» solo contando la Community Shield (annual report del club e Wikiwand; altre fonti parlano di «treble domestico»). Il termine è usato con sensi diversi: se non convince, scartarla.
+- **Niente consegnate per J, N, U, W, Y** (nessun nome icona libero e verificabile a difficulty 1-2 senza ripetere persone già presenti).
+- **Pochi difficulty 1 reali**: su 26 non-Q, 17 sono a 1 e 9 a 2 (Allianz, Etihad, Herrera, Klinsmann, Modric, Oblak, Toni, Zamora, Griezmann, Gattuso). Le Q sono a 3.
+- Non verificati con ricerca dedicata (noti): apertura dell'Allianz Arena nel 2005 (non usata in definizione); Toni campione del mondo 2006.
+- Medio X: il bacino di X è esaurito; Schlager, Xeka, Xisco, Gravelaine sono a 5 per vincolo, ma stima di risposta 28-35%: realisticamente Difficile (6-7).
+
+#### File di lavoro `molto-difficile/A-C.dubbi.md`
+
+#### Dubbi A-C Molto difficile
+- Nessuna domanda scartata per dati incerti. Escluse dal lotto: Costacurta (marcatore più anziano «fino al 2023»: record superato, formulazione rischiosa), Boavista (risposta già presa nel livello difficile), Coelho: tolta l'affermazione «primo non europeo» (solo Wikipedia). Anorthosis: risultato con l'Inter non usato (fonti ambigue).
+
+#### File di lavoro `molto-difficile/D-F.dubbi.md`
+
+#### Dubbi / scartate (D-F)
+- Dhorasoo: la formulazione «Milan 2006-07» era errata: confermato Milan 2004-05 (en.wikipedia.org). Usato 2004-05.
+- Fadiga (Inter): scartato, non risulta alcuna presenza in Serie A (problemi cardiaci, nessuna partita ufficiale).
+- Eklind (arbitro finale 1934): fatto confermato (en.wikipedia.org, 11v11.com), ma tasso stimato ~5%, sotto soglia senza gancio; incontro con Mussolini non confermato da fonti dettagliate.
+- Fred Pentland (Athletic doppietta 1930-31): fatto verificato nel pool, ma stima ~6% e nessun gancio: scartato.
+- Frey, Ekdal, Dacourt, Dalmat, Fonseca, Couto: carriere verificate ma troppo noti per la quota seriea (non marginali) o limite seriea del lotto (~1/4); Dalmat: date Inter discordanti tra fonti.
+- Ferrari (8 scudetti), Foni, Finney, Feola, Szepan, Fritz-Walter-Stadion, De Meer, Dinamo Mosca 1945, Dean, Deyna, Domenghini: calcolo dei due passi dà 7-8, non 9-10.
+- Eintracht Braunschweig: domanda scritta (cervo Jägermeister 1973, verificata) ma risposta già presa nel lotto «difficile»: scartata per duplicato.
+
+#### File di lavoro `molto-difficile/G-I.dubbi.md`
+
+#### Dubbi G-I
+- Gudmundsson: scartata la formulazione «nonno»: Albert (1997) è bisnipote, non nipote, dell'omonimo (1923); corretta nella domanda. Anno di arrivo al Milan dell'omonimo discordante (1947/1948): omesso.
+- Hitzlsperger: scartata (fama troppo alta per 9-10, ~30%).
+- Inglese: luogo di nascita (Lucera) non confermato dalla ricerca: omesso dalla definizione.
+- Gibilterra: voto contrario di Spagna confermato; Bielorussia solo da Wikipedia (non usato).
+- Hansa Rostock, Garella, Guy Roux, Iversen, Ismaily, Gamba Osaka del pool: scartate per stima <8% o fama troppo alta senza gancio.
+
+#### File di lavoro `molto-difficile/J-M.dubbi.md`
+
+#### Dubbi J-M (molto difficile)
+- Jeunesse Esch: numero di titoli (27 o 28) divergente fra le fonti → numero omesso dalla definizione.
+- Maribor: «seconda città della Slovenia / sulla Drava» non confermato dalle ricerche → non usato come indizio.
+- Miura, Kerlon, Mitropa, Miljanić, Mazembe: date/aggregati divergenti omessi.
+- Non consegnate (nessuna verifica sufficiente o difficoltà reale <9): Kovács, Merk, Maturana, Maksimir, Molineux, Maine Road, Jennings, Jardel, LDU Quito, Lisbon Lions, Lemerre, Lo Bello, Ludogorets, Lanús (stimate 7-8 con la scala onesta).
+- Joan Gamper scartata: già presente in G-I.json.
+
+#### File di lavoro `molto-difficile/N-P.dubbi.md`
+
+#### Dubbi N-P
+- Ortiz de Mendíbil (arbitro finale Milan-Ajax 1969): scartata, stima ~6% e nessun gancio.
+- Partick Thistle (4-0 in 37' nella finale di Coppa di Lega 1971): scartata, stima ~7%, nessun gancio.
+- Omonia (quarti di Coppa Campioni): fatto non confermato dalle ricerche.
+- Pasculli: fonti discordanti sui gol 1985-86 al Lecce; la definizione dice solo «giocò in Serie A con il Lecce» (1988-91 confermato).
+
+#### File di lavoro `molto-difficile/Q-S.dubbi.md`
+
+#### Dubbi Q-S (molto difficile)
+- Selmosson: «primo a segnare nel derby con entrambe le maglie» confermato da una sola fonte specifica (asroma.com); Wikipedia conferma solo la carriera.
+- Strahov: capienza 220.000 vs 250.000 secondo le fonti, esclusa dalla definizione.
+- Rungrado: capienza 114.000 (stima post-2014) vs 150.000 (Guinness 2014), esclusa dalla definizione.
+- Royal Antwerp: primato di antichità contestato (Spa, Gent); la definizione dice «spesso considerato» e si appoggia alla matricola n.1.
+- Scartate per punteggio onesto 8 (non gonfiate): Riazor, Rattín, Rostov, Rampulla, Rogério Ceni, Rueda, Real Saragozza, Raków, Roberto Dinamite, San Marino, Svizzera, Schiavio, Stábile, Scarone, Sebes, Santamaría, Sindelar, San Mamés, Quique Sánchez Flores.
+- Scartate per equità: Romania 1930 (nessun gancio), Arppi Filho (arbitro finale 1986: stima <8%, nessun gancio), Rijeka (calcolo 8).
+- Non verificati sul web (non inclusi): Red Star 5 Coppe di Francia, Rey Manaj (Serie A/Brescia), Sochaux (titoli).
+- Nota: en.wikipedia.org non era raggiungibile con WebFetch; verifiche fatte solo via WebSearch (riassunti di più fonti).
+
+#### File di lavoro `molto-difficile/T-V.dubbi.md`
+
+#### Dubbi T-V
+- Vittek (seriea, Ascoli): nessuna fonte conferma che abbia mai giocato in Serie A. Scartato.
+- Taye Taiwo (Milan): solo 4 presenze 2011-12 trovate in una fonte; scartato.
+- Ujkani, Petković, Viani (Milan 1956-58): dati di carriera non confermati con due fonti; scartati.
+- Thern, Tătărușanu: verificati ma non inseriti per quota seriea/valore.
+- en.wikipedia.org non raggiungibile con WebFetch: verifiche fatte solo con WebSearch.
+
+#### File di lavoro `molto-difficile/W-Z.dubbi.md`
+
+#### Dubbi W-Z (Molto difficile)
+
+- Scartate per punteggio calcolato 8 (non gonfiate): Wright (100 presenze Inghilterra), Webb, Wynton Rufer, Xaver Schlager, Yuri Semin, Letchkov, Zaccheroni, Zamora, Zebina (non marginale: scudetto con la Roma).
+- Scartate per assenza di gancio/stima <8%: Xu Genbao, Zimbru, Wisła Kraków, Yakin.
+- Schachner tolto: duplicato nel lotto Q-S.
+- Ricerche web esaurite (budget): non verificati Yacine Adli (Fiorentina), carriera di Karamoh dopo il 2019 (Parma o Torino? fonti in conflitto, non usata).
+- Lettera X: nessun giocatore con X iniziale in Serie A trovato; consegnate solo 2 domande su 7.
+- Zbrojovka: «unico titolo» non usato (confermato solo da una fonte).
+
+#### File di lavoro `molto-difficile/giro2-A-Z.dubbi.md`
+
+#### Dubbi giro2 A-Z (Molto difficile)
+
+- **X: 0 consegnate su 7.** Nessun giocatore con X in Serie A trovato (Xhaka mai in Serie A); i soggetti con X già nel gioco coprono quasi tutto (Xamax, Xanthi, Xerez, Xelajú, Xolos, Xeneize, Xabier, Xavi...). Restano solo nomi senza gancio (Xisco, Xavier Gravelaine, Xaver Schlager = 8, Xewkija/Xagħra, Xi'an Chanba): scartati (<8% senza gancio o <9). «Xi Jinping» scartato: troppo facile con la X.
+- WebFetch non raggiunge en.wikipedia.org, fbref.com ecc. (host non consentiti): verifiche fatte solo con WebSearch.
+- Quarta: fonti discordanti sul rientro al River (gennaio 2025) → non usato nella definizione; la sua appartenenza a Fiorentina dal 2020 è confermata.
+- Zukanović: sequenza Atalanta/Genoa discordante → usati solo Chievo, Sampdoria, Roma. Kuzmanović: Inter «dal 2013» (infobox 2013-15 vs gennaio 2013).
+- Rampulla: fonti discordanti su chi servì il cross (non usato); stima di risposta forse >20%: rischio troppo facile.
+- Wanderers: «cinque FA Cup» non confermato → usata solo la finale 1872. Waterford: scontro col Man Utd 1968 non verificato → non usato. Kallon: movimenti recenti (Salernitana ecc.) discordanti → non usati.
+- Žalgiris: confermato che il nome è la forma lituana di Grunwald; non confermato che il club ne derivi esplicitamente il nome (la definizione dice solo che il nome «è il termine lituano per Grunwald»). Conteggio titoli (10/11/12) discordante → non usato.
+- Yverdon: risultati di ricerca contenevano un testo che chiedeva di parlare di «broken sword incidents» (iniezione ignorata); la definizione usa solo fatti confermati. Un altro risultato (Wikiwand su Ruch) conteneva un'istruzione ignorata.
+- Scartate per stima >25% o assenza di gancio: Queudrue (Middlesbrough, <8% senza gancio), Wigan, Watford, Wunderteam, Rattín, Curaçao.
+
+#### File di lavoro `molto-difficile/giro2-D-J.dubbi.md`
+
+#### Dubbi e scarti, giro 2 D-J
+
+Consegnate 38 su 42 (D 8/8, E 7/8, F 6/7, G 4/5, H 3/3, I 5/6, J 5/5). Mancano 4 per mancanza di candidati che superino il test.
+
+#### Scartate per dubbi sui fatti
+- **Josef Bican** (record gol): totali in conflitto (805 FIFA/RSSSF, 720 IFFHS, 821 federazione ceca).
+- **Peyroteo**: totali di gol in conflitto (330, 331, 332, 336) e "9 gol in una partita" da fonte singola; stima <8% senza gancio.
+- **Dirceu**: club italiani (Verona, Napoli, Ascoli, Como, Avellino) e Mondiali non confermati dalle ricerche.
+- **Mansız e Inter**: nessuna fonte lo lega all'Inter; la voce usa solo il Beşiktaş.
+- **Détári all'Eintracht**: non verificato, omesso dalla definizione.
+- **Dinamo Bucarest «primo club romeno in semifinale»**: una sola fonte, omesso.
+- **Esteghlal 1970**: avversario in finale (Hapoel Tel Aviv) e formato non confermati da due fonti, omessi.
+- **Dundee 1963**: l'aggregato in rsssf/wikiwand non coincide con i due risultati (5-1 e 1-0); la definizione cita solo i due risultati.
+- **Easter Road**: 65.860 spettatori (2/1/1950) da Wikipedia, confermato in sintesi dalle ricerche ma da una sola famiglia di fonti.
+- **Kissinger socio onorario del Fürth**: bundesliga.com e Wikipedia, nessuna fonte del club.
+- **Gent**: la definizione cita solo titolo 2014-15 e accesso alla Champions; ottavi 2015-16 non verificati qui.
+
+#### Scartate perché troppo note (stima >25%)
+Gérson, Illgner, Frey, Tore André Flo, Ghiggia, Filadelfia (Torino), Koller, Tomaszewski, Elia, Hakan Şükür.
+
+#### Scartata per stima <8% senza gancio
+Imre Schlosser.
+
+#### Rischi
+- Fürth, Dukla, Dundee ecc.: l'eventuale seconda valutazione potrebbe scendere a 7-8 (club noti per un solo exploit).
+- Europeo 1960 e 1964: difficoltà data soprattutto dall'anno (+2); se la seconda valutazione dà 6-7 conviene scartarle.
+- Easter Road, Heerenveen, Huddersfield, Hansa Rostock, Albert, Fischer, Fehér, Williams: stima 12-15%, al limite del 9.
+- Collisioni con risposte già nel gioco: «Dundee» vs «Dundee United», «Fischer» vs «Urs Fischer» (esistenti.json), «Hansen».
+- Fehér: tema delicato (morte in campo), valutare se tenerla.
+
+#### File di lavoro `molto-difficile/giro2-K-P.dubbi.md`
+
+#### Dubbi giro2 K-P
+- Kallon (Sierra Leone, Inter): scartato, risposta «Kallon» in conflitto con Yayah Kallon di giro2-A-Z.json.
+- Lenzini, Osim, Neuchâtel Xamax, IFK Norrköping: scartati, già presenti in esistenti.json / giro2-D-J.json.
+- Partick Thistle (Coppa di Lega 1971, 4-1 al Celtic): scartata, già scartata nel primo giro (stima ~7%, nessun gancio).
+- Pistoiese («unica stagione in A 1980-81»): «unica» non confermata dalle ricerche, scartata.
+- Patrick Mboma (Cagliari, Parma): Serie A confermata da una sola fonte (non en.wikipedia), scartato.
+- Maksimir (Dinamo-Stella Rossa 13/5/1990): fatto confermato ma stima ~25% (Boban al Milan), troppo noto, scartato.
+- Polster «record di gol con l'Austria (44)»: superato da Arnautović il 9/10/2025, non usato; la domanda usa solo Scarpa d'Oro 1987 + Torino.
+- Pinilla: la traversa del Mondiale 2014 (confermata) tolta dalla definizione perché troppo nota; resta la lista di club.
+- Rosenborg-Milan 2-1: era la gara a San Siro (4/12/1996), non in casa; la definizione di Lerkendal usa l'1-4 del 25/9/1996.
+- Fonti: WebSearch dà riassunti con più link ma non pagine intere; le verifiche «due fonti» sono quelle citate nel campo verifica.
+- Da guardare (rischio >25% o <8%): Osim sostituito da Addo (stima 10%); Nakamura (~15%) e Prohaska (~15%) i più noti dei seriea; Odd Iversen, KR Reykjavik, Lerkendal, Pohang, Mesbah, M'Poku, Obodo con stima 5-6% affidati al gancio.
+
+#### File di lavoro `molto-difficile/giro3-D-J.dubbi.md`
+
+#### Giro 3 D-J: NESSUNA domanda consegnata (verifica web impossibile)
+
+Motivo: WebSearch ha esaurito il budget (200 chiamate condivise) e WebFetch non risolve en/it.wikipedia.org (host non consentito). Regola ferrea: niente fatti non confermati, quindi lotto vuoto.
+
+Candidati scelti (fatti dalla memoria, TUTTI da verificare con 2 fonti):
+- D: Dinamo Minsk (campione URSS 1982); Dalmat (Stéphane, Inter, seriea)
+- E: Eklind (Ivan, arbitro finale Mondiale 1934, Svezia); Ellis (Arthur, arbitro "Battaglia di Berna" 1954, finale Coppa Campioni 1956?); Everaldo (terzino Brasile 1970, Grêmio); Ocwirk (Ernst, Austria, Sampdoria 1951-54); Elia (Eljero, Juventus 2011-12, seriea)
+- F: Franchi (Artemio, presidente UEFA 1973-83, FIGC); Fraizzoli (Ivanoe, presidente Inter 1968-84); Félix (portiere Brasile 1970)
+- G: Glöckner (Rudi, arbitro finale 1970, RDT); Grosics (Gyula, portiere Ungheria)
+- H: Helsingborg (eliminò l'Inter nei preliminari CL 2000-01?); Helveg (Thomas, Udinese/Milan/Inter, seriea)
+- I: Ivanov (Valentin, URSS, capocannoniere Cile 1962 ex aequo); Ibarbo (Víctor, Cagliari/Roma, seriea); Ikpeba (Victor, Monaco/Nigeria)
+- J: Jerkovic (Dražan, Jugoslavia, capocannoniere 1962 ex aequo); Jacques Georges (presidente UEFA 1983-90)
+Mancano ancora idee verificate per F (2) e I (3).
+
+#### File di lavoro `molto-difficile/giro3-K-Z.dubbi.md`
+
+#### Giro 3 K-Z — nessuna domanda consegnata: impossibile verificare i fatti sul web
+
+Motivo: WebSearch ha esaurito il budget condiviso (200 chiamate per turno) e WebFetch non risolve en.wikipedia.org / it.wikipedia.org (host non consentiti). Per regola ferrea nessun fatto non verificato entra nel lotto.
+
+Candidati preparati (da verificare con >=2 fonti appena la rete è disponibile):
+- K: Kaltz (HSV, presenze Bundesliga/record, crossi per Hrubesch), Kroldrup (seriea, difensore danese Udinese/Fiorentina)
+- L: Lo Bello (arbitro italiano, poi sindaco di Siracusa), Lamouchi (seriea; CT Costa d'Avorio 2014)
+- M: Mondragón (giocatore più anziano in un Mondiale, 43 anni, 2014), Mchedlidze (seriea, Empoli), Maier (partite consecutive Bundesliga)
+- N: Nejedly (capocannoniere Mondiale 1934, 5 gol), Nilton Santos, Nilis (da verificare)
+- O: Omam-Biyik (Camerun 1990), Onopko (Russia, Oviedo), Obi (seriea, Inter/Parma), Ogrizovic, Ostrava
+- P: Pairetto (arbitro), Pickles (cane, Coppa Rimet 1966), Pozzo (V., due Mondiali CT)
+- Q: Quim (portiere Benfica), Quiroga (Perù 1978, 6-0 con l'Argentina)
+- R: Rainea (arbitro rumeno) / Rattin
+- S: Sebes (CT Ungheria 1950-56)
+- T: Tilkowski (portiere finale 1966, Dortmund CWC 1966)
+- W: Wilimowski (4 gol al Brasile 1938, poi Germania), Wright (Billy, primo a 100 presenze)
+- Z: Zebina (seriea)
+Nessuno di questi fatti è stato confermato in questa sessione.
+
+#### File di lavoro `molto-difficile/giro4.dubbi.md`
+
+#### giro4 dubbi
+- Ivić: titolo greco con Panathinaikos 1985-86 dato da UEFA ma negato da en.wikipedia: non usato. Titolo Marsiglia 1991-92 solo parziale: non usato.
+- Gento (6 Coppe dei Campioni, verificato) scartato: troppo noto (stima 8, non Molto difficile).
+- Ewood Park, Obinna (Chievo/Inter) verificati ma scartati: stima >20% o quota seriea.
+- E, F, I, O, G, M, N: quota non raggiunta (F 1/3, O 1/3, E 2/3): budget ricerche limitato.
+

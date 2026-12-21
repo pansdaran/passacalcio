@@ -27,13 +27,13 @@ Ogni domanda ha un `difficulty` intero da 1 a 10. Il livello deriva dal punteggi
 
 | Punteggio | Livello (chiave) | La risposta è nota a… | Tempo |
 |---|---|---|---|
-| 1-3 | Facile (`facile`) | circa 90% | 120 s |
+| 1-3 | Facile (`facile`) | circa 90% | 150 s |
 | 4-5 | Medio (`media`) | circa 65% | 150 s |
-| 6-8 | Difficile (`difficile`) | 25-33% | 180 s |
-| 9-10 | Molto difficile (`molto-difficile`) | circa 15% | 200 s |
+| 6-8 | Difficile (`difficile`) | 25-33% | 200 s |
+| 9-10 | Molto difficile (`molto-difficile`) | circa 15% | 240 s |
 
 - Le percentuali sono **per singola domanda** e riferite all'**appassionato regolare**, cioè chi guarda le partite ogni settimana.
-- La modalità "Mista" usa tutte le domande e dura 150 secondi.
+- La modalità "Mista" usa tutte le domande e dura 180 secondi.
 - Se una domanda può stare in due livelli, si sceglie quello più alto, a meno che la risposta sia un nome molto noto.
 - Il tasso di risposta è una stima: se esistono statistiche di gioco, hanno la precedenza sul giudizio e vanno usate per correggere i punteggi.
 
