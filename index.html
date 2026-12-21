@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
-<title>Passacalcio</title>
+<title>Giropalla</title>
 <script>
 /* tema e dimensione del testo salvati dall'utente, applicati subito (prima del disegno della pagina) */
 (function(){var d=document.documentElement,t,z;
@@ -12,7 +12,7 @@
  d.dataset.theme=["dark","light","contrast"].indexOf(t)>-1?t:"dark";
  d.dataset.size=["normal","large","xlarge"].indexOf(z)>-1?z:"normal";})();
 </script>
-<meta name="claude:search" content="Passacalcio è un gioco a quiz a tema calcio ispirato al Passaparola: 26 lettere in cerchio, una definizione per ciascuna e un tempo che dipende dal livello scelto. Si digita la risposta, si può passare una lettera e riprenderla al giro dopo. Lettere azzurre, verdi, rosse o gialle su sfondo blu notte; funziona da computer e telefono.">
+<meta name="claude:search" content="Giropalla è un gioco a quiz a tema calcio ispirato al Passaparola: 26 lettere in cerchio, una definizione per ciascuna e un tempo che dipende dal livello scelto. Si digita la risposta, si può passare una lettera e riprenderla al giro dopo. Lettere azzurre, verdi, rosse o gialle su sfondo blu notte; funziona da computer e telefono.">
 
 <!-- ============================================================
      1) DOMANDE  (struttura dati separata dal codice del gioco)
@@ -1162,10 +1162,10 @@ const QUESTIONS = [
   h1{margin:0;font-size:clamp(20px,5.4vw,28px);font-weight:900;line-height:1}
   .logo{display:inline-flex;align-items:center;gap:8px;color:inherit;text-decoration:none;border-radius:10px;padding:2px 4px 2px 0}
   .logo:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
-  .logo .mark{width:1.5em;height:1.5em;flex:none;transition:transform .5s}
+  .logo .mark{width:1.25em;height:1.25em;flex:none;transition:transform .5s}
   .logo:hover .mark{transform:rotate(60deg)}
-  .logo .wm{letter-spacing:.06em;white-space:nowrap}
-  .logo .wm span{color:var(--base)}
+  .logo .wm{display:inline-flex;align-items:center;gap:.05em;letter-spacing:.06em;white-space:nowrap}
+  .logo .wm .b{color:var(--base)}
   .counters{display:flex;gap:6px}
   .chip{min-width:44px;text-align:center;padding:4px 9px;border-radius:99px;font-weight:700;font-size:calc(14px*var(--ts));
         background:var(--soft);border:1px solid var(--line)}
@@ -1353,7 +1353,7 @@ const QUESTIONS = [
   .chip{min-width:0;white-space:nowrap}
   html[data-play="1"] .board{width:var(--bw,min(100%,calc(100dvh - 150px),640px));min-width:0}
   /* tastiera aperta (poco spazio visibile): campo + ✓ + Passaparola sulla stessa riga, solo il segno del logo, ruota ridotta */
-  html[data-compact="1"] .logo .wm{display:none}
+  html[data-compact="1"] .logo .t{display:none}
   html[data-compact="1"] header{justify-content:space-between;flex-wrap:nowrap}
   html[data-compact="1"] .app{gap:6px;padding-top:6px;padding-bottom:6px}
   html[data-compact="1"] .qaslot .qa{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px;row-gap:6px;padding:8px 10px}
@@ -1369,7 +1369,7 @@ const QUESTIONS = [
   html:not([data-size=normal]) .kind{font-size:4.2cqw}
 
   /* telefoni bassi / tastiera aperta: più spazio al tabellone (il titolo sparisce, restano punteggio e impostazioni) */
-  @media (max-height:640px){ .logo .wm{display:none} .board{width:min(100%,calc(100dvh - 130px),640px)} }
+  @media (max-height:640px){ .logo .t{display:none} .board{width:min(100%,calc(100dvh - 130px),640px)} }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -1377,8 +1377,8 @@ const QUESTIONS = [
 <body>
 <div class="app">
   <header>
-    <h1><a class="logo" id="logo" href="#" aria-label="Passacalcio: torna alla schermata iniziale">
-        <svg class="mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+    <h1><a class="logo" id="logo" href="#" aria-label="Giropalla: torna alla schermata iniziale">
+        <span class="wm"><span class="t">GIR</span><svg class="mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
           <g fill="var(--base)">
             <circle cx="22" cy="3.5" r="3"/><circle cx="35.1" cy="8.9" r="3"/><circle cx="40.5" cy="22" r="3"/><circle cx="35.1" cy="35.1" r="3"/>
             <circle cx="22" cy="40.5" r="3"/><circle cx="8.9" cy="35.1" r="3"/><circle cx="3.5" cy="22" r="3"/><circle cx="8.9" cy="8.9" r="3"/>
@@ -1389,8 +1389,7 @@ const QUESTIONS = [
             <line x1="22" y1="16.2" x2="22" y2="10.8"/><line x1="27.5" y1="20.2" x2="32.6" y2="18.5"/><line x1="25.4" y1="26.6" x2="28.6" y2="31"/>
             <line x1="18.6" y1="26.6" x2="15.4" y2="31"/><line x1="16.5" y1="20.2" x2="11.4" y2="18.5"/>
           </g>
-        </svg>
-        <span class="wm">PASSA<span>CALCIO</span></span>
+        </svg><span class="t b">PALLA</span></span>
       </a></h1>
     <div class="hright">
       <div class="counters" role="group" aria-label="Punteggio">

@@ -2,11 +2,11 @@
 
 **Play online: https://pansdaran.github.io/passacalcio/**
 
-Passacalcio is a single-file browser quiz game inspired by the Italian TV show *Passaparola*, with a football theme.
+Giropalla is a single-file browser quiz game inspired by the Italian TV show *Passaparola*, with a football theme.
 
 - 26 letters in a circle, one "starts with…" clue per letter, with a time limit that depends on the level (150–240 seconds).
 - Type the answer and press Enter. "Passaparola" skips a letter and brings it back on the next lap.
-- Before playing you can pick a difficulty with the **Livello** button (the default, *Mista*, is already selected). The **Regole** box on the home screen sums up the rules; clicking the **Passacalcio** logo always goes back to the home screen, even in the middle of a game.
+- Before playing you can pick a difficulty with the **Livello** button (the default, *Mista*, is already selected). The **Regole** box on the home screen sums up the rules; clicking the **Giropalla** logo always goes back to the home screen, even in the middle of a game.
   The clue sits in a card under the wheel, with the answer box and the buttons, so it stays visible with the phone keyboard open (the wheel shrinks to the space left).
   Difficulties: Every question has a `difficulty` from 1 to 10 and the level is derived from it:
 
