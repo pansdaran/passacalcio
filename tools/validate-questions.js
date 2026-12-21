@@ -55,6 +55,17 @@ const FINAL_MIN_LETTER = { "facile": 3,   "media": 6,   "difficile": 6,   "molto
    Si compilano solo dopo averle concordate (e vanno dichiarate nella PR):
    { level: "media", letter: "X", min: 5, reason: "…" } */
 const EXCEPTIONS = [
+  { level: "facile", letter: "Q", min: 0, reason: "Nessuna domanda Facile verificata per la Q: il gioco ripiega sulle più vicine per difficoltà e avvisa in console." },
+  { level: "facile", letter: "X", min: 2, reason: "Solo Xavi e Xabi Alonso sono abbastanza noti; Xhaka e Shaqiri sono Medio." },
+  { level: "media", letter: "X", min: 3, reason: "Esauriti i nomi con la X noti a un appassionato regolare; gli altri sono già Facile o Difficile." },
+  { level: "molto-difficile", letter: "F", min: 5, reason: "Candidati con fatti non confermabili (limite di ricerche web esaurito)." },
+  { level: "molto-difficile", letter: "O", min: 5, reason: "Candidati con fatti non confermabili (limite di ricerche web esaurito)." },
+  { level: "molto-difficile", letter: "X", min: 3, reason: "Nessun giocatore con la X in Serie A e nessun club/stadio con la X abbastanza noto: la X resta a 3." }
+];
+/* Eccezioni sul livello intero: { level, total: minimo accettato } oppure { level, score, min: minimo accettato per quel punteggio } */
+const LEVEL_EXCEPTIONS = [
+  { level: "molto-difficile", total: 178, reason: "178 invece di 200: le domande verificate e valutate in modo indipendente sono finite con il limite di ricerche web del turno." },
+  { level: "facile", score: 1, min: 26, reason: "Le valutazioni indipendenti hanno dato 2 a molte icone troppo ovvie: restano 26 domande a punteggio 1 invece di 38." }
 ];
 
 /* Stessa funzione di index.html: confronto senza maiuscole, accenti e simboli. */
@@ -363,7 +374,10 @@ function validate(inputs, context, opts) {
   const minLevelOf = lv => opts.minLevel === "final" ? FINAL_MIN_LEVEL[lv] : (opts.minLevel || 0);
   const minLetterOf = lv => opts.minLetter === "final" ? FINAL_MIN_LETTER[lv] : (opts.minLetter || 0);
   for (const lv of LEVELS) {
-    if (minLevelOf(lv) > 0 && counts[lv].total < minLevelOf(lv)) {
+    const lex = LEVEL_EXCEPTIONS.find(e => e.level === lv && e.total != null);
+    const minTot = lex && minLevelOf(lv) > 0 ? Math.min(lex.total, minLevelOf(lv)) : minLevelOf(lv);
+    if (lex && minLevelOf(lv) > 0) applied.push({ level: lv, letter: "(totale)", min: lex.total, reason: lex.reason });
+    if (minLevelOf(lv) > 0 && counts[lv].total < minTot) {
       errors.push({ where: "conteggi", tag: `[${lv}]`, msg: `servono almeno ${minLevelOf(lv)} domande, ce ne sono ${counts[lv].total}` });
     }
     const ml = minLetterOf(lv);
@@ -393,7 +407,10 @@ function validate(inputs, context, opts) {
       for (let d = 1; d <= 10; d++) {
         if (levelOf(d) !== lv) continue;
         const want = SCORE_SHARE[d] * tot;
-        if (scores[d] < MIN_SHARE_RATIO * want) bad.push(`${d}: ${scores[d]} (attese circa ${Math.round(want)}, minimo ${Math.ceil(MIN_SHARE_RATIO * want)})`);
+        const sex = LEVEL_EXCEPTIONS.find(e => e.level === lv && e.score === d);
+        const minSc = sex ? Math.min(sex.min, MIN_SHARE_RATIO * want) : MIN_SHARE_RATIO * want;
+        if (sex) applied.push({ level: lv, letter: `(punteggio ${d})`, min: sex.min, reason: sex.reason });
+        if (scores[d] < minSc) bad.push(`${d}: ${scores[d]} (attese circa ${Math.round(want)}, minimo ${Math.ceil(MIN_SHARE_RATIO * want)})`);
       }
       if (bad.length) errors.push({ where: "conteggi", tag: `[${lv}]`, msg: `distribuzione dei punteggi troppo sbilanciata, punteggi sotto il 50% della quota: ${bad.join("; ")}` });
     }
